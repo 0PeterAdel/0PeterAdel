@@ -118,9 +118,11 @@
     </td>
   </tr>
 </table>
-<details><summary>⏳ Open external pull requests (6)</summary>
+<details><summary>⏳ Open external pull requests (8)</summary>
 <ul>
 <li><a href="https://github.com/github/advisory-database/pull/12074">github/advisory-database #12074</a> — [GHSA-wfjf-896m-7r59] Add missing PyPI package and affected version ranges</li>
+<li><a href="https://github.com/github/advisory-database/pull/12103">github/advisory-database #12103</a> — [GHSA-r9g7-m2v3-69vq] Add missing lastversion package and fixed version</li>
+<li><a href="https://github.com/github/advisory-database/pull/12104">github/advisory-database #12104</a> — [GHSA-7xxf-5gcm-m2mv] Add missing bagel-mcp package and fixed version</li>
 <li><a href="https://github.com/github/advisory-database/pull/12072">github/advisory-database #12072</a> — [GHSA-8mgp-746c-j5xp] Correct stale patched-version description</li>
 <li><a href="https://github.com/github/advisory-database/pull/12073">github/advisory-database #12073</a> — [GHSA-6ww7-3frv-cqxh] Align patched-version description with metadata</li>
 <li><a href="https://github.com/CrossGL/crosstl/pull/4419">CrossGL/crosstl #4419</a> — fix(codegen): type WaveReadLaneAt lane arguments independently of the value</li>
@@ -129,7 +131,7 @@
 </ul>
 <p align="center"><a href="https://github.com/pulls?q=is%3Apr%20is%3Aopen%20author%3A0PeterAdel">View all open PRs</a></p>
 </details>
-<p align="center"><sub>Last refreshed: 2026-11-30 10:35 UTC</sub></p>
+<p align="center"><sub>Last refreshed: 2026-11-30 23:42 UTC</sub></p>
 <!-- OPEN SOURCE CONTRIBUTIONS END -->
 
 <!-- RESEARCH PUBLICATIONS START -->
