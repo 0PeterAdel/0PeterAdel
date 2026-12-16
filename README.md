@@ -83,33 +83,33 @@
 <table align="center">
   <tr>
     <td align="center" valign="top" width="50%">
+      <a href="https://github.com/CrossGL/crosstl"><img alt="CrossTL" src="https://img.shields.io/badge/CrossTL-OPEN%20SOURCE-0e75b6?style=for-the-badge&amp;logo=github&amp;logoColor=white" /></a>
+      <p><b>6 merged PRs</b><br /><sub>test(codegen): cover wave lane argument types</sub></p>
+      <a href="https://github.com/CrossGL/crosstl/pull/4419"><img alt="PR #4419 merged" src="https://img.shields.io/badge/PR%20%234419-MERGED-2ea44f?style=flat-square&amp;logo=github&amp;logoColor=white" /></a> &nbsp; <a href="https://github.com/CrossGL/crosstl/pull/4424"><img alt="PR #4424 merged" src="https://img.shields.io/badge/PR%20%234424-MERGED-2ea44f?style=flat-square&amp;logo=github&amp;logoColor=white" /></a> &nbsp; <a href="https://github.com/CrossGL/crosstl/pull/4375"><img alt="PR #4375 merged" src="https://img.shields.io/badge/PR%20%234375-MERGED-2ea44f?style=flat-square&amp;logo=github&amp;logoColor=white" /></a> &nbsp; <a href="https://github.com/CrossGL/crosstl/pull/4362"><img alt="PR #4362 merged" src="https://img.shields.io/badge/PR%20%234362-MERGED-2ea44f?style=flat-square&amp;logo=github&amp;logoColor=white" /></a> &nbsp; <a href="https://github.com/CrossGL/crosstl/pull/4384"><img alt="PR #4384 merged" src="https://img.shields.io/badge/PR%20%234384-MERGED-2ea44f?style=flat-square&amp;logo=github&amp;logoColor=white" /></a> &nbsp; <a href="https://github.com/CrossGL/crosstl/pull/4266"><img alt="PR #4266 merged" src="https://img.shields.io/badge/PR%20%234266-MERGED-2ea44f?style=flat-square&amp;logo=github&amp;logoColor=white" /></a>
+    </td>
+    <td align="center" valign="top" width="50%">
       <a href="https://github.com/mozilla-ai/any-llm"><img alt="any llm" src="https://img.shields.io/badge/any%20llm-OPEN%20SOURCE-0e75b6?style=for-the-badge&amp;logo=github&amp;logoColor=white" /></a>
       <p><b>1 merged PR</b><br /><sub>fix(groq): allow supported structured output streaming</sub></p>
       <a href="https://github.com/mozilla-ai/any-llm/pull/1631"><img alt="PR #1631 merged" src="https://img.shields.io/badge/PR%20%231631-MERGED-2ea44f?style=flat-square&amp;logo=github&amp;logoColor=white" /></a>
     </td>
+  </tr>
+  <tr>
     <td align="center" valign="top" width="50%">
       <a href="https://github.com/huggingface/huggingface_hub"><img alt="Hugging Face Hub" src="https://img.shields.io/badge/Hugging%20Face%20Hub-OPEN%20SOURCE-0e75b6?style=for-the-badge&amp;logo=github&amp;logoColor=white" /></a>
       <p><b>1 merged PR</b><br /><sub>[Docs] Fix get_discussion_details example in community guide</sub></p>
       <a href="https://github.com/huggingface/huggingface_hub/pull/5338"><img alt="PR #5338 merged" src="https://img.shields.io/badge/PR%20%235338-MERGED-2ea44f?style=flat-square&amp;logo=github&amp;logoColor=white" /></a>
     </td>
-  </tr>
-  <tr>
     <td align="center" valign="top" width="50%">
       <a href="https://github.com/PXDiv/Div-Acer-Manager-Max"><img alt="Div Acer Manager Max" src="https://img.shields.io/badge/Div%20Acer%20Manager%20Max-OPEN%20SOURCE-0e75b6?style=for-the-badge&amp;logo=github&amp;logoColor=white" /></a>
       <p><b>2 merged PRs</b><br /><sub>feat(predator): add PHN16-72 back logo/lightbar controls</sub></p>
       <a href="https://github.com/PXDiv/Div-Acer-Manager-Max/pull/214"><img alt="PR #214 merged" src="https://img.shields.io/badge/PR%20%23214-MERGED-2ea44f?style=flat-square&amp;logo=github&amp;logoColor=white" /></a> &nbsp; <a href="https://github.com/PXDiv/Div-Acer-Manager-Max/pull/280"><img alt="PR #280 merged" src="https://img.shields.io/badge/PR%20%23280-MERGED-2ea44f?style=flat-square&amp;logo=github&amp;logoColor=white" /></a>
     </td>
+  </tr>
+  <tr>
     <td align="center" valign="top" width="50%">
       <a href="https://github.com/PXDiv/Div-Linuwu-Sense"><img alt="Div Linuwu Sense" src="https://img.shields.io/badge/Div%20Linuwu%20Sense-OPEN%20SOURCE-0e75b6?style=for-the-badge&amp;logo=github&amp;logoColor=white" /></a>
       <p><b>1 merged PR</b><br /><sub>feat(predator): add PHN16-72 back logo/lightbar support</sub></p>
       <a href="https://github.com/PXDiv/Div-Linuwu-Sense/pull/20"><img alt="PR #20 merged" src="https://img.shields.io/badge/PR%20%2320-MERGED-2ea44f?style=flat-square&amp;logo=github&amp;logoColor=white" /></a>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" valign="top" width="50%">
-      <a href="https://github.com/CrossGL/crosstl"><img alt="CrossTL" src="https://img.shields.io/badge/CrossTL-OPEN%20SOURCE-0e75b6?style=for-the-badge&amp;logo=github&amp;logoColor=white" /></a>
-      <p><b>5 merged PRs</b><br /><sub>fix(wgsl): write f32tof16 and f16tof32 with pack2x16float and unpack2x16float</sub></p>
-      <a href="https://github.com/CrossGL/crosstl/pull/4424"><img alt="PR #4424 merged" src="https://img.shields.io/badge/PR%20%234424-MERGED-2ea44f?style=flat-square&amp;logo=github&amp;logoColor=white" /></a> &nbsp; <a href="https://github.com/CrossGL/crosstl/pull/4375"><img alt="PR #4375 merged" src="https://img.shields.io/badge/PR%20%234375-MERGED-2ea44f?style=flat-square&amp;logo=github&amp;logoColor=white" /></a> &nbsp; <a href="https://github.com/CrossGL/crosstl/pull/4362"><img alt="PR #4362 merged" src="https://img.shields.io/badge/PR%20%234362-MERGED-2ea44f?style=flat-square&amp;logo=github&amp;logoColor=white" /></a> &nbsp; <a href="https://github.com/CrossGL/crosstl/pull/4384"><img alt="PR #4384 merged" src="https://img.shields.io/badge/PR%20%234384-MERGED-2ea44f?style=flat-square&amp;logo=github&amp;logoColor=white" /></a> &nbsp; <a href="https://github.com/CrossGL/crosstl/pull/4266"><img alt="PR #4266 merged" src="https://img.shields.io/badge/PR%20%234266-MERGED-2ea44f?style=flat-square&amp;logo=github&amp;logoColor=white" /></a>
     </td>
     <td align="center" valign="top" width="50%">
       <a href="https://github.com/alltheplaces/alltheplaces"><img alt="AllThePlaces" src="https://img.shields.io/badge/AllThePlaces-OPEN%20SOURCE-0e75b6?style=for-the-badge&amp;logo=github&amp;logoColor=white" /></a>
@@ -118,9 +118,8 @@
     </td>
   </tr>
 </table>
-<details><summary>⏳ Open external pull requests (8)</summary>
+<details><summary>⏳ Open external pull requests (7)</summary>
 <ul>
-<li><a href="https://github.com/CrossGL/crosstl/pull/4419">CrossGL/crosstl #4419</a> — test(codegen): cover wave lane argument types</li>
 <li><a href="https://github.com/github/advisory-database/pull/12074">github/advisory-database #12074</a> — [GHSA-wfjf-896m-7r59] Add missing PyPI package and affected version ranges</li>
 <li><a href="https://github.com/github/advisory-database/pull/12103">github/advisory-database #12103</a> — [GHSA-r9g7-m2v3-69vq] Add missing lastversion package and fixed version</li>
 <li><a href="https://github.com/github/advisory-database/pull/12104">github/advisory-database #12104</a> — [GHSA-7xxf-5gcm-m2mv] Add missing bagel-mcp package and fixed version</li>
@@ -131,7 +130,7 @@
 </ul>
 <p align="center"><a href="https://github.com/pulls?q=is%3Apr%20is%3Aopen%20author%3A0PeterAdel">View all open PRs</a></p>
 </details>
-<p align="center"><sub>Last refreshed: 2026-12-16 16:18 UTC</sub></p>
+<p align="center"><sub>Last refreshed: 2026-12-16 23:15 UTC</sub></p>
 <!-- OPEN SOURCE CONTRIBUTIONS END -->
 
 <!-- RESEARCH PUBLICATIONS START -->
