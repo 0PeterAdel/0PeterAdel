@@ -1,81 +1,55 @@
-![MasterHead](https://user-images.githubusercontent.com/90236635/232446433-d5540fa2-fe28-4bb8-b929-cdb51fe61336.gif)
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/90236635/232446433-d5540fa2-fe28-4bb8-b929-cdb51fe61336.gif" width="540" alt="" />
+</p>
 
-<h2 align="center">Hi 👋! My name is Peter <br>and I'm Developer passionate about computer science, artificial intelligence and Cyper security</h2>
+<h1 align="center">Peter Adel</h1>
+<p align="center">
+  Computer science student in Egypt · Open source contributor<br />
+  I build tools that connect AI assistants to local computers, customize Linux desktops and test machine learning models.
+</p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/1peteradel/">LinkedIn</a> ·
+  <a href="mailto:1peteradel@gmail.com">Email</a> ·
+  <a href="https://arxiv.org/a/iskandar_p_1">arXiv</a>
+</p>
 
-###
+## 🚀 Featured projects
 
+**[FreeMCP](https://github.com/0PeterAdel/free-device-to-mcp)** · <sub>MCP · Python</sub><br />
+Connect ChatGPT, Claude or Gemini to your computer through a self-hosted MCP bridge. Review each command before it runs or grant timed access.
 
+**[ScreenFlow](https://github.com/0PeterAdel/omarchy-screenflow)** · <sub>QML · Quickshell · MPRIS</sub><br />
+Control music on Omarchy from a desktop overlay that adapts its colors to the current album art.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/0PeterAdel/0PeterAdel/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/0PeterAdel/0PeterAdel/output/github-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/0PeterAdel/0PeterAdel/output/snake.svg" />
-</picture>
+**[AI Firewall](https://github.com/0PeterAdel/AI_Firewall)** · <sub>scikit-learn · MLflow · FastAPI</sub><br />
+Compare prompt injection classifiers, track experiments and try the selected model in a web interface that shows the predicted probability.
 
-<img align="right" height="150" src="https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExbnZubnc4bTBvc2M0Z3V1MWJ1eDZpdWd2czlycHhnOGk4dTVndmphNSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/Rpl1sod1vCXK0L2SUN/giphy.gif"  />
+**[Data-Verse](https://github.com/0PeterAdel/Data-Verse-UI)** · <sub>TypeScript · React · D3</sub><br />
+Upload a dataset, preview its contents and explore patterns with interactive charts.
 
-###
+**[CyberBrain](https://github.com/0PeterAdel/CyberBrain_Model)** · <sub>PyTorch · Unsloth · LoRA</sub><br />
+Configure and run LoRA fine-tuning for DeepSeek-R1-Distill-Qwen-14B on cybersecurity tasks.
 
-<div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="30" alt="java logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="30" alt="cplusplus logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" height="30" alt="bootstrap logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="30" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="30" alt="github logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" height="30" alt="sqlite logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" height="30" alt="microsoftsqlserver logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="30" alt="linux logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ssh/ssh-original.svg" height="30" alt="ssh logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/heroku/heroku-original.svg" height="30" alt="heroku logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/anaconda/anaconda-original.svg" height="30" alt="anaconda logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" height="30" alt="jupyter logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="30" alt="vscode logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/intellij/intellij-original.svg" height="30" alt="intellij logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pycharm/pycharm-original.svg" height="30" alt="pycharm logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg" height="30" alt="arduino logo"  />
-</div>
+<!-- RESEARCH PUBLICATIONS START -->
+## 📚 Research
 
-###
+**[Thirteen Improved Binary Constant-Weight Codes with Explicit Cyclic Orbit Certificates](https://arxiv.org/abs/2611.24958)**<br />
+Peter Rafat Adel Iskandar · Preprint, 2026
 
-<div align="center">
-  <a href="https://peteradel.netlify.app" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Portfolio&logo=link&label=&color=FF5733&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="portfolio logo"  />
-  </a>
-  <a href="https://www.linkedin.com/in/1peteradel/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
-  </a>
-  <a href="mailto:1peteradel@gmail.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo"  />
-  </a>
-  <a href="https://discord.com/users/Peter_Adel" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="discord logo"  />
-  </a>
-</div>
+I constructed 13 binary constant-weight codes that improve known lower bounds. The paper includes certificates and verification software so others can check the constructions.
 
-###
+**408,729** codewords · **11,386** orbit representatives
+
+[Read the PDF](https://arxiv.org/pdf/2611.24958) · [Brouwer’s tables](https://aeb.win.tue.nl/codes/Andw.html)
+<!-- RESEARCH PUBLICATIONS END -->
+
+## 🌍 Open source highlights
+
+- **[Mozilla AI · any-llm #1631](https://github.com/mozilla-ai/any-llm/pull/1631)** — Enabled streaming for supported structured outputs in the Groq provider.
+- **[Hugging Face Hub #5338](https://github.com/huggingface/huggingface_hub/pull/5338)** — Corrected the `get_discussion_details` example in the community guide.
+
+<details>
+<summary>See all merged contributions and open pull requests</summary>
 
 <!-- OPEN SOURCE CONTRIBUTIONS START -->
 <h3 align="center">🌍 Open Source Contributions</h3>
@@ -133,57 +107,34 @@
 <p align="center"><sub>Last refreshed: 2026-12-18 12:35 UTC</sub></p>
 <!-- OPEN SOURCE CONTRIBUTIONS END -->
 
-<!-- RESEARCH PUBLICATIONS START -->
-<h3 align="center">📚 Research & Publications</h3>
-<div align="center">
-  <a href="https://arxiv.org/abs/2611.24958">
-    <img alt="arXiv:2611.24958" src="https://img.shields.io/badge/arXiv-2611.24958-B31B1B?style=for-the-badge&logo=arxiv&logoColor=white" />
-  </a>
-  <p>
-    <strong>Thirteen Improved Binary Constant-Weight Codes<br />with Explicit Cyclic Orbit Certificates</strong><br />
-    <sub>My first research paper (preprint) · Peter Rafat Adel Iskandar · 2026</sub>
-  </p>
-  <p><b>13 improved constructions</b> · 408,729 codewords · 11,386 orbit representatives</p>
-  <p><sub>Explicit cyclic orbit certificates, codeword lists, and reproducible verification software.</sub></p>
-  <p>
-    <a href="https://arxiv.org/abs/2611.24958">📄 Read paper</a> &nbsp;·&nbsp;
-    <a href="https://aeb.win.tue.nl/codes/Andw.html#:~:text=Ad%3A%20Peter%20Adel%2C%20email%202026%2D11%2D09%20with%2013%20new%20codes.">🏅 Brouwer's Tables (13 codes)</a> &nbsp;·&nbsp;
-    <a href="https://arxiv.org/pdf/2611.24958">Download PDF</a>
-  </p>
-</div>
-<!-- RESEARCH PUBLICATIONS END -->
+</details>
 
+## 🛠️ Tech stack
 
+- **Languages** · Python, TypeScript, JavaScript, C++, QML
+- **Machine learning** · PyTorch, Hugging Face, scikit-learn, MLflow
+- **Data and visualization** · pandas, NumPy, Jupyter, D3
+- **Web and APIs** · React, Node.js, Express, FastAPI
+- **Linux desktop** · Omarchy, Hyprland, Quickshell, MPRIS
+- **Developer tools** · Git, GitHub Actions, Docker, uv
 
-###
-
-<br clear="both">
-
-<div align="center">
-  <a href="https://github.com/0PeterAdel?tab=achievements">
-    <img src="https://github-profile-trophy.vercel.app/?username=0PeterAdel&theme=onestar&no-frame=false" alt="0PeterAdel"/>
-  </a>
-</div>
-
-<br clear="both">
-
-<!--   stats -->
-<p align="center">
-  <img width="49%" src="https://raw.githubusercontent.com/0PeterAdel/0PeterAdel/main/assets/github-stats-dark.svg" alt="GitHub Stats — updated daily" />
-  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com?user=0PeterAdel&amp;theme=github-dark-blue&amp;hide_border=false&amp;border_radius=11&amp;border=30363d&amp;background=0D1117&amp;card_width=510&amp;card_height=262&amp;date_format=j%20M%20Y" alt="GitHub Streak Stats" />
-</p>
-
-<div align="center">
-  <h3>
-      <a href="https://peteradel.netlify.app" target="_blank">
-      Check out my portfolio: PeterAdel
-      </a
-  <h3>
-</div>
-
+## 📊 GitHub activity
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=65&section=footer"/>
+  <a href="https://github.com/0PeterAdel?tab=achievements">View GitHub achievements</a>
 </p>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/0PeterAdel/0PeterAdel/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/0PeterAdel/0PeterAdel/output/github-snake.svg" />
+  <img alt="Animated contribution calendar" src="https://raw.githubusercontent.com/0PeterAdel/0PeterAdel/output/github-snake.svg" />
+</picture>
 
+<p align="center">
+  <img width="410" src="https://raw.githubusercontent.com/0PeterAdel/0PeterAdel/main/assets/github-stats-dark.svg" alt="GitHub Stats — profile activity" />
+  <img width="410" src="https://github-readme-streak-stats.herokuapp.com?user=0PeterAdel&amp;theme=github-dark-blue&amp;hide_border=false&amp;border_radius=11&amp;border=30363d&amp;background=0D1117&amp;card_width=510&amp;card_height=262&amp;date_format=j%20M%20Y" alt="GitHub Streak Stats" />
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=gradient&amp;height=65&amp;section=footer" width="100%" alt="" />
+</p>
