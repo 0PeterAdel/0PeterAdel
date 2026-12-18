@@ -118,23 +118,6 @@ I constructed 13 binary constant-weight codes that improve known lower bounds. T
 - **Linux desktop** · Omarchy, Hyprland, Quickshell, MPRIS
 - **Developer tools** · Git, GitHub Actions, Docker, uv
 
-## 📊 GitHub activity
-
-<p align="center">
-  <a href="https://github.com/0PeterAdel?tab=achievements">View GitHub achievements</a>
-</p>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/0PeterAdel/0PeterAdel/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/0PeterAdel/0PeterAdel/output/github-snake.svg" />
-  <img alt="Animated contribution calendar" src="https://raw.githubusercontent.com/0PeterAdel/0PeterAdel/output/github-snake.svg" />
-</picture>
-
-<p align="center">
-  <img width="410" src="https://raw.githubusercontent.com/0PeterAdel/0PeterAdel/main/assets/github-stats-dark.svg" alt="GitHub Stats — profile activity" />
-  <img width="410" src="https://github-readme-streak-stats.herokuapp.com?user=0PeterAdel&amp;theme=github-dark-blue&amp;hide_border=false&amp;border_radius=11&amp;border=30363d&amp;background=0D1117&amp;card_width=510&amp;card_height=262&amp;date_format=j%20M%20Y" alt="GitHub Streak Stats" />
-</p>
-
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=gradient&amp;height=65&amp;section=footer" width="100%" alt="" />
 </p>
