@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/0PeterAdel/0PeterAdel/main/assets/peter-adel-orbits.svg" width="100%" alt="Peter Adel — AI Systems · Open Source · Research" />
+  <img src="https://raw.githubusercontent.com/0PeterAdel/0PeterAdel/main/assets/peter-adel-orbits.svg?v=2" width="100%" alt="Peter Adel — AI Engineer · Open Source · Research" />
 </p>
 
 <p align="center">
