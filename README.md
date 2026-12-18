@@ -1,8 +1,7 @@
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/90236635/232446433-d5540fa2-fe28-4bb8-b929-cdb51fe61336.gif" width="540" alt="" />
+  <img src="https://raw.githubusercontent.com/0PeterAdel/0PeterAdel/main/assets/peter-adel-orbits.svg" width="100%" alt="Peter Adel — AI Systems · Open Source · Research" />
 </p>
 
-<h1 align="center">Peter Adel</h1>
 <p align="center">
   Computer science student in Egypt · Open source contributor<br />
   I build tools that connect AI assistants to local computers, customize Linux desktops and test machine learning models.
