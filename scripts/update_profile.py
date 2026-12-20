@@ -23,7 +23,16 @@ STATS_PATH = Path("assets/github-stats-dark.svg")
 START = "<!-- OPEN SOURCE CONTRIBUTIONS START -->"
 END = "<!-- OPEN SOURCE CONTRIBUTIONS END -->"
 TOKEN = os.environ.get("GH_TOKEN")
-LABELS = {"CrossGL/crosstl": "CrossTL", "alltheplaces/alltheplaces": "AllThePlaces", "huggingface/huggingface_hub": "Hugging Face Hub"}
+LABELS = {
+    "CrossGL/crosstl": "CrossTL",
+    "alltheplaces/alltheplaces": "AllThePlaces",
+    "huggingface/huggingface_hub": "Hugging Face Hub",
+    "mozilla-ai/any-llm": "Mozilla AI · any-llm",
+}
+HIGHLIGHTS = {
+    "mozilla-ai/any-llm": "Enabled streaming for supported structured outputs in the Groq provider.",
+    "huggingface/huggingface_hub": "Corrected the get_discussion_details example in the community guide.",
+}
 
 def github_json(url, payload=None):
     if not TOKEN:
@@ -147,12 +156,29 @@ def render_contributions(prs, open_prs):
     grouped = defaultdict(list)
     for pr in prs:
         grouped[pr["repo"]].append(pr)
-    repos = sorted(grouped, key=lambda r: (max(p["merged"] for p in grouped[r]), r.casefold()), reverse=True)
+    highlight_order = list(HIGHLIGHTS.keys())
+    repos = sorted(
+        grouped,
+        key=lambda r: (
+            0 if r in HIGHLIGHTS else 1,
+            highlight_order.index(r) if r in HIGHLIGHTS else 999,
+            "" if r in HIGHLIGHTS else r.casefold(),
+        ),
+    )
+    # Sort non-highlight repos by latest merge date descending while keeping highlights first
+    highlight_repos = [r for r in repos if r in HIGHLIGHTS]
+    regular_repos = sorted(
+        [r for r in repos if r not in HIGHLIGHTS],
+        key=lambda r: (max(p["merged"] for p in grouped[r]), r.casefold()),
+        reverse=True,
+    )
+    repos = highlight_repos + regular_repos
     cards = []
     for repo in repos:
         recent = sorted(grouped[repo], key=lambda p: p["merged"], reverse=True)
         display = LABELS.get(repo, repo.split("/")[-1].replace("-", " "))
         count = len(recent)
+        is_highlight = repo in HIGHLIGHTS
         badges = []
         for pr in recent:
             badges.append(
@@ -161,12 +187,27 @@ def render_contributions(prs, open_prs):
                 f'src="https://img.shields.io/badge/PR%20%23{pr["number"]}-MERGED-2ea44f?style=flat-square&amp;logo=github&amp;logoColor=white" /></a>'
             )
         repo_link = f"https://github.com/{quote(repo, safe='/')}"
+        badge_slug = quote(display.replace("-", "--"), safe="")
+        if is_highlight:
+            header_badge = (
+                f'https://img.shields.io/badge/{badge_slug}-HIGHLIGHT-f59e0b'
+                f'?style=for-the-badge&amp;logo=github&amp;logoColor=white'
+            )
+            count_line = f'<b>⭐ Highlight · {count} merged PR{"s" if count != 1 else ""}</b>'
+            desc_line = escape(HIGHLIGHTS[repo][:115])
+        else:
+            header_badge = (
+                f'https://img.shields.io/badge/{badge_slug}-OPEN%20SOURCE-0e75b6'
+                f'?style=for-the-badge&amp;logo=github&amp;logoColor=white'
+            )
+            count_line = f'<b>{count} merged PR{"s" if count != 1 else ""}</b>'
+            desc_line = escape(recent[0]["title"][:115])
         card = (
             '    <td align="center" valign="top" width="50%">\n'
             f'      <a href="{repo_link}"><img alt="{escape(display, quote=True)}" '
-            f'src="https://img.shields.io/badge/{quote(display.replace("-", "--"), safe="")}-OPEN%20SOURCE-0e75b6?style=for-the-badge&amp;logo=github&amp;logoColor=white" /></a>\n'
-            f'      <p><b>{count} merged PR{"s" if count != 1 else ""}</b><br />'
-            f'<sub>{escape(recent[0]["title"][:115])}</sub></p>\n'
+            f'src="{header_badge}" /></a>\n'
+            f'      <p>{count_line}<br />'
+            f'<sub>{desc_line}</sub></p>\n'
             f'      {" &nbsp; ".join(badges)}\n'
             '    </td>'
         )
@@ -177,16 +218,22 @@ def render_contributions(prs, open_prs):
         if len(pair) == 1:
             pair[0] = pair[0].replace('width="50%"', 'colspan="2" width="100%"', 1)
         rows.append("  <tr>\n" + "\n".join(pair) + "\n  </tr>")
+    highlight_count = len(highlight_repos)
+    summary_parts = []
+    if highlight_count:
+        summary_parts.append(f'<b>⭐ {highlight_count} highlight{"s" if highlight_count != 1 else ""}</b>')
+    summary_parts.append(f'<b>{len(prs)}</b> merged PRs across <b>{len(repos)}</b> external repos')
+    summary_parts.append('Refreshed automatically via GitHub Actions')
+    summary_line = ' · '.join(summary_parts)
     return (
         f"{START}\n"
-        '<h3 align="center">🌍 Open Source Contributions</h3>\n'
-        '<p align="center">Verified merged pull requests in external communities · Refreshed automatically via GitHub Actions</p>\n'
+        '## 🌍 Open Source Contributions\n\n'
+        f'<p align="center">{summary_line}</p>\n'
         '<table align="center">\n' + "\n".join(rows) + '\n</table>\n'
         f"{render_open_prs(open_prs)}"
         f'<p align="center"><sub>Last refreshed: {datetime.now(timezone.utc):%Y-%m-%d %H:%M UTC}</sub></p>\n'
         f"{END}"
     )
-
 
 def render_stats_card():
     """Render a dark statistics card using authenticated GitHub GraphQL data."""
