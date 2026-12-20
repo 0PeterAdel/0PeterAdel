@@ -1,190 +1,200 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="412" viewBox="0 0 1280 412" role="img" aria-labelledby="hero-title hero-desc">
   <title id="hero-title">Peter Adel — AI Engineer · Open Source · Research</title>
-  <desc id="hero-desc">Frosted water-and-ice glass GitHub profile banner with live stats and profile.py card for @0PeterAdel.</desc>
+  <desc id="hero-desc">Luminous frosted ice and liquid glassmorphism GitHub profile banner with live stats and profile.py card for @0PeterAdel.</desc>
   <defs>
-    <!-- Translucent glacial water glass base (works on both dark & light themes) -->
-    <linearGradient id="glassBase" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0f2538" stop-opacity="0.72"/>
-      <stop offset="48%" stop-color="#0b1d2e" stop-opacity="0.58"/>
-      <stop offset="100%" stop-color="#123047" stop-opacity="0.68"/>
+    <!-- Luminous icy-blue liquid-glass sky gradient -->
+    <linearGradient id="iceSky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#c7e2fc"/>
+      <stop offset="38%" stop-color="#eaf4fd"/>
+      <stop offset="72%" stop-color="#b9dcfb"/>
+      <stop offset="100%" stop-color="#6caaf7"/>
     </linearGradient>
 
-    <!-- Frosted panel fill for inner cards (stats strip & profile.py) -->
-    <linearGradient id="glassPanel" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#e0f2fe" stop-opacity="0.16"/>
-      <stop offset="50%" stop-color="#bae6fd" stop-opacity="0.06"/>
-      <stop offset="100%" stop-color="#7dd3fc" stop-opacity="0.11"/>
+    <!-- Sculptural refractive blue-glass lens 1 (top-left sweeping arch) -->
+    <radialGradient id="lensBlue1" cx="35%" cy="30%" r="72%">
+      <stop offset="0%" stop-color="#93c5fd" stop-opacity="0.72"/>
+      <stop offset="55%" stop-color="#2563eb" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#1e40af" stop-opacity="0.45"/>
+    </radialGradient>
+
+    <!-- Sculptural refractive aqua-sapphire glass lens 2 (bottom-right curve) -->
+    <radialGradient id="lensBlue2" cx="42%" cy="35%" r="70%">
+      <stop offset="0%" stop-color="#bae6fd" stop-opacity="0.82"/>
+      <stop offset="55%" stop-color="#60a5fa" stop-opacity="0.58"/>
+      <stop offset="100%" stop-color="#2563eb" stop-opacity="0.52"/>
+    </radialGradient>
+
+    <!-- Soft periwinkle frost accent lens -->
+    <radialGradient id="lensFrost" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#c4b5fd" stop-opacity="0.42"/>
+      <stop offset="65%" stop-color="#93c5fd" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#dbeafe" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Milky frosted glassmorphism card fill -->
+    <linearGradient id="milkGlass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.72"/>
+      <stop offset="48%" stop-color="#f0f9ff" stop-opacity="0.52"/>
+      <stop offset="100%" stop-color="#dbeafe" stop-opacity="0.44"/>
     </linearGradient>
 
-    <!-- Subtle top-left ice specular pill fill -->
-    <linearGradient id="pillFill" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#f0f9ff" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#bae6fd" stop-opacity="0.09"/>
+    <!-- Thicker glossy bevel rim stroke -->
+    <linearGradient id="glossRim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.96"/>
+      <stop offset="35%" stop-color="#ffffff" stop-opacity="0.62"/>
+      <stop offset="70%" stop-color="#bae6fd" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.88"/>
     </linearGradient>
 
-    <!-- Carved glass border (specular white/ice top-left, softer bottom-right) -->
-    <linearGradient id="glassEdge" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.58"/>
-      <stop offset="32%" stop-color="#bae6fd" stop-opacity="0.24"/>
-      <stop offset="72%" stop-color="#38bdf8" stop-opacity="0.16"/>
-      <stop offset="100%" stop-color="#e0f2fe" stop-opacity="0.42"/>
-    </linearGradient>
-
-    <!-- Inner panel specular border -->
-    <linearGradient id="panelEdge" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#f0f9ff" stop-opacity="0.42"/>
-      <stop offset="45%" stop-color="#bae6fd" stop-opacity="0.14"/>
-      <stop offset="100%" stop-color="#e0f2fe" stop-opacity="0.22"/>
-    </linearGradient>
-
-    <!-- Diagonal liquid-water sheen sweep -->
+    <!-- Diagonal liquid sheen sweep -->
     <linearGradient id="sheenGrad" x1="0" y1="0" x2="1" y2="0.2">
-      <stop offset="0%" stop-color="#e0f2fe" stop-opacity="0"/>
-      <stop offset="48%" stop-color="#e0f2fe" stop-opacity="0.11"/>
-      <stop offset="56%" stop-color="#ffffff" stop-opacity="0.16"/>
-      <stop offset="100%" stop-color="#e0f2fe" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
     </linearGradient>
 
-    <!-- Soft top rim light reflection -->
-    <linearGradient id="topRim" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.05"/>
-      <stop offset="28%" stop-color="#ffffff" stop-opacity="0.52"/>
-      <stop offset="68%" stop-color="#bae6fd" stop-opacity="0.28"/>
-      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.04"/>
-    </linearGradient>
-
-    <!-- Water / glacial ambient mist blooms -->
-    <radialGradient id="iceBloom1" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#7dd3fc" stop-opacity="0.34"/>
-      <stop offset="60%" stop-color="#38bdf8" stop-opacity="0.10"/>
-      <stop offset="100%" stop-color="#0c4a6e" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="iceBloom2" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#e0f2fe" stop-opacity="0.26"/>
-      <stop offset="55%" stop-color="#93c5fd" stop-opacity="0.09"/>
-      <stop offset="100%" stop-color="#0c4a6e" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="iceBloom3" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#a5f3fc" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#082f49" stop-opacity="0"/>
-    </radialGradient>
-
-    <filter id="mistBlur" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="44"/>
+    <!-- Crystalline frost texture (inspired by frosted ice crystals) -->
+    <filter id="frostGrain" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.68" numOctaves="3" seed="7" result="noise"/>
+      <feColorMatrix type="matrix" values="
+        0.92 0    0    0 0.08
+        0    0.96 0    0 0.04
+        0    0    1    0 0
+        0    0    0    0.16 0" in="noise" result="iceNoise"/>
+      <feComposite in="iceNoise" in2="SourceGraphic" operator="in"/>
     </filter>
-    <filter id="txtShadow" x="-10%" y="-10%" width="120%" height="130%">
-      <feDropShadow dx="0" dy="1.5" stdDeviation="2.2" flood-color="#04111d" flood-opacity="0.42"/>
+
+    <!-- Soft glass elevation shadow -->
+    <filter id="glassShadow" x="-10%" y="-10%" width="124%" height="130%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#1e40af" flood-opacity="0.14"/>
+    </filter>
+    <filter id="softBlur" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="20"/>
     </filter>
     <clipPath id="cardClip">
-      <rect x="1" y="1" width="1278" height="410" rx="20"/>
+      <rect x="1" y="1" width="1278" height="410" rx="22"/>
     </clipPath>
   </defs>
   <style>
     @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
     @keyframes fadeUp { from { opacity: 0.01; transform: translateY(5px); } to { opacity: 1; transform: translateY(0); } }
-    @keyframes drift1 { 0%,100% { transform: translate(0px, 0px); } 50% { transform: translate(28px, -16px); } }
-    @keyframes drift2 { 0%,100% { transform: translate(0px, 0px); } 50% { transform: translate(-24px, 18px); } }
-    @keyframes sheen { 0% { transform: translateX(-520px) skewX(-18deg); } 100% { transform: translateX(1580px) skewX(-18deg); } }
+    @keyframes driftSlow { 0%,100% { transform: translate(0px, 0px); } 50% { transform: translate(18px, -12px); } }
+    @keyframes driftAlt { 0%,100% { transform: translate(0px, 0px); } 50% { transform: translate(-16px, 14px); } }
+    @keyframes sheen { 0% { transform: translateX(-480px) skewX(-18deg); } 100% { transform: translateX(1620px) skewX(-18deg); } }
     .cursor { animation: blink 1.15s steps(1) infinite; }
     .col { animation: fadeUp 0.6s cubic-bezier(0.22,1,0.36,1) both; }
     .term-card { animation: fadeUp 0.65s cubic-bezier(0.22,1,0.36,1) 0.14s both; }
-    .mist-a { animation: drift1 16s ease-in-out infinite; }
-    .mist-b { animation: drift2 20s ease-in-out infinite; }
+    .lens-a { animation: driftSlow 14s ease-in-out infinite; }
+    .lens-b { animation: driftAlt 17s ease-in-out infinite; }
     .water-sheen { animation: sheen 11s ease-in-out infinite; }
     @media (prefers-reduced-motion: reduce) {
-      .cursor,.col,.term-card,.mist-a,.mist-b,.water-sheen { animation: none !important; }
+      .cursor,.col,.term-card,.lens-a,.lens-b,.water-sheen { animation: none !important; }
     }
   </style>
 
   <g clip-path="url(#cardClip)">
-    <!-- Transparent frosted glacial glass base -->
-    <rect width="1280" height="412" fill="url(#glassBase)"/>
+    <!-- Base icy sky -->
+    <rect width="1280" height="412" fill="url(#iceSky)"/>
 
-    <!-- Soft drifting water/ice caustics behind the glass -->
-    <g filter="url(#mistBlur)">
-      <ellipse class="mist-a" cx="220" cy="64" rx="280" ry="170" fill="url(#iceBloom1)"/>
-      <ellipse class="mist-b" cx="1060" cy="110" rx="300" ry="190" fill="url(#iceBloom2)"/>
-      <ellipse class="mist-a" cx="760" cy="390" rx="270" ry="140" fill="url(#iceBloom3)"/>
+    <!-- Sculptural 3D refractive liquid-glass forms behind the frosted cards -->
+    <g class="lens-a">
+      <ellipse cx="140" cy="40" rx="340" ry="215" fill="url(#lensBlue1)" stroke="#ffffff" stroke-opacity="0.72" stroke-width="2.5"/>
+      <ellipse cx="140" cy="40" rx="332" ry="207" fill="none" stroke="#dbeafe" stroke-opacity="0.45" stroke-width="1"/>
     </g>
 
-    <!-- Ultra-subtle diagonal frosted reflection across the pane -->
-    <rect class="water-sheen" x="0" y="-40" width="260" height="500" fill="url(#sheenGrad)"/>
-
-    <!-- Top horizontal liquid-glass rim highlight -->
-    <line x1="24" y1="2" x2="1256" y2="2" stroke="url(#topRim)" stroke-width="1.2"/>
-
-    <!-- Left column: crisp frosted @username pill, name, subtitle, divider, glass stats strip -->
-    <g>
-      <rect x="64" y="54" width="144" height="32" rx="16" fill="url(#pillFill)" stroke="url(#panelEdge)" stroke-width="1"/>
-      <text x="136" y="75" text-anchor="middle" fill="#f8fcff" font-size="14" font-weight="600" letter-spacing="0.2" filter="url(#txtShadow)" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace">@0PeterAdel</text>
+    <g class="lens-b">
+      <ellipse cx="1110" cy="360" rx="390" ry="255" fill="url(#lensBlue2)" stroke="#ffffff" stroke-opacity="0.78" stroke-width="2.5"/>
+      <ellipse cx="1110" cy="360" rx="381" ry="246" fill="none" stroke="#e0f2fe" stroke-opacity="0.5" stroke-width="1"/>
     </g>
 
-    <text x="62" y="170" fill="#f8fcff" font-size="68" font-weight="700" letter-spacing="-2.2" filter="url(#txtShadow)" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif">Peter Adel</text>
-    <text x="65" y="212" fill="#d8ecf8" fill-opacity="0.9" font-size="19.5" font-weight="400" letter-spacing="0.2" filter="url(#txtShadow)" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif">
-      AI Engineer<tspan fill="#7dd3fc" fill-opacity="0.7">  /  </tspan>Open Source<tspan fill="#7dd3fc" fill-opacity="0.7">  /  </tspan>Research
+    <!-- Soft periwinkle frost bloom behind the center-left cards -->
+    <ellipse cx="520" cy="240" rx="260" ry="180" fill="url(#lensFrost)" filter="url(#softBlur)"/>
+
+    <!-- Delicate crystalline frost bubble highlights (reference ice glass feel) -->
+    <g fill="#ffffff" fill-opacity="0.22" stroke="#ffffff" stroke-opacity="0.6" stroke-width="1">
+      <circle cx="798" cy="112" r="22" class="lens-a"/>
+      <circle cx="788" cy="104" r="5" fill="#ffffff" fill-opacity="0.72" stroke="none" class="lens-a"/>
+      <circle cx="62" cy="336" r="28" class="lens-b"/>
+      <circle cx="51" cy="326" r="6" fill="#ffffff" fill-opacity="0.68" stroke="none" class="lens-b"/>
+    </g>
+
+    <!-- Subtle real crystalline frost grain layer across the entire icy pane -->
+    <rect width="1280" height="412" fill="#e0f2fe" filter="url(#frostGrain)" opacity="0.65"/>
+
+    <!-- Subtle moving frosted glass light sweep -->
+    <rect class="water-sheen" x="0" y="-40" width="240" height="500" fill="url(#sheenGrad)"/>
+
+    <!-- Left column: crisp frosted @username pill, bold navy name, subtitle, milky glass stats strip -->
+    <g filter="url(#glassShadow)">
+      <rect x="64" y="54" width="146" height="34" rx="17" fill="url(#milkGlass)" stroke="url(#glossRim)" stroke-width="1.6"/>
+      <text x="137" y="76" text-anchor="middle" fill="#0b1f3a" font-size="14" font-weight="700" letter-spacing="0.2" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace">@0PeterAdel</text>
+    </g>
+
+    <text x="62" y="170" fill="#0b1f3a" font-size="68" font-weight="800" letter-spacing="-2.2" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif">Peter Adel</text>
+    <text x="65" y="212" fill="#1e3a5f" font-size="19.5" font-weight="500" letter-spacing="0.2" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif">
+      AI Engineer<tspan fill="#2563eb" fill-opacity="0.55">  /  </tspan>Open Source<tspan fill="#2563eb" fill-opacity="0.55">  /  </tspan>Research
     </text>
 
-    <rect x="64" y="242" width="48" height="2.2" rx="1.1" fill="#bae6fd" fill-opacity="0.85"/>
-    <line x1="120" y1="243" x2="776" y2="243" stroke="#e0f2fe" stroke-opacity="0.2" stroke-width="1"/>
+    <rect x="64" y="242" width="52" height="3" rx="1.5" fill="#2563eb" fill-opacity="0.8"/>
+    <line x1="124" y1="243.5" x2="776" y2="243.5" stroke="#ffffff" stroke-opacity="0.65" stroke-width="1"/>
 
-    <!-- Unified Frosted Ice Stats Strip -->
-    <rect x="64" y="282" width="712" height="84" rx="14" fill="url(#glassPanel)" stroke="url(#panelEdge)" stroke-width="1"/>
-    <line x1="82" y1="283" x2="758" y2="283" stroke="#ffffff" stroke-opacity="0.28" stroke-width="0.9"/>
+    <!-- Unified Milky Frosted Glass Stats Strip -->
+    <g filter="url(#glassShadow)">
+      <rect x="64" y="280" width="712" height="86" rx="16" fill="url(#milkGlass)" stroke="url(#glossRim)" stroke-width="1.8"/>
+    </g>
     <g class="col" style="animation-delay:0.06s">
-      <g transform="translate(86 301)"><circle cx="8" cy="8" r="2.4" fill="none" stroke="#e0f2fe" stroke-width="1.5"/><line x1="1.5" y1="8" x2="5.6" y2="8" stroke="#e0f2fe" stroke-width="1.5" stroke-linecap="round"/><line x1="10.4" y1="8" x2="14.5" y2="8" stroke="#e0f2fe" stroke-width="1.5" stroke-linecap="round"/></g>
-      <text x="110" y="314" fill="#d6eaf8" fill-opacity="0.84" font-size="11.5" font-weight="500" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif">Contributions</text>
-      <text x="86" y="348" fill="#f8fcff" font-size="28" font-weight="700" letter-spacing="-0.6" filter="url(#txtShadow)" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif">1,715</text>
+      <g transform="translate(86 300)"><circle cx="8" cy="8" r="2.4" fill="none" stroke="#1d4ed8" stroke-width="1.6"/><line x1="1.5" y1="8" x2="5.6" y2="8" stroke="#1d4ed8" stroke-width="1.6" stroke-linecap="round"/><line x1="10.4" y1="8" x2="14.5" y2="8" stroke="#1d4ed8" stroke-width="1.6" stroke-linecap="round"/></g>
+      <text x="110" y="313" fill="#2b4c73" font-size="11.5" font-weight="600" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif">Contributions</text>
+      <text x="86" y="348" fill="#0b1f3a" font-size="28" font-weight="800" letter-spacing="-0.6" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif">1,715</text>
     </g>
-    <line x1="242" y1="298" x2="242" y2="350" stroke="#e0f2fe" stroke-opacity="0.18" stroke-width="1"/>
+    <line x1="242" y1="298" x2="242" y2="348" stroke="#ffffff" stroke-opacity="0.58" stroke-width="1"/>
     <g class="col" style="animation-delay:0.14s">
-      <g transform="translate(264 301)"><circle cx="4.5" cy="4" r="1.8" fill="none" stroke="#bae6fd" stroke-width="1.5"/><circle cx="4.5" cy="12" r="1.8" fill="none" stroke="#bae6fd" stroke-width="1.5"/><circle cx="11.8" cy="10.5" r="1.8" fill="none" stroke="#bae6fd" stroke-width="1.5"/><line x1="4.5" y1="5.8" x2="4.5" y2="10.2" stroke="#bae6fd" stroke-width="1.5"/><path d="M4.5 6 C4.5 8.8, 7.6 10.5, 10 10.5" fill="none" stroke="#bae6fd" stroke-width="1.5"/></g>
-      <text x="288" y="314" fill="#d6eaf8" fill-opacity="0.84" font-size="11.5" font-weight="500" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif">Merged PRs</text>
-      <text x="264" y="348" fill="#f8fcff" font-size="28" font-weight="700" letter-spacing="-0.6" filter="url(#txtShadow)" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif">208</text>
+      <g transform="translate(264 300)"><circle cx="4.5" cy="4" r="1.8" fill="none" stroke="#2563eb" stroke-width="1.6"/><circle cx="4.5" cy="12" r="1.8" fill="none" stroke="#2563eb" stroke-width="1.6"/><circle cx="11.8" cy="10.5" r="1.8" fill="none" stroke="#2563eb" stroke-width="1.6"/><line x1="4.5" y1="5.8" x2="4.5" y2="10.2" stroke="#2563eb" stroke-width="1.6"/><path d="M4.5 6 C4.5 8.8, 7.6 10.5, 10 10.5" fill="none" stroke="#2563eb" stroke-width="1.6"/></g>
+      <text x="288" y="313" fill="#2b4c73" font-size="11.5" font-weight="600" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif">Merged PRs</text>
+      <text x="264" y="348" fill="#0b1f3a" font-size="28" font-weight="800" letter-spacing="-0.6" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif">208</text>
     </g>
-    <line x1="420" y1="298" x2="420" y2="350" stroke="#e0f2fe" stroke-opacity="0.18" stroke-width="1"/>
+    <line x1="420" y1="298" x2="420" y2="348" stroke="#ffffff" stroke-opacity="0.58" stroke-width="1"/>
     <g class="col" style="animation-delay:0.22s">
-      <g transform="translate(442 301)"><path d="M8 1.8 L13.5 5 L13.5 11 L8 14.2 L2.5 11 L2.5 5 Z" fill="none" stroke="#bae6fd" stroke-width="1.4" stroke-linejoin="round"/><path d="M2.5 5 L8 8.2 L13.5 5 M8 8.2 L8 14.2" fill="none" stroke="#bae6fd" stroke-width="1.2" stroke-opacity="0.78"/></g>
-      <text x="466" y="314" fill="#d6eaf8" fill-opacity="0.84" font-size="11.5" font-weight="500" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif">Public repos</text>
-      <text x="442" y="348" fill="#f8fcff" font-size="28" font-weight="700" letter-spacing="-0.6" filter="url(#txtShadow)" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif">44</text>
+      <g transform="translate(442 300)"><path d="M8 1.8 L13.5 5 L13.5 11 L8 14.2 L2.5 11 L2.5 5 Z" fill="none" stroke="#2563eb" stroke-width="1.5" stroke-linejoin="round"/><path d="M2.5 5 L8 8.2 L13.5 5 M8 8.2 L8 14.2" fill="none" stroke="#2563eb" stroke-width="1.3" stroke-opacity="0.78"/></g>
+      <text x="466" y="313" fill="#2b4c73" font-size="11.5" font-weight="600" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif">Public repos</text>
+      <text x="442" y="348" fill="#0b1f3a" font-size="28" font-weight="800" letter-spacing="-0.6" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif">44</text>
     </g>
-    <line x1="598" y1="298" x2="598" y2="350" stroke="#e0f2fe" stroke-opacity="0.18" stroke-width="1"/>
+    <line x1="598" y1="298" x2="598" y2="348" stroke="#ffffff" stroke-opacity="0.58" stroke-width="1"/>
     <g class="col" style="animation-delay:0.30s">
-      <g transform="translate(620 301)"><circle cx="6" cy="5.8" r="2.2" fill="none" stroke="#bae6fd" stroke-width="1.4"/><path d="M2 13.2 C2 10.6, 3.8 9.4, 6 9.4 C8.2 9.4, 10 10.6, 10 13.2" fill="none" stroke="#bae6fd" stroke-width="1.4" stroke-linecap="round"/><circle cx="11.4" cy="6.4" r="1.7" fill="none" stroke="#bae6fd" stroke-width="1.3" stroke-opacity="0.8"/><path d="M10.8 9.5 C12.4 9.7, 13.8 10.8, 14 13" fill="none" stroke="#bae6fd" stroke-width="1.3" stroke-linecap="round" stroke-opacity="0.8"/></g>
-      <text x="644" y="314" fill="#d6eaf8" fill-opacity="0.84" font-size="11.5" font-weight="500" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif">Followers</text>
-      <text x="620" y="348" fill="#f8fcff" font-size="28" font-weight="700" letter-spacing="-0.6" filter="url(#txtShadow)" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif">35</text>
+      <g transform="translate(620 300)"><circle cx="6" cy="5.8" r="2.2" fill="none" stroke="#2563eb" stroke-width="1.5"/><path d="M2 13.2 C2 10.6, 3.8 9.4, 6 9.4 C8.2 9.4, 10 10.6, 10 13.2" fill="none" stroke="#2563eb" stroke-width="1.5" stroke-linecap="round"/><circle cx="11.4" cy="6.4" r="1.7" fill="none" stroke="#2563eb" stroke-width="1.4" stroke-opacity="0.8"/><path d="M10.8 9.5 C12.4 9.7, 13.8 10.8, 14 13" fill="none" stroke="#2563eb" stroke-width="1.4" stroke-linecap="round" stroke-opacity="0.8"/></g>
+      <text x="644" y="313" fill="#2b4c73" font-size="11.5" font-weight="600" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif">Followers</text>
+      <text x="620" y="348" fill="#0b1f3a" font-size="28" font-weight="800" letter-spacing="-0.6" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif">35</text>
     </g>
 
-    <!-- Right column: Frosted Glass profile.py Terminal Card -->
-    <g class="term-card">
-      <rect x="828" y="54" width="388" height="312" rx="14" fill="url(#glassPanel)" stroke="url(#panelEdge)" stroke-width="1"/>
-      <line x1="846" y1="55" x2="1198" y2="55" stroke="#ffffff" stroke-opacity="0.32" stroke-width="0.9"/>
-      <!-- Frosted monochrome window dots -->
-      <circle cx="852" cy="76" r="4.2" fill="#e0f2fe" fill-opacity="0.35"/>
-      <circle cx="868" cy="76" r="4.2" fill="#e0f2fe" fill-opacity="0.28"/>
-      <circle cx="884" cy="76" r="4.2" fill="#e0f2fe" fill-opacity="0.22"/>
-      <text x="1022" y="80" text-anchor="middle" fill="#cfe6f5" fill-opacity="0.8" font-size="11.5" font-weight="500" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace">profile.py</text>
-      <line x1="828" y1="98" x2="1216" y2="98" stroke="#e0f2fe" stroke-opacity="0.16" stroke-width="1"/>
+    <!-- Right column: Milky Frosted Glass profile.py Terminal Card -->
+    <g class="term-card" filter="url(#glassShadow)">
+      <rect x="828" y="54" width="388" height="312" rx="18" fill="url(#milkGlass)" stroke="url(#glossRim)" stroke-width="1.8"/>
+      <!-- Glass window dots -->
+      <circle cx="852" cy="76" r="4.4" fill="#1d4ed8" fill-opacity="0.34"/>
+      <circle cx="868" cy="76" r="4.4" fill="#3b82f6" fill-opacity="0.30"/>
+      <circle cx="884" cy="76" r="4.4" fill="#60a5fa" fill-opacity="0.36"/>
+      <text x="1022" y="80" text-anchor="middle" fill="#2b4c73" font-size="11.5" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace">profile.py</text>
+      <line x1="828" y1="98" x2="1216" y2="98" stroke="#ffffff" stroke-opacity="0.62" stroke-width="1"/>
 
-      <!-- Crisp frosted syntax colors -->
-      <g font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="13.5" filter="url(#txtShadow)">
-        <text x="854" y="132"><tspan fill="#7dd3fc">class</tspan><tspan fill="#f8fcff"> PeterAdel</tspan><tspan fill="#94b8d0">:</tspan></text>
-        <text x="876" y="159"><tspan fill="#dcecf7">role</tspan><tspan fill="#94b8d0"> = </tspan><tspan fill="#b6f0e0">"AI Engineer"</tspan></text>
-        <text x="876" y="186"><tspan fill="#dcecf7">focus</tspan><tspan fill="#94b8d0"> = [</tspan></text>
-        <text x="898" y="211"><tspan fill="#b6f0e0">"Android AI agents"</tspan><tspan fill="#94b8d0">,</tspan></text>
-        <text x="898" y="236"><tspan fill="#b6f0e0">"MCP &amp; local tooling"</tspan><tspan fill="#94b8d0">,</tspan></text>
-        <text x="898" y="261"><tspan fill="#b6f0e0">"Linux desktop"</tspan><tspan fill="#94b8d0">,</tspan></text>
-        <text x="876" y="286"><tspan fill="#94b8d0">]</tspan></text>
-        <text x="876" y="313"><tspan fill="#dcecf7">paper</tspan><tspan fill="#94b8d0"> = </tspan><tspan fill="#b6f0e0">"arXiv:2611.24958"</tspan></text>
+      <!-- Crisp deep-ink syntax highlighting on frosted ice glass -->
+      <g font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="13.5" font-weight="500">
+        <text x="854" y="132"><tspan fill="#1d4ed8" font-weight="700">class</tspan><tspan fill="#0b1f3a" font-weight="700"> PeterAdel</tspan><tspan fill="#527193">:</tspan></text>
+        <text x="876" y="159"><tspan fill="#1e3a5f">role</tspan><tspan fill="#527193"> = </tspan><tspan fill="#0f766e">"AI Engineer"</tspan></text>
+        <text x="876" y="186"><tspan fill="#1e3a5f">focus</tspan><tspan fill="#527193"> = [</tspan></text>
+        <text x="898" y="211"><tspan fill="#0f766e">"Android AI agents"</tspan><tspan fill="#527193">,</tspan></text>
+        <text x="898" y="236"><tspan fill="#0f766e">"MCP &amp; local tooling"</tspan><tspan fill="#527193">,</tspan></text>
+        <text x="898" y="261"><tspan fill="#0f766e">"Linux desktop"</tspan><tspan fill="#527193">,</tspan></text>
+        <text x="876" y="286"><tspan fill="#527193">]</tspan></text>
+        <text x="876" y="313"><tspan fill="#1e3a5f">paper</tspan><tspan fill="#527193"> = </tspan><tspan fill="#0f766e">"arXiv:2611.24958"</tspan></text>
       </g>
 
-      <line x1="828" y1="330" x2="1216" y2="330" stroke="#e0f2fe" stroke-opacity="0.16" stroke-width="1"/>
-      <text x="854" y="352" fill="#7dd3fc" font-size="12" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace">&gt;</text>
-      <text x="872" y="352" fill="#d8ecf8" fill-opacity="0.88" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace">open_source=True</text>
-      <rect class="cursor" x="994" y="341" width="7" height="14" rx="1" fill="#e0f2fe"/>
+      <line x1="828" y1="330" x2="1216" y2="330" stroke="#ffffff" stroke-opacity="0.62" stroke-width="1"/>
+      <text x="854" y="352" fill="#1d4ed8" font-size="12" font-weight="700" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace">&gt;</text>
+      <text x="872" y="352" fill="#1e3a5f" font-size="12" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace">open_source=True</text>
+      <rect class="cursor" x="994" y="341" width="7" height="14" rx="1" fill="#1d4ed8"/>
     </g>
   </g>
 
-  <!-- Crisp specular outer glass edge + faint inner frost lip -->
-  <rect x="2" y="2" width="1276" height="408" rx="19" fill="none" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1"/>
-  <rect x="1" y="1" width="1278" height="410" rx="20" fill="none" stroke="url(#glassEdge)" stroke-width="1.3"/>
+  <!-- Crisp outer glossy carved-ice bevel border -->
+  <rect x="1" y="1" width="1278" height="410" rx="22" fill="none" stroke="url(#glossRim)" stroke-width="2"/>
 </svg>
