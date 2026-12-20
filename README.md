@@ -102,31 +102,34 @@ I constructed 13 binary constant-weight codes that improve known lower bounds. T
 <p align="center"><sub>Last refreshed: 2026-12-20 15:14 UTC</sub></p>
 <!-- OPEN SOURCE CONTRIBUTIONS END -->
 
-## 🛠️ Tech stack & GitHub stats
+## 🛠️ Tech stack
 
 <table>
   <tr>
-    <td width="58%" valign="middle">
-      <p>
-        <sub><b>Languages</b></sub><br />
-        <img alt="Python" src="https://img.shields.io/badge/Python-161b22?style=flat-square&amp;logo=python&amp;logoColor=3776AB" /> <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-161b22?style=flat-square&amp;logo=kotlin&amp;logoColor=7F52FF" /> <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-161b22?style=flat-square&amp;logo=typescript&amp;logoColor=3178C6" /> <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-161b22?style=flat-square&amp;logo=javascript&amp;logoColor=F7DF1E" /> <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-161b22?style=flat-square&amp;logo=cplusplus&amp;logoColor=00599C" /> <img alt="QML" src="https://img.shields.io/badge/QML-161b22?style=flat-square&amp;logo=qt&amp;logoColor=41CD52" /><br />
-        <sub><b>Machine learning</b></sub><br />
-        <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-161b22?style=flat-square&amp;logo=pytorch&amp;logoColor=EE4C2C" /> <img alt="Hugging Face" src="https://img.shields.io/badge/Hugging%20Face-161b22?style=flat-square&amp;logo=huggingface&amp;logoColor=FFD21E" /> <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-161b22?style=flat-square&amp;logo=scikitlearn&amp;logoColor=F7931E" /> <img alt="MLflow" src="https://img.shields.io/badge/MLflow-161b22?style=flat-square&amp;logo=mlflow&amp;logoColor=0194E2" /><br />
-        <sub><b>Data &amp; viz</b></sub><br />
-        <img alt="pandas" src="https://img.shields.io/badge/pandas-161b22?style=flat-square&amp;logo=pandas&amp;logoColor=ffffff" /> <img alt="NumPy" src="https://img.shields.io/badge/NumPy-161b22?style=flat-square&amp;logo=numpy&amp;logoColor=4DABCF" /> <img alt="Jupyter" src="https://img.shields.io/badge/Jupyter-161b22?style=flat-square&amp;logo=jupyter&amp;logoColor=F37626" /> <img alt="D3" src="https://img.shields.io/badge/D3-161b22?style=flat-square&amp;logo=d3&amp;logoColor=F9A03C" /><br />
-        <sub><b>Web &amp; APIs</b></sub><br />
-        <img alt="React" src="https://img.shields.io/badge/React-161b22?style=flat-square&amp;logo=react&amp;logoColor=61DAFB" /> <img alt="Node.js" src="https://img.shields.io/badge/Node.js-161b22?style=flat-square&amp;logo=nodedotjs&amp;logoColor=5FA04E" /> <img alt="Express" src="https://img.shields.io/badge/Express-161b22?style=flat-square&amp;logo=express&amp;logoColor=ffffff" /> <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-161b22?style=flat-square&amp;logo=fastapi&amp;logoColor=009688" /><br />
-        <sub><b>Linux desktop</b></sub><br />
-        <img alt="Omarchy" src="https://img.shields.io/badge/Omarchy-161b22?style=flat-square&amp;logo=archlinux&amp;logoColor=1793D1" /> <img alt="Hyprland" src="https://img.shields.io/badge/Hyprland-161b22?style=flat-square&amp;logo=hyprland&amp;logoColor=58E1FF" /> <img alt="Quickshell" src="https://img.shields.io/badge/Quickshell-161b22?style=flat-square" /> <img alt="MPRIS" src="https://img.shields.io/badge/MPRIS-161b22?style=flat-square" /><br />
-        <sub><b>Developer tools</b></sub><br />
-        <img alt="Git" src="https://img.shields.io/badge/Git-161b22?style=flat-square&amp;logo=git&amp;logoColor=F05032" /> <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-161b22?style=flat-square&amp;logo=githubactions&amp;logoColor=2088FF" /> <img alt="Docker" src="https://img.shields.io/badge/Docker-161b22?style=flat-square&amp;logo=docker&amp;logoColor=2496ED" /> <img alt="uv" src="https://img.shields.io/badge/uv-161b22?style=flat-square&amp;logo=uv&amp;logoColor=DE5FE9" />
-      </p>
+    <td width="50%" valign="top">
+      <p><sub><b>Languages</b></sub><br />
+      <img alt="Python" src="https://img.shields.io/badge/Python-161b22?style=flat-square&amp;logo=python&amp;logoColor=3776AB" /> <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-161b22?style=flat-square&amp;logo=kotlin&amp;logoColor=7F52FF" /> <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-161b22?style=flat-square&amp;logo=typescript&amp;logoColor=3178C6" /> <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-161b22?style=flat-square&amp;logo=javascript&amp;logoColor=F7DF1E" /> <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-161b22?style=flat-square&amp;logo=cplusplus&amp;logoColor=00599C" /> <img alt="QML" src="https://img.shields.io/badge/QML-161b22?style=flat-square&amp;logo=qt&amp;logoColor=41CD52" /></p>
+      <p><sub><b>Machine learning</b></sub><br />
+      <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-161b22?style=flat-square&amp;logo=pytorch&amp;logoColor=EE4C2C" /> <img alt="Hugging Face" src="https://img.shields.io/badge/Hugging%20Face-161b22?style=flat-square&amp;logo=huggingface&amp;logoColor=FFD21E" /> <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-161b22?style=flat-square&amp;logo=scikitlearn&amp;logoColor=F7931E" /> <img alt="MLflow" src="https://img.shields.io/badge/MLflow-161b22?style=flat-square&amp;logo=mlflow&amp;logoColor=0194E2" /></p>
+      <p><sub><b>Data &amp; visualization</b></sub><br />
+      <img alt="pandas" src="https://img.shields.io/badge/pandas-161b22?style=flat-square&amp;logo=pandas&amp;logoColor=ffffff" /> <img alt="NumPy" src="https://img.shields.io/badge/NumPy-161b22?style=flat-square&amp;logo=numpy&amp;logoColor=4DABCF" /> <img alt="Jupyter" src="https://img.shields.io/badge/Jupyter-161b22?style=flat-square&amp;logo=jupyter&amp;logoColor=F37626" /> <img alt="D3" src="https://img.shields.io/badge/D3-161b22?style=flat-square&amp;logo=d3&amp;logoColor=F9A03C" /></p>
     </td>
-    <td width="42%" align="center" valign="middle">
-      <img src="https://raw.githubusercontent.com/0PeterAdel/0PeterAdel/main/assets/github-stats-dark.svg" width="100%" alt="GitHub statistics for 0PeterAdel" />
+    <td width="50%" valign="top">
+      <p><sub><b>Web &amp; APIs</b></sub><br />
+      <img alt="React" src="https://img.shields.io/badge/React-161b22?style=flat-square&amp;logo=react&amp;logoColor=61DAFB" /> <img alt="Node.js" src="https://img.shields.io/badge/Node.js-161b22?style=flat-square&amp;logo=nodedotjs&amp;logoColor=5FA04E" /> <img alt="Express" src="https://img.shields.io/badge/Express-161b22?style=flat-square&amp;logo=express&amp;logoColor=ffffff" /> <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-161b22?style=flat-square&amp;logo=fastapi&amp;logoColor=009688" /></p>
+      <p><sub><b>Linux desktop</b></sub><br />
+      <img alt="Omarchy" src="https://img.shields.io/badge/Omarchy-161b22?style=flat-square&amp;logo=archlinux&amp;logoColor=1793D1" /> <img alt="Hyprland" src="https://img.shields.io/badge/Hyprland-161b22?style=flat-square&amp;logo=hyprland&amp;logoColor=58E1FF" /> <img alt="Quickshell" src="https://img.shields.io/badge/Quickshell-161b22?style=flat-square" /> <img alt="MPRIS" src="https://img.shields.io/badge/MPRIS-161b22?style=flat-square" /></p>
+      <p><sub><b>Developer tools</b></sub><br />
+      <img alt="Git" src="https://img.shields.io/badge/Git-161b22?style=flat-square&amp;logo=git&amp;logoColor=F05032" /> <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-161b22?style=flat-square&amp;logo=githubactions&amp;logoColor=2088FF" /> <img alt="Docker" src="https://img.shields.io/badge/Docker-161b22?style=flat-square&amp;logo=docker&amp;logoColor=2496ED" /> <img alt="uv" src="https://img.shields.io/badge/uv-161b22?style=flat-square&amp;logo=uv&amp;logoColor=DE5FE9" /></p>
     </td>
   </tr>
 </table>
+
+## 📊 GitHub stats
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/0PeterAdel/0PeterAdel/main/assets/github-stats-dark.svg" width="460" alt="GitHub statistics for 0PeterAdel" />
+</p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=gradient&amp;height=65&amp;section=footer" width="100%" alt="" />
