@@ -15,8 +15,8 @@ on:
       - tests/test_profile.py
   schedule:
     # External repository merges cannot trigger this repository directly.
-    # Poll twice per hour; scheduled runs may still be delayed by GitHub.
-    - cron: "13,43 * * * *"
+    # Poll every 6 hours; scheduled runs may still be delayed by GitHub.
+    - cron: "13 */6 * * *"
   workflow_dispatch:
 
 permissions:
