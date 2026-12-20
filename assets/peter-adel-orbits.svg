@@ -1,207 +1,118 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-labelledby="hero-title hero-desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="412" viewBox="0 0 1280 412" role="img" aria-labelledby="hero-title hero-desc">
   <title id="hero-title">Peter Adel — AI Engineer · Open Source · Research</title>
-  <desc id="hero-desc">Animated geometric GitHub profile banner with live GitHub statistics for @0PeterAdel.</desc>
+  <desc id="hero-desc">Minimalist geometric GitHub profile banner with live stats for @0PeterAdel.</desc>
   <defs>
-    <radialGradient id="sky" cx="77%" cy="49%" r="60%">
-      <stop offset="0%" stop-color="#0b2452"/>
-      <stop offset="48%" stop-color="#06132c"/>
-      <stop offset="100%" stop-color="#010511"/>
+    <radialGradient id="ambient" cx="84%" cy="46%" r="48%">
+      <stop offset="0%" stop-color="#171b24"/>
+      <stop offset="100%" stop-color="#0c0d0f"/>
     </radialGradient>
-    <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#00dffc" stop-opacity="0.55"/>
-      <stop offset="38%" stop-color="#236ce8" stop-opacity="0.28"/>
-      <stop offset="100%" stop-color="#010511" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="frameEdge" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#236ce8" stop-opacity="0.72"/>
-      <stop offset="45%" stop-color="#00dffc" stop-opacity="0.52"/>
-      <stop offset="100%" stop-color="#2151aa" stop-opacity="0.72"/>
-    </linearGradient>
-    <linearGradient id="tileEdge" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#00dffc" stop-opacity="0.38"/>
-      <stop offset="55%" stop-color="#236ce8" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#2151aa" stop-opacity="0.4"/>
-    </linearGradient>
-    <linearGradient id="orbitBlue" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#236ce8"/>
-      <stop offset="50%" stop-color="#64acff"/>
-      <stop offset="100%" stop-color="#00dffc"/>
-    </linearGradient>
-    <linearGradient id="dividerGrad" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#00dffc" stop-opacity="0.9"/>
-      <stop offset="55%" stop-color="#236ce8" stop-opacity="0.55"/>
-      <stop offset="100%" stop-color="#236ce8" stop-opacity="0"/>
-    </linearGradient>
-    <linearGradient id="gridFadeGrad" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.16"/>
-      <stop offset="65%" stop-color="#ffffff" stop-opacity="0.45"/>
-      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.12"/>
-    </linearGradient>
-    <pattern id="bpGrid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#236ce8" stroke-width="0.6" stroke-opacity="0.26"/>
-    </pattern>
-    <mask id="gridMask">
-      <rect width="1280" height="420" fill="url(#gridFadeGrad)"/>
-    </mask>
-    <clipPath id="outerClip">
-      <rect x="1" y="1" width="1278" height="418" rx="20"/>
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="1278" height="410" rx="16"/>
     </clipPath>
-    <filter id="glowSoft" x="-40%" y="-40%" width="180%" height="180%">
-      <feGaussianBlur stdDeviation="3.2" result="blur"/>
-      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-    <path id="satPath1" d="M 755 205 A 240 68 0 1 1 1235 205 A 240 68 0 1 1 755 205"/>
-    <path id="satPath2" d="M 815 205 A 180 54 0 1 1 1175 205 A 180 54 0 1 1 815 205"/>
-    <path id="satPath3" d="M 870 205 A 125 38 0 1 1 1120 205 A 125 38 0 1 1 870 205"/>
   </defs>
   <style>
-    @keyframes flow { to { stroke-dashoffset: -480; } }
-    @keyframes flowRev { to { stroke-dashoffset: 480; } }
-    @keyframes spinSlow { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
-    @keyframes spinRev { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
-    @keyframes pulseCore { 0%,100% { opacity: 0.72; transform: scale(1); } 50% { opacity: 1; transform: scale(1.08); } }
-    @keyframes pulseDot { 0%,100% { opacity: 0.5; transform: scale(0.9); } 50% { opacity: 1; transform: scale(1.25); } }
-    @keyframes twinkle { 0%,100% { opacity: 0.25; } 50% { opacity: 0.92; } }
-    @keyframes floatIn { from { opacity: 0.01; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
-    @keyframes scan { 0% { transform: translateX(0px); opacity: 0; } 12% { opacity: 0.95; } 85% { opacity: 0.95; } 100% { transform: translateX(520px); opacity: 0; } }
-    .flow { animation: flow 10s linear infinite; }
-    .flow-rev { animation: flowRev 14s linear infinite; }
-    .spin-slow { transform-origin: 995px 205px; animation: spinSlow 46s linear infinite; }
-    .spin-rev { transform-origin: 995px 205px; animation: spinRev 38s linear infinite; }
-    .pulse-core { transform-origin: 995px 205px; animation: pulseCore 4.8s ease-in-out infinite; }
-    .pulse-dot { transform-origin: 76px 76px; animation: pulseDot 2.2s ease-in-out infinite; }
-    .star { animation: twinkle 3.6s ease-in-out infinite; }
-    .stat-tile { animation: floatIn 0.75s cubic-bezier(0.22,1,0.36,1) both; }
-    .scan-blip { animation: scan 4.8s ease-in-out infinite; }
+    @keyframes spinCw { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes spinCcw { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+    @keyframes breathe { 0%,100% { transform: scaleY(1); opacity: 0.78; } 50% { transform: scaleY(0.76); opacity: 1; } }
+    @keyframes fadeUp { from { opacity: 0.01; transform: translateY(5px); } to { opacity: 1; transform: translateY(0); } }
+    .arc-cw { transform-origin: 1052px 206px; animation: spinCw 34s linear infinite; }
+    .arc-ccw { transform-origin: 1052px 206px; animation: spinCcw 48s linear infinite; }
+    .bar { animation: breathe 4s ease-in-out infinite; }
+    .col { animation: fadeUp 0.6s cubic-bezier(0.22,1,0.36,1) both; }
     @media (prefers-reduced-motion: reduce) {
-      .flow,.flow-rev,.spin-slow,.spin-rev,.pulse-core,.pulse-dot,.star,.stat-tile,.scan-blip { animation: none !important; }
+      .arc-cw,.arc-ccw,.bar,.col { animation: none !important; }
     }
   </style>
 
-  <!-- Background & Blueprint Grid -->
-  <g clip-path="url(#outerClip)">
-    <rect width="1280" height="420" fill="url(#sky)"/>
-    <rect width="1280" height="420" fill="url(#bpGrid)" mask="url(#gridMask)"/>
-    <circle class="pulse-core" cx="995" cy="205" r="245" fill="url(#coreGlow)"/>
+  <g clip-path="url(#cardClip)">
+    <!-- Matte obsidian architectural surface -->
+    <rect width="1280" height="412" fill="url(#ambient)"/>
 
-    <!-- Starfield -->
-  <circle class="star" cx="78" cy="52" r="1.4" fill="#e6f4ff" style="animation-delay:0.0s"/>
-  <circle class="star" cx="242" cy="34" r="1.1" fill="#e6f4ff" style="animation-delay:1.1s"/>
-  <circle class="star" cx="420" cy="66" r="1.6" fill="#e6f4ff" style="animation-delay:0.4s"/>
-  <circle class="star" cx="588" cy="38" r="1.2" fill="#e6f4ff" style="animation-delay:2.0s"/>
-  <circle class="star" cx="744" cy="72" r="1.5" fill="#e6f4ff" style="animation-delay:0.9s"/>
-  <circle class="star" cx="832" cy="30" r="1.2" fill="#e6f4ff" style="animation-delay:1.6s"/>
-  <circle class="star" cx="1148" cy="44" r="1.7" fill="#e6f4ff" style="animation-delay:0.3s"/>
-  <circle class="star" cx="1216" cy="118" r="1.3" fill="#e6f4ff" style="animation-delay:1.8s"/>
-  <circle class="star" cx="1186" cy="336" r="1.5" fill="#e6f4ff" style="animation-delay:0.7s"/>
-  <circle class="star" cx="1090" cy="382" r="1.1" fill="#e6f4ff" style="animation-delay:2.2s"/>
-  <circle class="star" cx="824" cy="368" r="1.4" fill="#e6f4ff" style="animation-delay:1.2s"/>
-  <circle class="star" cx="710" cy="312" r="1.2" fill="#e6f4ff" style="animation-delay:0.5s"/>
-  <circle class="star" cx="1232" cy="260" r="1.2" fill="#e6f4ff" style="animation-delay:1.5s"/>
-  <circle class="star" cx="924" cy="54" r="1.4" fill="#e6f4ff" style="animation-delay:2.4s"/>
-  <circle class="star" cx="664" cy="110" r="1.1" fill="#e6f4ff" style="animation-delay:1.0s"/>
+    <!-- Minimal kinetic watchwork / drafting arcs (right side) -->
+    <g fill="none">
+      <!-- Outer static hairline reference ring -->
+      <circle cx="1052" cy="206" r="158" stroke="#1e222a" stroke-width="1"/>
+      <circle cx="1052" cy="206" r="118" stroke="#1e222a" stroke-width="1" stroke-dasharray="2 6"/>
 
-    <!-- Subtle Geometric HUD Corner Registration Brackets -->
-    <g stroke="#00dffc" stroke-opacity="0.38" stroke-width="1.5" fill="none">
-      <path d="M 24 44 L 24 24 L 44 24"/>
-      <path d="M 1236 24 L 1256 24 L 1256 44"/>
-      <path d="M 24 376 L 24 396 L 44 396"/>
-      <path d="M 1236 396 L 1256 396 L 1256 376"/>
+      <!-- Precision stepped arc segment 1 -->
+      <g class="arc-cw">
+        <path d="M 1052 48 A 158 158 0 0 1 1196 142" stroke="#f4f4f5" stroke-width="2" stroke-linecap="round" opacity="0.82"/>
+        <path d="M 1052 364 A 158 158 0 0 1 924 298" stroke="#3f4654" stroke-width="1.5" stroke-linecap="round"/>
+      </g>
+
+      <!-- Precision stepped arc segment 2 -->
+      <g class="arc-ccw">
+        <path d="M 934 206 A 118 118 0 0 1 1052 88" stroke="#6b8afd" stroke-width="2.2" stroke-linecap="round" opacity="0.9"/>
+        <path d="M 1170 206 A 118 118 0 0 1 1052 324" stroke="#525866" stroke-width="1.4" stroke-linecap="round"/>
+      </g>
+
+      <!-- Inner architectural crosshair -->
+      <line x1="1044" y1="206" x2="1060" y2="206" stroke="#3f4654" stroke-width="1"/>
+      <line x1="1052" y1="198" x2="1052" y2="214" stroke="#3f4654" stroke-width="1"/>
+      <circle cx="1052" cy="206" r="46" stroke="#242933" stroke-width="1"/>
     </g>
 
-    <!-- Orbital Geometry System -->
-    <g class="spin-slow"><line x1="1153.0" y1="205.0" x2="1161.0" y2="205.0" stroke="#00dffc" stroke-width="1.2" opacity="0.48"/><line x1="1149.5" y1="237.9" x2="1153.5" y2="238.7" stroke="#00dffc" stroke-width="1.2" opacity="0.2"/><line x1="1139.3" y1="269.3" x2="1143.0" y2="270.9" stroke="#00dffc" stroke-width="1.2" opacity="0.2"/><line x1="1122.8" y1="297.9" x2="1129.3" y2="302.6" stroke="#00dffc" stroke-width="1.2" opacity="0.48"/><line x1="1100.7" y1="322.4" x2="1103.4" y2="325.4" stroke="#00dffc" stroke-width="1.2" opacity="0.2"/><line x1="1074.0" y1="341.8" x2="1076.0" y2="345.3" stroke="#00dffc" stroke-width="1.2" opacity="0.2"/><line x1="1043.8" y1="355.3" x2="1046.3" y2="362.9" stroke="#00dffc" stroke-width="1.2" opacity="0.48"/><line x1="1011.5" y1="362.1" x2="1011.9" y2="366.1" stroke="#00dffc" stroke-width="1.2" opacity="0.2"/><line x1="978.5" y1="362.1" x2="978.1" y2="366.1" stroke="#00dffc" stroke-width="1.2" opacity="0.2"/><line x1="946.2" y1="355.3" x2="943.7" y2="362.9" stroke="#00dffc" stroke-width="1.2" opacity="0.48"/><line x1="916.0" y1="341.8" x2="914.0" y2="345.3" stroke="#00dffc" stroke-width="1.2" opacity="0.2"/><line x1="889.3" y1="322.4" x2="886.6" y2="325.4" stroke="#00dffc" stroke-width="1.2" opacity="0.2"/><line x1="867.2" y1="297.9" x2="860.7" y2="302.6" stroke="#00dffc" stroke-width="1.2" opacity="0.48"/><line x1="850.7" y1="269.3" x2="847.0" y2="270.9" stroke="#00dffc" stroke-width="1.2" opacity="0.2"/><line x1="840.5" y1="237.9" x2="836.5" y2="238.7" stroke="#00dffc" stroke-width="1.2" opacity="0.2"/><line x1="837.0" y1="205.0" x2="829.0" y2="205.0" stroke="#00dffc" stroke-width="1.2" opacity="0.48"/><line x1="840.5" y1="172.1" x2="836.5" y2="171.3" stroke="#00dffc" stroke-width="1.2" opacity="0.2"/><line x1="850.7" y1="140.7" x2="847.0" y2="139.1" stroke="#00dffc" stroke-width="1.2" opacity="0.2"/><line x1="867.2" y1="112.1" x2="860.7" y2="107.4" stroke="#00dffc" stroke-width="1.2" opacity="0.48"/><line x1="889.3" y1="87.6" x2="886.6" y2="84.6" stroke="#00dffc" stroke-width="1.2" opacity="0.2"/><line x1="916.0" y1="68.2" x2="914.0" y2="64.7" stroke="#00dffc" stroke-width="1.2" opacity="0.2"/><line x1="946.2" y1="54.7" x2="943.7" y2="47.1" stroke="#00dffc" stroke-width="1.2" opacity="0.48"/><line x1="978.5" y1="47.9" x2="978.1" y2="43.9" stroke="#00dffc" stroke-width="1.2" opacity="0.2"/><line x1="1011.5" y1="47.9" x2="1011.9" y2="43.9" stroke="#00dffc" stroke-width="1.2" opacity="0.2"/><line x1="1043.8" y1="54.7" x2="1046.3" y2="47.1" stroke="#00dffc" stroke-width="1.2" opacity="0.48"/><line x1="1074.0" y1="68.2" x2="1076.0" y2="64.7" stroke="#00dffc" stroke-width="1.2" opacity="0.2"/><line x1="1100.7" y1="87.6" x2="1103.4" y2="84.6" stroke="#00dffc" stroke-width="1.2" opacity="0.2"/><line x1="1122.8" y1="112.1" x2="1129.3" y2="107.4" stroke="#00dffc" stroke-width="1.2" opacity="0.48"/><line x1="1139.3" y1="140.7" x2="1143.0" y2="139.1" stroke="#00dffc" stroke-width="1.2" opacity="0.2"/><line x1="1149.5" y1="172.1" x2="1153.5" y2="171.3" stroke="#00dffc" stroke-width="1.2" opacity="0.2"/></g>
-
-    <!-- Rotating Wireframe Hexagon -->
-    <g class="spin-rev" opacity="0.24">
-      <polygon points="995,98 1087,151 1087,259 995,312 903,259 903,151" fill="none" stroke="#64acff" stroke-width="1.2"/>
-      <polygon points="995,126 1063,165 1063,245 995,284 927,245 927,165" fill="none" stroke="#00dffc" stroke-width="0.9" stroke-dasharray="4 4"/>
-    </g>
-
-    <!-- Orbit 1 -->
-    <g transform="rotate(-21 995 205)" fill="none">
-      <ellipse cx="995" cy="205" rx="240" ry="68" stroke="url(#orbitBlue)" stroke-width="2.2" stroke-dasharray="14 8" opacity="0.72" class="flow"/>
-      <ellipse cx="995" cy="205" rx="240" ry="68" stroke="#00dffc" stroke-width="1.4" stroke-dasharray="28 220" opacity="0.95" filter="url(#glowSoft)" class="flow"/>
-      <circle r="4.6" fill="#f1fbff" filter="url(#glowSoft)">
-        <animateMotion dur="9s" repeatCount="indefinite"><mpath href="#satPath1"/></animateMotion>
-      </circle>
-    </g>
-
-    <!-- Orbit 2 -->
-    <g transform="rotate(15 995 205)" fill="none">
-      <ellipse cx="995" cy="205" rx="180" ry="54" stroke="#4d9bff" stroke-width="1.8" stroke-dasharray="8 7" opacity="0.65" class="flow-rev"/>
-      <circle r="3.8" fill="#00dffc" filter="url(#glowSoft)">
-        <animateMotion dur="7.5s" repeatCount="indefinite"><mpath href="#satPath2"/></animateMotion>
-      </circle>
-    </g>
-
-    <!-- Orbit 3 -->
-    <g transform="rotate(-5 995 205)" fill="none">
-      <ellipse cx="995" cy="205" rx="125" ry="38" stroke="#00dffc" stroke-width="1.4" stroke-dasharray="5 5" opacity="0.55" class="flow"/>
-      <circle r="3" fill="#64acff" filter="url(#glowSoft)">
-        <animateMotion dur="5.8s" repeatCount="indefinite"><mpath href="#satPath3"/></animateMotion>
-      </circle>
-    </g>
-
-    <!-- Orbital Core Gem -->
-    <g transform="translate(995 205)">
-      <circle r="18" fill="#06132c" stroke="#00dffc" stroke-width="1.4" stroke-opacity="0.75"/>
-      <polygon points="0,-10 9,0 0,10 -9,0" fill="#00dffc" opacity="0.9" filter="url(#glowSoft)"/>
-      <circle r="3.2" fill="#fafcff"/>
-    </g>
-
-    <!-- Left Content: Status Pill, Name, Subtitle, Divider -->
+    <!-- Minimal kinetic bar matrix (anchored cleanly to baseline) -->
     <g>
-      <rect x="58" y="62" width="218" height="28" rx="14" fill="#092870" fill-opacity="0.52" stroke="#236ce8" stroke-opacity="0.55" stroke-width="1"/>
-      <circle class="pulse-dot" cx="76" cy="76" r="4" fill="#00dffc" filter="url(#glowSoft)"/>
-      <text x="90" y="80" fill="#c1d7f5" font-size="11" font-weight="600" letter-spacing="1.6" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace">@0PETERADEL · EGYPT</text>
-
-      <text x="56" y="168" fill="#fafcff" font-size="68" font-weight="800" letter-spacing="-1.8" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif">Peter Adel</text>
-      <rect x="412" y="152" width="11" height="11" rx="2.5" fill="#00dffc" transform="rotate(45 417.5 157.5)" filter="url(#glowSoft)"/>
-
-      <text x="59" y="206" fill="#c1d7f5" font-size="20.5" font-weight="500" letter-spacing="0.4" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif">
-        AI Engineer<tspan fill="#00dffc">  ·  </tspan>Open Source<tspan fill="#00dffc">  ·  </tspan>Research
-      </text>
-
-      <!-- Geometric Scanline Divider -->
-      <rect x="58" y="236" width="540" height="1.6" fill="url(#dividerGrad)"/>
-      <rect class="scan-blip" x="58" y="234.8" width="46" height="4" rx="2" fill="#00dffc" filter="url(#glowSoft)"/>
+      <rect class="bar" x="936" y="276" width="6" height="38" rx="3" fill="#2e333c" fill-opacity="0.85" style="transform-origin:939px 314px;animation-duration:3.4s;animation-delay:0.00s"/>
+      <rect class="bar" x="950" y="248" width="6" height="66" rx="3" fill="#2e333c" fill-opacity="0.85" style="transform-origin:953px 314px;animation-duration:4.3s;animation-delay:0.25s"/>
+      <rect class="bar" x="964" y="220" width="6" height="94" rx="3" fill="#6b8afd" fill-opacity="0.9" style="transform-origin:967px 314px;animation-duration:5.2s;animation-delay:0.50s"/>
+      <rect class="bar" x="978" y="256" width="6" height="58" rx="3" fill="#2e333c" fill-opacity="0.85" style="transform-origin:981px 314px;animation-duration:3.4s;animation-delay:0.75s"/>
+      <rect class="bar" x="992" y="196" width="6" height="118" rx="3" fill="#f4f4f5" fill-opacity="0.9" style="transform-origin:995px 314px;animation-duration:4.3s;animation-delay:1.00s"/>
+      <rect class="bar" x="1006" y="232" width="6" height="82" rx="3" fill="#2e333c" fill-opacity="0.85" style="transform-origin:1009px 314px;animation-duration:5.2s;animation-delay:1.25s"/>
+      <rect class="bar" x="1020" y="268" width="6" height="46" rx="3" fill="#2e333c" fill-opacity="0.85" style="transform-origin:1023px 314px;animation-duration:3.4s;animation-delay:1.50s"/>
+      <line x1="928" y1="316" x2="1038" y2="316" stroke="#262a33" stroke-width="1"/>
     </g>
 
-    <!-- Integrated Live GitHub Stats Dock -->
-  <g class="stat-tile" style="animation-delay:0.10s">
-    <rect x="58" y="278" width="154" height="94" rx="12" fill="#05132d" fill-opacity="0.78" stroke="url(#tileEdge)" stroke-width="1"/>
-    <rect x="72" y="278" width="44" height="2.4" rx="1.2" fill="#00dffc" fill-opacity="0.9"/>
-    <g transform="translate(72 293)"><circle cx="10" cy="10" r="3" fill="none" stroke="#00dffc" stroke-width="1.8"/><line x1="2" y1="10" x2="7" y2="10" stroke="#00dffc" stroke-width="1.8" stroke-linecap="round"/><line x1="13" y1="10" x2="18" y2="10" stroke="#00dffc" stroke-width="1.8" stroke-linecap="round"/></g>
-    <text x="72" y="341" fill="#fafcff" font-size="28" font-weight="700" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif" letter-spacing="-0.5">1,715</text>
-    <text x="72" y="359" fill="#c1d7f5" fill-opacity="0.72" font-size="9.8" font-weight="600" letter-spacing="1.1" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif">CONTRIBUTIONS</text>
-  </g>
-  <g class="stat-tile" style="animation-delay:0.22s">
-    <rect x="226" y="278" width="154" height="94" rx="12" fill="#05132d" fill-opacity="0.78" stroke="url(#tileEdge)" stroke-width="1"/>
-    <rect x="240" y="278" width="44" height="2.4" rx="1.2" fill="#64acff" fill-opacity="0.9"/>
-    <g transform="translate(240 293)"><circle cx="6" cy="5" r="2.2" fill="none" stroke="#64acff" stroke-width="1.7"/><circle cx="6" cy="15" r="2.2" fill="none" stroke="#64acff" stroke-width="1.7"/><circle cx="15" cy="13" r="2.2" fill="none" stroke="#64acff" stroke-width="1.7"/><line x1="6" y1="7.2" x2="6" y2="12.8" stroke="#64acff" stroke-width="1.7"/><path d="M6 7.5 C6 11, 10 13, 12.8 13" fill="none" stroke="#64acff" stroke-width="1.7"/></g>
-    <text x="240" y="341" fill="#fafcff" font-size="28" font-weight="700" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif" letter-spacing="-0.5">208</text>
-    <text x="240" y="359" fill="#c1d7f5" fill-opacity="0.72" font-size="9.8" font-weight="600" letter-spacing="1.1" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif">MERGED PRS</text>
-  </g>
-  <g class="stat-tile" style="animation-delay:0.34s">
-    <rect x="394" y="278" width="154" height="94" rx="12" fill="#05132d" fill-opacity="0.78" stroke="url(#tileEdge)" stroke-width="1"/>
-    <rect x="408" y="278" width="44" height="2.4" rx="1.2" fill="#4d9bff" fill-opacity="0.9"/>
-    <g transform="translate(408 293)"><path d="M10 2.5 L16.8 6.4 L16.8 13.6 L10 17.5 L3.2 13.6 L3.2 6.4 Z" fill="none" stroke="#4d9bff" stroke-width="1.7" stroke-linejoin="round"/><path d="M3.2 6.4 L10 10.2 L16.8 6.4 M10 10.2 L10 17.5" fill="none" stroke="#4d9bff" stroke-width="1.4" stroke-opacity="0.75"/></g>
-    <text x="408" y="341" fill="#fafcff" font-size="28" font-weight="700" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif" letter-spacing="-0.5">44</text>
-    <text x="408" y="359" fill="#c1d7f5" fill-opacity="0.72" font-size="9.8" font-weight="600" letter-spacing="1.1" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif">PUBLIC REPOS</text>
-  </g>
-  <g class="stat-tile" style="animation-delay:0.46s">
-    <rect x="562" y="278" width="154" height="94" rx="12" fill="#05132d" fill-opacity="0.78" stroke="url(#tileEdge)" stroke-width="1"/>
-    <rect x="576" y="278" width="44" height="2.4" rx="1.2" fill="#38bdf8" fill-opacity="0.9"/>
-    <g transform="translate(576 293)"><circle cx="7.5" cy="7.5" r="2.7" fill="none" stroke="#38bdf8" stroke-width="1.7"/><path d="M2.8 16.2 C2.8 13.2, 5.1 11.7, 7.5 11.7 C9.9 11.7, 12.2 13.2, 12.2 16.2" fill="none" stroke="#38bdf8" stroke-width="1.7" stroke-linecap="round"/><circle cx="14.2" cy="8.2" r="2.1" fill="none" stroke="#38bdf8" stroke-width="1.5" stroke-opacity="0.85"/><path d="M13 11.8 C15 11.9, 17 13.2, 17.2 15.8" fill="none" stroke="#38bdf8" stroke-width="1.5" stroke-linecap="round" stroke-opacity="0.85"/></g>
-    <text x="576" y="341" fill="#fafcff" font-size="28" font-weight="700" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif" letter-spacing="-0.5">35</text>
-    <text x="576" y="359" fill="#c1d7f5" fill-opacity="0.72" font-size="9.8" font-weight="600" letter-spacing="1.1" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif">FOLLOWERS</text>
+    <!-- Subtle vertical datum line separating geometry from typography -->
+    <line x1="852" y1="54" x2="852" y2="358" stroke="#1e222a" stroke-width="1"/>
+
+    <!-- Top handle badge: bright, clean, ONLY username -->
+    <g>
+      <rect x="64" y="54" width="144" height="32" rx="16" fill="#16191f" stroke="#2f343e" stroke-width="1"/>
+      <text x="136" y="75" text-anchor="middle" fill="#f4f4f5" font-size="14" font-weight="600" letter-spacing="0.2" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace">@0PeterAdel</text>
+    </g>
+
+    <!-- Primary Typography -->
+    <text x="62" y="170" fill="#fafafa" font-size="68" font-weight="700" letter-spacing="-2.2" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif">Peter Adel</text>
+    <text x="65" y="212" fill="#a1a7b3" font-size="19.5" font-weight="400" letter-spacing="0.2" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif">
+      AI Engineer<tspan fill="#4b515e">  /  </tspan>Open Source<tspan fill="#4b515e">  /  </tspan>Research
+    </text>
+
+    <!-- Short restrained accent rule -->
+    <rect x="64" y="242" width="48" height="2" rx="1" fill="#6b8afd"/>
+    <line x1="120" y1="243" x2="784" y2="243" stroke="#1e222a" stroke-width="1"/>
+
+    <!-- Unified Architectural Stats Strip -->
+    <rect x="64" y="282" width="720" height="84" rx="12" fill="#121418" stroke="#23262d" stroke-width="1"/>
+    <g class="col" style="animation-delay:0.06s">
+      <g transform="translate(86 301)"><circle cx="8" cy="8" r="2.4" fill="none" stroke="#e4e4e7" stroke-width="1.5"/><line x1="1.5" y1="8" x2="5.6" y2="8" stroke="#e4e4e7" stroke-width="1.5" stroke-linecap="round"/><line x1="10.4" y1="8" x2="14.5" y2="8" stroke="#e4e4e7" stroke-width="1.5" stroke-linecap="round"/></g>
+      <text x="110" y="314" fill="#8b909a" font-size="11.5" font-weight="500" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif">Contributions</text>
+      <text x="86" y="348" fill="#fafafa" font-size="28" font-weight="700" letter-spacing="-0.6" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif">1,715</text>
+    </g>
+    <line x1="244" y1="298" x2="244" y2="350" stroke="#23262d" stroke-width="1"/>
+    <g class="col" style="animation-delay:0.14s">
+      <g transform="translate(266 301)"><circle cx="4.5" cy="4" r="1.8" fill="none" stroke="#9ca3af" stroke-width="1.5"/><circle cx="4.5" cy="12" r="1.8" fill="none" stroke="#9ca3af" stroke-width="1.5"/><circle cx="11.8" cy="10.5" r="1.8" fill="none" stroke="#9ca3af" stroke-width="1.5"/><line x1="4.5" y1="5.8" x2="4.5" y2="10.2" stroke="#9ca3af" stroke-width="1.5"/><path d="M4.5 6 C4.5 8.8, 7.6 10.5, 10 10.5" fill="none" stroke="#9ca3af" stroke-width="1.5"/></g>
+      <text x="290" y="314" fill="#8b909a" font-size="11.5" font-weight="500" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif">Merged PRs</text>
+      <text x="266" y="348" fill="#fafafa" font-size="28" font-weight="700" letter-spacing="-0.6" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif">208</text>
+    </g>
+    <line x1="424" y1="298" x2="424" y2="350" stroke="#23262d" stroke-width="1"/>
+    <g class="col" style="animation-delay:0.22s">
+      <g transform="translate(446 301)"><path d="M8 1.8 L13.5 5 L13.5 11 L8 14.2 L2.5 11 L2.5 5 Z" fill="none" stroke="#9ca3af" stroke-width="1.4" stroke-linejoin="round"/><path d="M2.5 5 L8 8.2 L13.5 5 M8 8.2 L8 14.2" fill="none" stroke="#9ca3af" stroke-width="1.2" stroke-opacity="0.7"/></g>
+      <text x="470" y="314" fill="#8b909a" font-size="11.5" font-weight="500" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif">Public repos</text>
+      <text x="446" y="348" fill="#fafafa" font-size="28" font-weight="700" letter-spacing="-0.6" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif">44</text>
+    </g>
+    <line x1="604" y1="298" x2="604" y2="350" stroke="#23262d" stroke-width="1"/>
+    <g class="col" style="animation-delay:0.30s">
+      <g transform="translate(626 301)"><circle cx="6" cy="5.8" r="2.2" fill="none" stroke="#9ca3af" stroke-width="1.4"/><path d="M2 13.2 C2 10.6, 3.8 9.4, 6 9.4 C8.2 9.4, 10 10.6, 10 13.2" fill="none" stroke="#9ca3af" stroke-width="1.4" stroke-linecap="round"/><circle cx="11.4" cy="6.4" r="1.7" fill="none" stroke="#9ca3af" stroke-width="1.3" stroke-opacity="0.75"/><path d="M10.8 9.5 C12.4 9.7, 13.8 10.8, 14 13" fill="none" stroke="#9ca3af" stroke-width="1.3" stroke-linecap="round" stroke-opacity="0.75"/></g>
+      <text x="650" y="314" fill="#8b909a" font-size="11.5" font-weight="500" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif">Followers</text>
+      <text x="626" y="348" fill="#fafafa" font-size="28" font-weight="700" letter-spacing="-0.6" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif">35</text>
+    </g>
+
+    <!-- Quiet right-side geometric caption -->
+    <text x="1052" y="390" text-anchor="middle" fill="#5b616e" font-size="10" font-weight="500" letter-spacing="1.6" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace">AUTO-SYNCED</text>
   </g>
 
-    <!-- Subtle Footer Telemetry Label -->
-    <text x="1222" y="394" text-anchor="end" fill="#64acff" fill-opacity="0.52" font-size="9.5" font-weight="600" letter-spacing="1.4" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace">LIVE STATS · AUTO-SYNCED VIA GITHUB ACTIONS</text>
-  </g>
-
-  <!-- Crisp Outer Border Frame -->
-  <rect x="1" y="1" width="1278" height="418" rx="20" fill="none" stroke="url(#frameEdge)" stroke-width="1.3"/>
+  <!-- Crisp matte border -->
+  <rect x="1" y="1" width="1278" height="410" rx="16" fill="none" stroke="#262930" stroke-width="1"/>
 </svg>
