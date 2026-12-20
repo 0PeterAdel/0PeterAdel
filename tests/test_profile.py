@@ -128,6 +128,25 @@ class ProfileUpdateTests(unittest.TestCase):
             with self.assertRaisesRegex(RuntimeError, "zero merged PRs"):
                 update_profile.verified_merged_prs()
 
+    def test_highlights_render_first_with_gold_badge(self):
+        merged = [
+            {"repo": "CrossGL/crosstl", "number": 4419,
+             "title": "Test codegen", "url": "https://github.com/CrossGL/crosstl/pull/4419",
+             "merged": "2026-12-19T12:00:00Z"},
+            {"repo": "huggingface/huggingface_hub", "number": 5338,
+             "title": "Fix docs", "url": "https://github.com/huggingface/huggingface_hub/pull/5338",
+             "merged": "2026-11-10T12:00:00Z"},
+            {"repo": "mozilla-ai/any-llm", "number": 1631,
+             "title": "Fix streaming", "url": "https://github.com/mozilla-ai/any-llm/pull/1631",
+             "merged": "2026-11-05T12:00:00Z"},
+        ]
+        html = update_profile.render_contributions(merged, [])
+        self.assertIn("HIGHLIGHT-f59e0b", html)
+        self.assertIn("⭐ 2 highlights", html)
+        self.assertLess(html.find("mozilla-ai/any-llm"), html.find("huggingface/huggingface_hub"))
+        self.assertLess(html.find("huggingface/huggingface_hub"), html.find("CrossGL/crosstl"))
+        self.assertRegex(html, r"Last refreshed: \d{4}-\d{2}-\d{2}</sub>")
+
 
 if __name__ == "__main__":
     unittest.main()
