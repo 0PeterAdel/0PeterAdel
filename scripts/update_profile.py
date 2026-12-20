@@ -261,26 +261,54 @@ def render_stats_card():
         ("Followers", user["followers"]["totalCount"]),
     ]
     items = []
+    accents = ["#00dffc", "#64acff", "#4d9bff", "#236ce8"]
     for i, (label, value) in enumerate(values):
         col, row = i % 2, i // 2
-        x, y = 32 + col * 239, 89 + row * 82
-        items.extend([
-            f'<text x="{x}" y="{y}" fill="#58a6ff" font-size="27" font-weight="700">{int(value):,}</text>',
-            f'<text x="{x}" y="{y + 23}" fill="#8b949e" font-size="12">{escape(label)}</text>',
-        ])
+        x = 32 + col * 252
+        y = 104 + row * 72
+        accent = accents[i % len(accents)]
+        items.append(
+            f'  <rect x="{x}" y="{y - 24}" width="3" height="36" rx="1.5" fill="{accent}" fill-opacity="0.9" />\n'
+            f'  <text x="{x + 14}" y="{y - 2}" fill="#f1fbff" font-size="27" font-weight="700" '
+            f'font-family="-apple-system,BlinkMacSystemFont,\'Segoe UI\',Helvetica,Arial,sans-serif">{int(value):,}</text>\n'
+            f'  <text x="{x + 14}" y="{y + 15}" fill="#c1d7f5" fill-opacity="0.72" font-size="11.5" '
+            f'font-family="-apple-system,BlinkMacSystemFont,\'Segoe UI\',Helvetica,Arial,sans-serif">{escape(label)}</text>'
+        )
     return (
-        '<svg xmlns="http://www.w3.org/2000/svg" width="510" height="262" '
-        'viewBox="0 0 510 262" role="img" aria-label="GitHub statistics">'
-        '<rect x="1" y="1" width="508" height="260" rx="11" fill="#0d1117" stroke="#30363d" />'
-        '<text x="30" y="36" fill="#e6edf3" font-size="17" font-weight="700">GITHUB STATS</text>'
-        '<text x="482" y="36" text-anchor="end" fill="#3fb950" font-size="12">0PeterAdel</text>'
-        '<path d="M30 51H480" stroke="#30363d" />'
-        + "".join(items)
-        + '<path d="M30 213H480" stroke="#30363d" />'
-        '<text x="30" y="239" fill="#8b949e" font-size="11">Refreshed regularly via GitHub Actions</text>'
+        '<svg xmlns="http://www.w3.org/2000/svg" width="540" height="252" viewBox="0 0 540 252" role="img" aria-label="GitHub statistics for 0PeterAdel">\n'
+        '  <defs>\n'
+        '    <radialGradient id="night" cx="85%" cy="18%" r="72%">\n'
+        '      <stop offset="0%" stop-color="#06132c" />\n'
+        '      <stop offset="100%" stop-color="#010511" />\n'
+        '    </radialGradient>\n'
+        '    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">\n'
+        '      <stop offset="0%" stop-color="#236ce8" stop-opacity="0.65" />\n'
+        '      <stop offset="50%" stop-color="#00dffc" stop-opacity="0.45" />\n'
+        '      <stop offset="100%" stop-color="#2151aa" stop-opacity="0.65" />\n'
+        '    </linearGradient>\n'
+        '    <clipPath id="card">\n'
+        '      <rect x="1" y="1" width="538" height="250" rx="14" />\n'
+        '    </clipPath>\n'
+        '  </defs>\n'
+        '  <rect x="1" y="1" width="538" height="250" rx="14" fill="url(#night)" stroke="url(#edge)" stroke-width="1.2" />\n'
+        '  <g clip-path="url(#card)" fill="none" opacity="0.26">\n'
+        '    <g transform="translate(492 26) rotate(-22)">\n'
+        '      <ellipse rx="148" ry="42" stroke="#236ce8" stroke-width="2" stroke-dasharray="6 5" />\n'
+        '      <ellipse rx="108" ry="29" stroke="#00dffc" stroke-width="1.4" stroke-dasharray="3 6" />\n'
+        '    </g>\n'
+        '  </g>\n'
+        '  <text x="32" y="39" fill="#fafcff" font-size="14" font-weight="700" letter-spacing="1.4" '
+        'font-family="-apple-system,BlinkMacSystemFont,\'Segoe UI\',Helvetica,Arial,sans-serif">GITHUB STATS</text>\n'
+        f'  <rect x="412" y="21" width="96" height="24" rx="12" fill="#092870" fill-opacity="0.55" stroke="#236ce8" stroke-opacity="0.55" />\n'
+        f'  <text x="460" y="37" text-anchor="middle" fill="#00dffc" font-size="11.5" font-weight="600" '
+        f'font-family="-apple-system,BlinkMacSystemFont,\'Segoe UI\',Helvetica,Arial,sans-serif">@{escape(USERNAME)}</text>\n'
+        '  <line x1="32" y1="58" x2="508" y2="58" stroke="#2151aa" stroke-opacity="0.45" />\n'
+        + "\n".join(items) + "\n"
+        '  <line x1="32" y1="208" x2="508" y2="208" stroke="#2151aa" stroke-opacity="0.35" />\n'
+        '  <text x="32" y="232" fill="#c1d7f5" fill-opacity="0.6" font-size="10.5" '
+        'font-family="-apple-system,BlinkMacSystemFont,\'Segoe UI\',Helvetica,Arial,sans-serif">Refreshed automatically via GitHub Actions</text>\n'
         '</svg>\n'
     )
-
 
 def replace_block(readme, start, end, replacement):
     if readme.count(start) != 1 or readme.count(end) != 1:
