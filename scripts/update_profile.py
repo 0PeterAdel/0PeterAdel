@@ -266,125 +266,96 @@ def fetch_profile_stats():
 
 
 def render_hero_banner(values):
-    """Render the animated geometric hero banner SVG with integrated live GitHub stats."""
-    import math
+    """Render the minimalist Swiss geometric hero banner SVG with live GitHub stats."""
     icons = [
-        '<circle cx="10" cy="10" r="3" fill="none" stroke="{c}" stroke-width="1.8"/><line x1="2" y1="10" x2="7" y2="10" stroke="{c}" stroke-width="1.8" stroke-linecap="round"/><line x1="13" y1="10" x2="18" y2="10" stroke="{c}" stroke-width="1.8" stroke-linecap="round"/>',
-        '<circle cx="6" cy="5" r="2.2" fill="none" stroke="{c}" stroke-width="1.7"/><circle cx="6" cy="15" r="2.2" fill="none" stroke="{c}" stroke-width="1.7"/><circle cx="15" cy="13" r="2.2" fill="none" stroke="{c}" stroke-width="1.7"/><line x1="6" y1="7.2" x2="6" y2="12.8" stroke="{c}" stroke-width="1.7"/><path d="M6 7.5 C6 11, 10 13, 12.8 13" fill="none" stroke="{c}" stroke-width="1.7"/>',
-        '<path d="M10 2.5 L16.8 6.4 L16.8 13.6 L10 17.5 L3.2 13.6 L3.2 6.4 Z" fill="none" stroke="{c}" stroke-width="1.7" stroke-linejoin="round"/><path d="M3.2 6.4 L10 10.2 L16.8 6.4 M10 10.2 L10 17.5" fill="none" stroke="{c}" stroke-width="1.4" stroke-opacity="0.75"/>',
-        '<circle cx="7.5" cy="7.5" r="2.7" fill="none" stroke="{c}" stroke-width="1.7"/><path d="M2.8 16.2 C2.8 13.2, 5.1 11.7, 7.5 11.7 C9.9 11.7, 12.2 13.2, 12.2 16.2" fill="none" stroke="{c}" stroke-width="1.7" stroke-linecap="round"/><circle cx="14.2" cy="8.2" r="2.1" fill="none" stroke="{c}" stroke-width="1.5" stroke-opacity="0.85"/><path d="M13 11.8 C15 11.9, 17 13.2, 17.2 15.8" fill="none" stroke="{c}" stroke-width="1.5" stroke-linecap="round" stroke-opacity="0.85"/>',
+        '<circle cx="8" cy="8" r="2.4" fill="none" stroke="{c}" stroke-width="1.5"/><line x1="1.5" y1="8" x2="5.6" y2="8" stroke="{c}" stroke-width="1.5" stroke-linecap="round"/><line x1="10.4" y1="8" x2="14.5" y2="8" stroke="{c}" stroke-width="1.5" stroke-linecap="round"/>',
+        '<circle cx="4.5" cy="4" r="1.8" fill="none" stroke="{c}" stroke-width="1.5"/><circle cx="4.5" cy="12" r="1.8" fill="none" stroke="{c}" stroke-width="1.5"/><circle cx="11.8" cy="10.5" r="1.8" fill="none" stroke="{c}" stroke-width="1.5"/><line x1="4.5" y1="5.8" x2="4.5" y2="10.2" stroke="{c}" stroke-width="1.5"/><path d="M4.5 6 C4.5 8.8, 7.6 10.5, 10 10.5" fill="none" stroke="{c}" stroke-width="1.5"/>',
+        '<path d="M8 1.8 L13.5 5 L13.5 11 L8 14.2 L2.5 11 L2.5 5 Z" fill="none" stroke="{c}" stroke-width="1.4" stroke-linejoin="round"/><path d="M2.5 5 L8 8.2 L13.5 5 M8 8.2 L8 14.2" fill="none" stroke="{c}" stroke-width="1.2" stroke-opacity="0.7"/>',
+        '<circle cx="6" cy="5.8" r="2.2" fill="none" stroke="{c}" stroke-width="1.4"/><path d="M2 13.2 C2 10.6, 3.8 9.4, 6 9.4 C8.2 9.4, 10 10.6, 10 13.2" fill="none" stroke="{c}" stroke-width="1.4" stroke-linecap="round"/><circle cx="11.4" cy="6.4" r="1.7" fill="none" stroke="{c}" stroke-width="1.3" stroke-opacity="0.75"/><path d="M10.8 9.5 C12.4 9.7, 13.8 10.8, 14 13" fill="none" stroke="{c}" stroke-width="1.3" stroke-linecap="round" stroke-opacity="0.75"/>',
     ]
-    accents = ["#00dffc", "#64acff", "#4d9bff", "#38bdf8"]
-    short_labels = ["CONTRIBUTIONS", "MERGED PRS", "PUBLIC REPOS", "FOLLOWERS"]
-    cards_svg = []
-    for i, (label, value) in enumerate(values[:4]):
-        cx = 58 + i * 168
-        cy = 278
-        c_hex = accents[i]
-        short_lbl = short_labels[i] if i < len(short_labels) else escape(label.upper()[:14])
-        icon_path = icons[i].format(c=c_hex)
-        delay = f"{0.10 + i * 0.12:.2f}s"
-        cards_svg.append(
-            f'  <g class="stat-tile" style="animation-delay:{delay}">\n'
-            f'    <rect x="{cx}" y="{cy}" width="154" height="94" rx="12" fill="#05132d" fill-opacity="0.78" stroke="url(#tileEdge)" stroke-width="1"/>\n'
-            f'    <rect x="{cx + 14}" y="{cy}" width="44" height="2.4" rx="1.2" fill="{c_hex}" fill-opacity="0.9"/>\n'
-            f'    <g transform="translate({cx + 14} {cy + 15})">{icon_path}</g>\n'
-            f'    <text x="{cx + 14}" y="{cy + 63}" fill="#fafcff" font-size="28" font-weight="700" font-family="-apple-system,BlinkMacSystemFont,\'Segoe UI\',Inter,Helvetica,Arial,sans-serif" letter-spacing="-0.5">{int(value):,}</text>\n'
-            f'    <text x="{cx + 14}" y="{cy + 81}" fill="#c1d7f5" fill-opacity="0.72" font-size="9.8" font-weight="600" letter-spacing="1.1" font-family="-apple-system,BlinkMacSystemFont,\'Segoe UI\',Inter,Helvetica,Arial,sans-serif">{short_lbl}</text>\n'
-            f'  </g>'
+    labels = ["Contributions", "Merged PRs", "Public repos", "Followers"]
+    strip_x, strip_y, strip_w, strip_h = 64, 282, 720, 84
+    col_w = strip_w / 4
+    cols = []
+    for i, (_, value) in enumerate(values[:4]):
+        cx = strip_x + i * col_w
+        icon_color = "#e4e4e7" if i == 0 else "#9ca3af"
+        icon = icons[i].format(c=icon_color)
+        divider = (
+            f'    <line x1="{cx:.0f}" y1="{strip_y + 16}" x2="{cx:.0f}" y2="{strip_y + strip_h - 16}" stroke="#23262d" stroke-width="1"/>\n'
+            if i > 0 else ""
         )
-    stars = [
-        (78, 52, 1.4, 0.0), (242, 34, 1.1, 1.1), (420, 66, 1.6, 0.4),
-        (588, 38, 1.2, 2.0), (744, 72, 1.5, 0.9), (832, 30, 1.2, 1.6),
-        (1148, 44, 1.7, 0.3), (1216, 118, 1.3, 1.8), (1186, 336, 1.5, 0.7),
-        (1090, 382, 1.1, 2.2), (824, 368, 1.4, 1.2), (710, 312, 1.2, 0.5),
-        (1232, 260, 1.2, 1.5), (924, 54, 1.4, 2.4), (664, 110, 1.1, 1.0),
-    ]
-    stars_svg = "\n".join(
-        f'  <circle class="star" cx="{x}" cy="{y}" r="{r}" fill="#e6f4ff" style="animation-delay:{d:.1f}s"/>'
-        for x, y, r, d in stars
-    )
-    ticks_svg = []
-    for deg in range(0, 360, 12):
-        rad = math.radians(deg)
-        r1 = 158
-        r2 = 166 if deg % 36 == 0 else 162
-        x1 = 995 + r1 * math.cos(rad)
-        y1 = 205 + r1 * math.sin(rad)
-        x2 = 995 + r2 * math.cos(rad)
-        y2 = 205 + r2 * math.sin(rad)
-        op = "0.48" if deg % 36 == 0 else "0.2"
-        ticks_svg.append(f'<line x1="{x1:.1f}" y1="{y1:.1f}" x2="{x2:.1f}" y2="{y2:.1f}" stroke="#00dffc" stroke-width="1.2" opacity="{op}"/>')
+        delay = f"{0.06 + i * 0.08:.2f}s"
+        cols.append(
+            f'{divider}'
+            f'    <g class="col" style="animation-delay:{delay}">\n'
+            f'      <g transform="translate({cx + 22:.0f} {strip_y + 19})">{icon}</g>\n'
+            f'      <text x="{cx + 46:.0f}" y="{strip_y + 32}" fill="#8b909a" font-size="11.5" font-weight="500" font-family="-apple-system,BlinkMacSystemFont,\'Segoe UI\',Inter,Helvetica,Arial,sans-serif">{labels[i]}</text>\n'
+            f'      <text x="{cx + 22:.0f}" y="{strip_y + 66}" fill="#fafafa" font-size="28" font-weight="700" letter-spacing="-0.6" font-family="-apple-system,BlinkMacSystemFont,\'Segoe UI\',Inter,Helvetica,Arial,sans-serif">{int(value):,}</text>\n'
+            f'    </g>'
+        )
+    bar_heights = [38, 66, 94, 58, 118, 82, 46]
+    bars_svg = []
+    for idx, h in enumerate(bar_heights):
+        bx = 936 + idx * 14
+        by = 196 + (118 - h)
+        fill = "#f4f4f5" if idx == 4 else ("#6b8afd" if idx == 2 else "#2e333c")
+        op = "0.9" if idx in (2, 4) else "0.85"
+        dur = f"{3.4 + (idx % 3) * 0.9:.1f}s"
+        delay = f"{idx * 0.25:.2f}s"
+        bars_svg.append(
+            f'      <rect class="bar" x="{bx}" y="{by}" width="6" height="{h}" rx="3" fill="{fill}" fill-opacity="{op}" style="transform-origin:{bx + 3}px 314px;animation-duration:{dur};animation-delay:{delay}"/>'
+        )
     return (
-        f'<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-labelledby="hero-title hero-desc">\n'
-        f'  <title id="hero-title">Peter Adel — AI Engineer · Open Source · Research</title>\n'
-        f'  <desc id="hero-desc">Animated geometric GitHub profile banner with live GitHub statistics for @{escape(USERNAME)}.</desc>\n'
+        '<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="412" viewBox="0 0 1280 412" role="img" aria-labelledby="hero-title hero-desc">\n'
+        '  <title id="hero-title">Peter Adel — AI Engineer · Open Source · Research</title>\n'
+        f'  <desc id="hero-desc">Minimalist geometric GitHub profile banner with live stats for @{escape(USERNAME)}.</desc>\n'
         '  <defs>\n'
-        '    <radialGradient id="sky" cx="77%" cy="49%" r="60%"><stop offset="0%" stop-color="#0b2452"/><stop offset="48%" stop-color="#06132c"/><stop offset="100%" stop-color="#010511"/></radialGradient>\n'
-        '    <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#00dffc" stop-opacity="0.55"/><stop offset="38%" stop-color="#236ce8" stop-opacity="0.28"/><stop offset="100%" stop-color="#010511" stop-opacity="0"/></radialGradient>\n'
-        '    <linearGradient id="frameEdge" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#236ce8" stop-opacity="0.72"/><stop offset="45%" stop-color="#00dffc" stop-opacity="0.52"/><stop offset="100%" stop-color="#2151aa" stop-opacity="0.72"/></linearGradient>\n'
-        '    <linearGradient id="tileEdge" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#00dffc" stop-opacity="0.38"/><stop offset="55%" stop-color="#236ce8" stop-opacity="0.22"/><stop offset="100%" stop-color="#2151aa" stop-opacity="0.4"/></linearGradient>\n'
-        '    <linearGradient id="orbitBlue" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#236ce8"/><stop offset="50%" stop-color="#64acff"/><stop offset="100%" stop-color="#00dffc"/></linearGradient>\n'
-        '    <linearGradient id="dividerGrad" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#00dffc" stop-opacity="0.9"/><stop offset="55%" stop-color="#236ce8" stop-opacity="0.55"/><stop offset="100%" stop-color="#236ce8" stop-opacity="0"/></linearGradient>\n'
-        '    <linearGradient id="gridFadeGrad" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#ffffff" stop-opacity="0.16"/><stop offset="65%" stop-color="#ffffff" stop-opacity="0.45"/><stop offset="100%" stop-color="#ffffff" stop-opacity="0.12"/></linearGradient>\n'
-        '    <pattern id="bpGrid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M 32 0 L 0 0 0 32" fill="none" stroke="#236ce8" stroke-width="0.6" stroke-opacity="0.26"/></pattern>\n'
-        '    <mask id="gridMask"><rect width="1280" height="420" fill="url(#gridFadeGrad)"/></mask>\n'
-        '    <clipPath id="outerClip"><rect x="1" y="1" width="1278" height="418" rx="20"/></clipPath>\n'
-        '    <filter id="glowSoft" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="3.2" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>\n'
-        '    <path id="satPath1" d="M 755 205 A 240 68 0 1 1 1235 205 A 240 68 0 1 1 755 205"/>\n'
-        '    <path id="satPath2" d="M 815 205 A 180 54 0 1 1 1175 205 A 180 54 0 1 1 815 205"/>\n'
-        '    <path id="satPath3" d="M 870 205 A 125 38 0 1 1 1120 205 A 125 38 0 1 1 870 205"/>\n'
+        '    <radialGradient id="ambient" cx="84%" cy="46%" r="48%"><stop offset="0%" stop-color="#171b24"/><stop offset="100%" stop-color="#0c0d0f"/></radialGradient>\n'
+        '    <clipPath id="cardClip"><rect x="1" y="1" width="1278" height="410" rx="16"/></clipPath>\n'
         '  </defs>\n'
         '  <style>\n'
-        '    @keyframes flow { to { stroke-dashoffset: -480; } }\n'
-        '    @keyframes flowRev { to { stroke-dashoffset: 480; } }\n'
-        '    @keyframes spinSlow { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }\n'
-        '    @keyframes spinRev { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }\n'
-        '    @keyframes pulseCore { 0%,100% { opacity: 0.72; transform: scale(1); } 50% { opacity: 1; transform: scale(1.08); } }\n'
-        '    @keyframes pulseDot { 0%,100% { opacity: 0.5; transform: scale(0.9); } 50% { opacity: 1; transform: scale(1.25); } }\n'
-        '    @keyframes twinkle { 0%,100% { opacity: 0.25; } 50% { opacity: 0.92; } }\n'
-        '    @keyframes floatIn { from { opacity: 0.01; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }\n'
-        '    @keyframes scan { 0% { transform: translateX(0px); opacity: 0; } 12% { opacity: 0.95; } 85% { opacity: 0.95; } 100% { transform: translateX(520px); opacity: 0; } }\n'
-        '    .flow { animation: flow 10s linear infinite; }\n'
-        '    .flow-rev { animation: flowRev 14s linear infinite; }\n'
-        '    .spin-slow { transform-origin: 995px 205px; animation: spinSlow 46s linear infinite; }\n'
-        '    .spin-rev { transform-origin: 995px 205px; animation: spinRev 38s linear infinite; }\n'
-        '    .pulse-core { transform-origin: 995px 205px; animation: pulseCore 4.8s ease-in-out infinite; }\n'
-        '    .pulse-dot { transform-origin: 76px 76px; animation: pulseDot 2.2s ease-in-out infinite; }\n'
-        '    .star { animation: twinkle 3.6s ease-in-out infinite; }\n'
-        '    .stat-tile { animation: floatIn 0.75s cubic-bezier(0.22,1,0.36,1) both; }\n'
-        '    .scan-blip { animation: scan 4.8s ease-in-out infinite; }\n'
-        '    @media (prefers-reduced-motion: reduce) { .flow,.flow-rev,.spin-slow,.spin-rev,.pulse-core,.pulse-dot,.star,.stat-tile,.scan-blip { animation: none !important; } }\n'
+        '    @keyframes spinCw { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }\n'
+        '    @keyframes spinCcw { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }\n'
+        '    @keyframes breathe { 0%,100% { transform: scaleY(1); opacity: 0.78; } 50% { transform: scaleY(0.76); opacity: 1; } }\n'
+        '    @keyframes fadeUp { from { opacity: 0.01; transform: translateY(5px); } to { opacity: 1; transform: translateY(0); } }\n'
+        '    .arc-cw { transform-origin: 1052px 206px; animation: spinCw 34s linear infinite; }\n'
+        '    .arc-ccw { transform-origin: 1052px 206px; animation: spinCcw 48s linear infinite; }\n'
+        '    .bar { animation: breathe 4s ease-in-out infinite; }\n'
+        '    .col { animation: fadeUp 0.6s cubic-bezier(0.22,1,0.36,1) both; }\n'
+        '    @media (prefers-reduced-motion: reduce) { .arc-cw,.arc-ccw,.bar,.col { animation: none !important; } }\n'
         '  </style>\n'
-        '  <g clip-path="url(#outerClip)">\n'
-        '    <rect width="1280" height="420" fill="url(#sky)"/>\n'
-        '    <rect width="1280" height="420" fill="url(#bpGrid)" mask="url(#gridMask)"/>\n'
-        '    <circle class="pulse-core" cx="995" cy="205" r="245" fill="url(#coreGlow)"/>\n'
-        + stars_svg + '\n'
-        '    <g stroke="#00dffc" stroke-opacity="0.38" stroke-width="1.5" fill="none"><path d="M 24 44 L 24 24 L 44 24"/><path d="M 1236 24 L 1256 24 L 1256 44"/><path d="M 24 376 L 24 396 L 44 396"/><path d="M 1236 396 L 1256 396 L 1256 376"/></g>\n'
-        f'    <g class="spin-slow">{"".join(ticks_svg)}</g>\n'
-        '    <g class="spin-rev" opacity="0.24"><polygon points="995,98 1087,151 1087,259 995,312 903,259 903,151" fill="none" stroke="#64acff" stroke-width="1.2"/><polygon points="995,126 1063,165 1063,245 995,284 927,245 927,165" fill="none" stroke="#00dffc" stroke-width="0.9" stroke-dasharray="4 4"/></g>\n'
-        '    <g transform="rotate(-21 995 205)" fill="none"><ellipse cx="995" cy="205" rx="240" ry="68" stroke="url(#orbitBlue)" stroke-width="2.2" stroke-dasharray="14 8" opacity="0.72" class="flow"/><ellipse cx="995" cy="205" rx="240" ry="68" stroke="#00dffc" stroke-width="1.4" stroke-dasharray="28 220" opacity="0.95" filter="url(#glowSoft)" class="flow"/><circle r="4.6" fill="#f1fbff" filter="url(#glowSoft)"><animateMotion dur="9s" repeatCount="indefinite"><mpath href="#satPath1"/></animateMotion></circle></g>\n'
-        '    <g transform="rotate(15 995 205)" fill="none"><ellipse cx="995" cy="205" rx="180" ry="54" stroke="#4d9bff" stroke-width="1.8" stroke-dasharray="8 7" opacity="0.65" class="flow-rev"/><circle r="3.8" fill="#00dffc" filter="url(#glowSoft)"><animateMotion dur="7.5s" repeatCount="indefinite"><mpath href="#satPath2"/></animateMotion></circle></g>\n'
-        '    <g transform="rotate(-5 995 205)" fill="none"><ellipse cx="995" cy="205" rx="125" ry="38" stroke="#00dffc" stroke-width="1.4" stroke-dasharray="5 5" opacity="0.55" class="flow"/><circle r="3" fill="#64acff" filter="url(#glowSoft)"><animateMotion dur="5.8s" repeatCount="indefinite"><mpath href="#satPath3"/></animateMotion></circle></g>\n'
-        '    <g transform="translate(995 205)"><circle r="18" fill="#06132c" stroke="#00dffc" stroke-width="1.4" stroke-opacity="0.75"/><polygon points="0,-10 9,0 0,10 -9,0" fill="#00dffc" opacity="0.9" filter="url(#glowSoft)"/><circle r="3.2" fill="#fafcff"/></g>\n'
-        '    <g>\n'
-        '      <rect x="58" y="62" width="218" height="28" rx="14" fill="#092870" fill-opacity="0.52" stroke="#236ce8" stroke-opacity="0.55" stroke-width="1"/>\n'
-        '      <circle class="pulse-dot" cx="76" cy="76" r="4" fill="#00dffc" filter="url(#glowSoft)"/>\n'
-        f'      <text x="90" y="80" fill="#c1d7f5" font-size="11" font-weight="600" letter-spacing="1.6" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace">@{escape(USERNAME.upper())} · EGYPT</text>\n'
-        '      <text x="56" y="168" fill="#fafcff" font-size="68" font-weight="800" letter-spacing="-1.8" font-family="-apple-system,BlinkMacSystemFont,\'Segoe UI\',Inter,Helvetica,Arial,sans-serif">Peter Adel</text>\n'
-        '      <rect x="412" y="152" width="11" height="11" rx="2.5" fill="#00dffc" transform="rotate(45 417.5 157.5)" filter="url(#glowSoft)"/>\n'
-        '      <text x="59" y="206" fill="#c1d7f5" font-size="20.5" font-weight="500" letter-spacing="0.4" font-family="-apple-system,BlinkMacSystemFont,\'Segoe UI\',Inter,Helvetica,Arial,sans-serif">AI Engineer<tspan fill="#00dffc">  ·  </tspan>Open Source<tspan fill="#00dffc">  ·  </tspan>Research</text>\n'
-        '      <rect x="58" y="236" width="540" height="1.6" fill="url(#dividerGrad)"/>\n'
-        '      <rect class="scan-blip" x="58" y="234.8" width="46" height="4" rx="2" fill="#00dffc" filter="url(#glowSoft)"/>\n'
+        '  <g clip-path="url(#cardClip)">\n'
+        '    <rect width="1280" height="412" fill="url(#ambient)"/>\n'
+        '    <g fill="none">\n'
+        '      <circle cx="1052" cy="206" r="158" stroke="#1e222a" stroke-width="1"/>\n'
+        '      <circle cx="1052" cy="206" r="118" stroke="#1e222a" stroke-width="1" stroke-dasharray="2 6"/>\n'
+        '      <g class="arc-cw"><path d="M 1052 48 A 158 158 0 0 1 1196 142" stroke="#f4f4f5" stroke-width="2" stroke-linecap="round" opacity="0.82"/><path d="M 1052 364 A 158 158 0 0 1 924 298" stroke="#3f4654" stroke-width="1.5" stroke-linecap="round"/></g>\n'
+        '      <g class="arc-ccw"><path d="M 934 206 A 118 118 0 0 1 1052 88" stroke="#6b8afd" stroke-width="2.2" stroke-linecap="round" opacity="0.9"/><path d="M 1170 206 A 118 118 0 0 1 1052 324" stroke="#525866" stroke-width="1.4" stroke-linecap="round"/></g>\n'
+        '      <line x1="1044" y1="206" x2="1060" y2="206" stroke="#3f4654" stroke-width="1"/>\n'
+        '      <line x1="1052" y1="198" x2="1052" y2="214" stroke="#3f4654" stroke-width="1"/>\n'
+        '      <circle cx="1052" cy="206" r="46" stroke="#242933" stroke-width="1"/>\n'
         '    </g>\n'
-        + "\n".join(cards_svg) + '\n'
-        '    <text x="1222" y="394" text-anchor="end" fill="#64acff" fill-opacity="0.52" font-size="9.5" font-weight="600" letter-spacing="1.4" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace">LIVE STATS · AUTO-SYNCED VIA GITHUB ACTIONS</text>\n'
+        '    <g>\n'
+        + "\n".join(bars_svg) + '\n'
+        '      <line x1="928" y1="316" x2="1038" y2="316" stroke="#262a33" stroke-width="1"/>\n'
+        '    </g>\n'
+        '    <line x1="852" y1="54" x2="852" y2="358" stroke="#1e222a" stroke-width="1"/>\n'
+        '    <g>\n'
+        '      <rect x="64" y="54" width="144" height="32" rx="16" fill="#16191f" stroke="#2f343e" stroke-width="1"/>\n'
+        f'      <text x="136" y="75" text-anchor="middle" fill="#f4f4f5" font-size="14" font-weight="600" letter-spacing="0.2" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace">@{escape(USERNAME)}</text>\n'
+        '    </g>\n'
+        '    <text x="62" y="170" fill="#fafafa" font-size="68" font-weight="700" letter-spacing="-2.2" font-family="-apple-system,BlinkMacSystemFont,\'Segoe UI\',Inter,Helvetica,Arial,sans-serif">Peter Adel</text>\n'
+        '    <text x="65" y="212" fill="#a1a7b3" font-size="19.5" font-weight="400" letter-spacing="0.2" font-family="-apple-system,BlinkMacSystemFont,\'Segoe UI\',Inter,Helvetica,Arial,sans-serif">AI Engineer<tspan fill="#4b515e">  /  </tspan>Open Source<tspan fill="#4b515e">  /  </tspan>Research</text>\n'
+        '    <rect x="64" y="242" width="48" height="2" rx="1" fill="#6b8afd"/>\n'
+        '    <line x1="120" y1="243" x2="784" y2="243" stroke="#1e222a" stroke-width="1"/>\n'
+        f'    <rect x="{strip_x}" y="{strip_y}" width="{strip_w}" height="{strip_h}" rx="12" fill="#121418" stroke="#23262d" stroke-width="1"/>\n'
+        + "\n".join(cols) + '\n'
+        '    <text x="1052" y="390" text-anchor="middle" fill="#5b616e" font-size="10" font-weight="500" letter-spacing="1.6" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace">AUTO-SYNCED</text>\n'
         '  </g>\n'
-        '  <rect x="1" y="1" width="1278" height="418" rx="20" fill="none" stroke="url(#frameEdge)" stroke-width="1.3"/>\n'
+        '  <rect x="1" y="1" width="1278" height="410" rx="16" fill="none" stroke="#262930" stroke-width="1"/>\n'
         '</svg>\n'
     )
-
 
 def render_stats_card(values=None):
     """Render a dark statistics card using authenticated GitHub GraphQL data."""
