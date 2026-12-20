@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/0PeterAdel/0PeterAdel/main/assets/peter-adel-orbits.svg?v=2" width="100%" alt="Peter Adel — AI Engineer · Open Source · Research" />
+  <img src="assets/peter-adel-orbits.svg" width="100%" alt="Peter Adel — AI Engineer · Open Source · Research" />
 </p>
 
 <p align="center">
@@ -124,12 +124,6 @@ I constructed 13 binary constant-weight codes that improve known lower bounds. T
     </td>
   </tr>
 </table>
-
-## 📊 GitHub stats
-
-<p align="center">
-  <img src="assets/github-stats-dark.svg" width="460" alt="GitHub statistics for 0PeterAdel" />
-</p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=gradient&amp;height=65&amp;section=footer" width="100%" alt="" />
