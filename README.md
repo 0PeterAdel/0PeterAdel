@@ -14,6 +14,9 @@
 
 ## 🚀 Featured projects
 
+**[AirPilot](https://github.com/0PeterAdel/airpilot)** · <sub>Kotlin · Gemini Live · Android · Apache-2.0</sub><br />
+Open-source, free-first Android voice & vision AI agent (~750 KB APK). Control apps using your own keys via Gemini Live, OpenRouter OAuth PKCE or Ollama — no proxy server, no subscription. [Website](https://0peteradel.github.io/airpilot/)
+
 **[FreeMCP](https://github.com/0PeterAdel/free-device-to-mcp)** · <sub>MCP · Python</sub><br />
 Connect ChatGPT, Claude or Gemini to your computer through a self-hosted MCP bridge. Review each command before it runs or grant timed access.
 
@@ -42,35 +45,28 @@ I constructed 13 binary constant-weight codes that improve known lower bounds. T
 [Read the PDF](https://arxiv.org/pdf/2611.24958) · [Brouwer’s tables](https://aeb.win.tue.nl/codes/Andw.html)
 <!-- RESEARCH PUBLICATIONS END -->
 
-## 🌍 Open source highlights
-
-- **[Mozilla AI · any-llm #1631](https://github.com/mozilla-ai/any-llm/pull/1631)** — Enabled streaming for supported structured outputs in the Groq provider.
-- **[Hugging Face Hub #5338](https://github.com/huggingface/huggingface_hub/pull/5338)** — Corrected the `get_discussion_details` example in the community guide.
-
-<details>
-<summary>See all merged contributions and open pull requests</summary>
-
 <!-- OPEN SOURCE CONTRIBUTIONS START -->
-<h3 align="center">🌍 Open Source Contributions</h3>
-<p align="center">Verified merged pull requests in external communities · Refreshed automatically via GitHub Actions</p>
+## 🌍 Open Source Contributions
+
+<p align="center"><b>⭐ 2 highlights</b> · <b>16</b> merged PRs across <b>6</b> external repos · Refreshed automatically via GitHub Actions</p>
 <table align="center">
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <a href="https://github.com/mozilla-ai/any-llm"><img alt="Mozilla AI · any-llm" src="https://img.shields.io/badge/Mozilla%20AI%20%C2%B7%20any--llm-HIGHLIGHT-f59e0b?style=for-the-badge&amp;logo=github&amp;logoColor=white" /></a>
+      <p><b>⭐ Highlight · 1 merged PR</b><br /><sub>Enabled streaming for supported structured outputs in the Groq provider.</sub></p>
+      <a href="https://github.com/mozilla-ai/any-llm/pull/1631"><img alt="PR #1631 merged" src="https://img.shields.io/badge/PR%20%231631-MERGED-2ea44f?style=flat-square&amp;logo=github&amp;logoColor=white" /></a>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <a href="https://github.com/huggingface/huggingface_hub"><img alt="Hugging Face Hub" src="https://img.shields.io/badge/Hugging%20Face%20Hub-HIGHLIGHT-f59e0b?style=for-the-badge&amp;logo=github&amp;logoColor=white" /></a>
+      <p><b>⭐ Highlight · 1 merged PR</b><br /><sub>Corrected the get_discussion_details example in the community guide.</sub></p>
+      <a href="https://github.com/huggingface/huggingface_hub/pull/5338"><img alt="PR #5338 merged" src="https://img.shields.io/badge/PR%20%235338-MERGED-2ea44f?style=flat-square&amp;logo=github&amp;logoColor=white" /></a>
+    </td>
+  </tr>
   <tr>
     <td align="center" valign="top" width="50%">
       <a href="https://github.com/CrossGL/crosstl"><img alt="CrossTL" src="https://img.shields.io/badge/CrossTL-OPEN%20SOURCE-0e75b6?style=for-the-badge&amp;logo=github&amp;logoColor=white" /></a>
       <p><b>6 merged PRs</b><br /><sub>test(codegen): cover wave lane argument types</sub></p>
       <a href="https://github.com/CrossGL/crosstl/pull/4419"><img alt="PR #4419 merged" src="https://img.shields.io/badge/PR%20%234419-MERGED-2ea44f?style=flat-square&amp;logo=github&amp;logoColor=white" /></a> &nbsp; <a href="https://github.com/CrossGL/crosstl/pull/4424"><img alt="PR #4424 merged" src="https://img.shields.io/badge/PR%20%234424-MERGED-2ea44f?style=flat-square&amp;logo=github&amp;logoColor=white" /></a> &nbsp; <a href="https://github.com/CrossGL/crosstl/pull/4375"><img alt="PR #4375 merged" src="https://img.shields.io/badge/PR%20%234375-MERGED-2ea44f?style=flat-square&amp;logo=github&amp;logoColor=white" /></a> &nbsp; <a href="https://github.com/CrossGL/crosstl/pull/4362"><img alt="PR #4362 merged" src="https://img.shields.io/badge/PR%20%234362-MERGED-2ea44f?style=flat-square&amp;logo=github&amp;logoColor=white" /></a> &nbsp; <a href="https://github.com/CrossGL/crosstl/pull/4384"><img alt="PR #4384 merged" src="https://img.shields.io/badge/PR%20%234384-MERGED-2ea44f?style=flat-square&amp;logo=github&amp;logoColor=white" /></a> &nbsp; <a href="https://github.com/CrossGL/crosstl/pull/4266"><img alt="PR #4266 merged" src="https://img.shields.io/badge/PR%20%234266-MERGED-2ea44f?style=flat-square&amp;logo=github&amp;logoColor=white" /></a>
-    </td>
-    <td align="center" valign="top" width="50%">
-      <a href="https://github.com/mozilla-ai/any-llm"><img alt="any llm" src="https://img.shields.io/badge/any%20llm-OPEN%20SOURCE-0e75b6?style=for-the-badge&amp;logo=github&amp;logoColor=white" /></a>
-      <p><b>1 merged PR</b><br /><sub>fix(groq): allow supported structured output streaming</sub></p>
-      <a href="https://github.com/mozilla-ai/any-llm/pull/1631"><img alt="PR #1631 merged" src="https://img.shields.io/badge/PR%20%231631-MERGED-2ea44f?style=flat-square&amp;logo=github&amp;logoColor=white" /></a>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" valign="top" width="50%">
-      <a href="https://github.com/huggingface/huggingface_hub"><img alt="Hugging Face Hub" src="https://img.shields.io/badge/Hugging%20Face%20Hub-OPEN%20SOURCE-0e75b6?style=for-the-badge&amp;logo=github&amp;logoColor=white" /></a>
-      <p><b>1 merged PR</b><br /><sub>[Docs] Fix get_discussion_details example in community guide</sub></p>
-      <a href="https://github.com/huggingface/huggingface_hub/pull/5338"><img alt="PR #5338 merged" src="https://img.shields.io/badge/PR%20%235338-MERGED-2ea44f?style=flat-square&amp;logo=github&amp;logoColor=white" /></a>
     </td>
     <td align="center" valign="top" width="50%">
       <a href="https://github.com/PXDiv/Div-Acer-Manager-Max"><img alt="Div Acer Manager Max" src="https://img.shields.io/badge/Div%20Acer%20Manager%20Max-OPEN%20SOURCE-0e75b6?style=for-the-badge&amp;logo=github&amp;logoColor=white" /></a>
@@ -106,11 +102,9 @@ I constructed 13 binary constant-weight codes that improve known lower bounds. T
 <p align="center"><sub>Last refreshed: 2026-12-20 08:44 UTC</sub></p>
 <!-- OPEN SOURCE CONTRIBUTIONS END -->
 
-</details>
-
 ## 🛠️ Tech stack
 
-- **Languages** · Python, TypeScript, JavaScript, C++, QML
+- **Languages** · Python, Kotlin, TypeScript, JavaScript, C++, QML
 - **Machine learning** · PyTorch, Hugging Face, scikit-learn, MLflow
 - **Data and visualization** · pandas, NumPy, Jupyter, D3
 - **Web and APIs** · React, Node.js, Express, FastAPI
