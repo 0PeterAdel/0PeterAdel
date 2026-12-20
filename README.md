@@ -128,7 +128,7 @@ I constructed 13 binary constant-weight codes that improve known lower bounds. T
 ## 📊 GitHub stats
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/0PeterAdel/0PeterAdel/main/assets/github-stats-dark.svg" width="460" alt="GitHub statistics for 0PeterAdel" />
+  <img src="assets/github-stats-dark.svg" width="460" alt="GitHub statistics for 0PeterAdel" />
 </p>
 
 <p align="center">
