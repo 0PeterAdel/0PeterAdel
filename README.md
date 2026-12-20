@@ -3,10 +3,11 @@
 </p>
 
 <p align="center">
-  Computer science student in Egypt · Open source contributor<br />
-  I build tools that connect AI assistants to local computers, customize Linux desktops and test machine learning models.
+  AI Engineer &amp; CS Student in Egypt · Open Source Contributor · Research Author<br />
+  Building free-first Android AI agents, local MCP tooling, Linux desktop apps, and verifiable coding-theory research.
 </p>
 <p align="center">
+  <a href="https://peteradel.netlify.app">Portfolio</a> ·
   <a href="https://www.linkedin.com/in/1peteradel/">LinkedIn</a> ·
   <a href="mailto:1peteradel@gmail.com">Email</a> ·
   <a href="https://arxiv.org/a/iskandar_p_1">arXiv</a>
@@ -14,23 +15,38 @@
 
 ## 🚀 Featured projects
 
-**[AirPilot](https://github.com/0PeterAdel/airpilot)** · <sub>Kotlin · Gemini Live · Android · Apache-2.0</sub><br />
-Open-source, free-first Android voice & vision AI agent (~750 KB APK). Control apps using your own keys via Gemini Live, OpenRouter OAuth PKCE or Ollama — no proxy server, no subscription. [Website](https://0peteradel.github.io/airpilot/)
-
-**[FreeMCP](https://github.com/0PeterAdel/free-device-to-mcp)** · <sub>MCP · Python</sub><br />
-Connect ChatGPT, Claude or Gemini to your computer through a self-hosted MCP bridge. Review each command before it runs or grant timed access.
-
-**[ScreenFlow](https://github.com/0PeterAdel/omarchy-screenflow)** · <sub>QML · Quickshell · MPRIS</sub><br />
-Control music on Omarchy from a desktop overlay that adapts its colors to the current album art.
-
-**[AI Firewall](https://github.com/0PeterAdel/AI_Firewall)** · <sub>scikit-learn · MLflow · FastAPI</sub><br />
-Compare prompt injection classifiers, track experiments and try the selected model in a web interface that shows the predicted probability.
-
-**[Data-Verse](https://github.com/0PeterAdel/Data-Verse-UI)** · <sub>TypeScript · React · D3</sub><br />
-Upload a dataset, preview its contents and explore patterns with interactive charts.
-
-**[CyberBrain](https://github.com/0PeterAdel/CyberBrain_Model)** · <sub>PyTorch · Unsloth · LoRA</sub><br />
-Configure and run LoRA fine-tuning for DeepSeek-R1-Distill-Qwen-14B on cybersecurity tasks.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/0PeterAdel/airpilot"><b>AirPilot</b></a> · <sub>Kotlin · Gemini Live · Android · Apache-2.0</sub><br />
+      Open-source, free-first Android voice &amp; vision AI agent (~750&nbsp;KB APK). Control apps with your own keys via Gemini Live, OpenRouter OAuth PKCE or Ollama — no proxy server, no subscription. <a href="https://0peteradel.github.io/airpilot/">Website</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/0PeterAdel/free-device-to-mcp"><b>FreeMCP</b></a> · <sub>MCP · Python</sub><br />
+      Connect ChatGPT, Claude or Gemini to your computer through a self-hosted MCP bridge. Review each command before it runs or grant timed access.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/0PeterAdel/omarchy-screenflow"><b>ScreenFlow</b></a> · <sub>QML · Quickshell · MPRIS</sub><br />
+      Control music on Omarchy from a desktop overlay that adapts its colors to the current album art.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/0PeterAdel/AI_Firewall"><b>AI Firewall</b></a> · <sub>scikit-learn · MLflow · FastAPI</sub><br />
+      Compare prompt injection classifiers, track experiments and try the selected model in a web interface that shows the predicted probability.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/0PeterAdel/Data-Verse-UI"><b>Data-Verse</b></a> · <sub>TypeScript · React · D3</sub><br />
+      Upload a dataset, preview its contents and explore patterns with interactive charts.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/0PeterAdel/CyberBrain_Model"><b>CyberBrain</b></a> · <sub>PyTorch · Unsloth · LoRA</sub><br />
+      Configure and run LoRA fine-tuning for DeepSeek-R1-Distill-Qwen-14B on cybersecurity tasks.
+    </td>
+  </tr>
+</table>
 
 <!-- RESEARCH PUBLICATIONS START -->
 ## 📚 Research
@@ -43,6 +59,14 @@ I constructed 13 binary constant-weight codes that improve known lower bounds. T
 **408,729** codewords · **11,386** orbit representatives
 
 [Read the PDF](https://arxiv.org/pdf/2611.24958) · [Brouwer’s tables](https://aeb.win.tue.nl/codes/Andw.html)
+
+<details>
+<summary>View Brouwer’s tables credit</summary>
+<br />
+<p align="center">
+  <img src="https://raw.githubusercontent.com/0PeterAdel/0PeterAdel/main/assets/brouwer-tables-research-credit.png" width="85%" alt="Credit in Brouwer's binary constant-weight code tables" />
+</p>
+</details>
 <!-- RESEARCH PUBLICATIONS END -->
 
 <!-- OPEN SOURCE CONTRIBUTIONS START -->
@@ -99,18 +123,20 @@ I constructed 13 binary constant-weight codes that improve known lower bounds. T
 </ul>
 <p align="center"><a href="https://github.com/pulls?q=is%3Apr%20is%3Aopen%20author%3A0PeterAdel">View all open PRs</a></p>
 </details>
-<p align="center"><sub>Last refreshed: 2026-12-20 15:14 UTC</sub></p>
+<p align="center"><sub>Last refreshed: 2026-12-20</sub></p>
 <!-- OPEN SOURCE CONTRIBUTIONS END -->
 
 ## 🛠️ Tech stack
 
 - **Languages** · Python, Kotlin, TypeScript, JavaScript, C++, QML
-- **Machine learning** · PyTorch, Hugging Face, scikit-learn, MLflow
-- **Data and visualization** · pandas, NumPy, Jupyter, D3
-- **Web and APIs** · React, Node.js, Express, FastAPI
+- **AI &amp; ML** · Gemini Live, Ollama, PyTorch, Hugging Face, Unsloth, LoRA, scikit-learn, MLflow
+- **Data &amp; visualization** · pandas, NumPy, Jupyter, D3
+- **Mobile, web &amp; APIs** · Android, React, Node.js, Express, FastAPI
 - **Linux desktop** · Omarchy, Hyprland, Quickshell, MPRIS
 - **Developer tools** · Git, GitHub Actions, Docker, uv
 
+## 📊 GitHub stats
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=gradient&amp;height=65&amp;section=footer" width="100%" alt="" />
+  <img src="https://raw.githubusercontent.com/0PeterAdel/0PeterAdel/main/assets/github-stats-dark.svg" width="510" alt="GitHub statistics for 0PeterAdel" />
 </p>
