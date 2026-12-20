@@ -156,9 +156,19 @@ def render_contributions(prs, open_prs):
     grouped = defaultdict(list)
     for pr in prs:
         grouped[pr["repo"]].append(pr)
-    highlight_repos = [r for r in HIGHLIGHTS if r in grouped]
+    highlight_order = list(HIGHLIGHTS.keys())
+    repos = sorted(
+        grouped,
+        key=lambda r: (
+            0 if r in HIGHLIGHTS else 1,
+            highlight_order.index(r) if r in HIGHLIGHTS else 999,
+            "" if r in HIGHLIGHTS else r.casefold(),
+        ),
+    )
+    # Sort non-highlight repos by latest merge date descending while keeping highlights first
+    highlight_repos = [r for r in repos if r in HIGHLIGHTS]
     regular_repos = sorted(
-        [r for r in grouped if r not in HIGHLIGHTS],
+        [r for r in repos if r not in HIGHLIGHTS],
         key=lambda r: (max(p["merged"] for p in grouped[r]), r.casefold()),
         reverse=True,
     )
@@ -221,7 +231,7 @@ def render_contributions(prs, open_prs):
         f'<p align="center">{summary_line}</p>\n'
         '<table align="center">\n' + "\n".join(rows) + '\n</table>\n'
         f"{render_open_prs(open_prs)}"
-        f'<p align="center"><sub>Last refreshed: {datetime.now(timezone.utc):%Y-%m-%d}</sub></p>\n'
+        f'<p align="center"><sub>Last refreshed: {datetime.now(timezone.utc):%Y-%m-%d %H:%M UTC}</sub></p>\n'
         f"{END}"
     )
 
