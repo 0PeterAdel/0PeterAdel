@@ -266,7 +266,7 @@ def fetch_profile_stats():
 
 
 def render_hero_banner(values):
-    """Render the minimalist Swiss geometric hero banner SVG with live GitHub stats."""
+    """Render the minimalist GitHub profile hero banner SVG with live stats and a calm code card."""
     icons = [
         '<circle cx="8" cy="8" r="2.4" fill="none" stroke="{c}" stroke-width="1.5"/><line x1="1.5" y1="8" x2="5.6" y2="8" stroke="{c}" stroke-width="1.5" stroke-linecap="round"/><line x1="10.4" y1="8" x2="14.5" y2="8" stroke="{c}" stroke-width="1.5" stroke-linecap="round"/>',
         '<circle cx="4.5" cy="4" r="1.8" fill="none" stroke="{c}" stroke-width="1.5"/><circle cx="4.5" cy="12" r="1.8" fill="none" stroke="{c}" stroke-width="1.5"/><circle cx="11.8" cy="10.5" r="1.8" fill="none" stroke="{c}" stroke-width="1.5"/><line x1="4.5" y1="5.8" x2="4.5" y2="10.2" stroke="{c}" stroke-width="1.5"/><path d="M4.5 6 C4.5 8.8, 7.6 10.5, 10 10.5" fill="none" stroke="{c}" stroke-width="1.5"/>',
@@ -274,7 +274,7 @@ def render_hero_banner(values):
         '<circle cx="6" cy="5.8" r="2.2" fill="none" stroke="{c}" stroke-width="1.4"/><path d="M2 13.2 C2 10.6, 3.8 9.4, 6 9.4 C8.2 9.4, 10 10.6, 10 13.2" fill="none" stroke="{c}" stroke-width="1.4" stroke-linecap="round"/><circle cx="11.4" cy="6.4" r="1.7" fill="none" stroke="{c}" stroke-width="1.3" stroke-opacity="0.75"/><path d="M10.8 9.5 C12.4 9.7, 13.8 10.8, 14 13" fill="none" stroke="{c}" stroke-width="1.3" stroke-linecap="round" stroke-opacity="0.75"/>',
     ]
     labels = ["Contributions", "Merged PRs", "Public repos", "Followers"]
-    strip_x, strip_y, strip_w, strip_h = 64, 282, 720, 84
+    strip_x, strip_y, strip_w, strip_h = 64, 282, 712, 84
     col_w = strip_w / 4
     cols = []
     for i, (_, value) in enumerate(values[:4]):
@@ -294,53 +294,24 @@ def render_hero_banner(values):
             f'      <text x="{cx + 22:.0f}" y="{strip_y + 66}" fill="#fafafa" font-size="28" font-weight="700" letter-spacing="-0.6" font-family="-apple-system,BlinkMacSystemFont,\'Segoe UI\',Inter,Helvetica,Arial,sans-serif">{int(value):,}</text>\n'
             f'    </g>'
         )
-    bar_heights = [38, 66, 94, 58, 118, 82, 46]
-    bars_svg = []
-    for idx, h in enumerate(bar_heights):
-        bx = 936 + idx * 14
-        by = 196 + (118 - h)
-        fill = "#f4f4f5" if idx == 4 else ("#6b8afd" if idx == 2 else "#2e333c")
-        op = "0.9" if idx in (2, 4) else "0.85"
-        dur = f"{3.4 + (idx % 3) * 0.9:.1f}s"
-        delay = f"{idx * 0.25:.2f}s"
-        bars_svg.append(
-            f'      <rect class="bar" x="{bx}" y="{by}" width="6" height="{h}" rx="3" fill="{fill}" fill-opacity="{op}" style="transform-origin:{bx + 3}px 314px;animation-duration:{dur};animation-delay:{delay}"/>'
-        )
     return (
         '<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="412" viewBox="0 0 1280 412" role="img" aria-labelledby="hero-title hero-desc">\n'
         '  <title id="hero-title">Peter Adel — AI Engineer · Open Source · Research</title>\n'
-        f'  <desc id="hero-desc">Minimalist geometric GitHub profile banner with live stats for @{escape(USERNAME)}.</desc>\n'
+        f'  <desc id="hero-desc">Minimalist GitHub profile banner with live stats and a calm code card for @{escape(USERNAME)}.</desc>\n'
         '  <defs>\n'
-        '    <radialGradient id="ambient" cx="84%" cy="46%" r="48%"><stop offset="0%" stop-color="#171b24"/><stop offset="100%" stop-color="#0c0d0f"/></radialGradient>\n'
+        '    <radialGradient id="ambient" cx="76%" cy="48%" r="54%"><stop offset="0%" stop-color="#141820"/><stop offset="100%" stop-color="#0c0d0f"/></radialGradient>\n'
         '    <clipPath id="cardClip"><rect x="1" y="1" width="1278" height="410" rx="16"/></clipPath>\n'
         '  </defs>\n'
         '  <style>\n'
-        '    @keyframes spinCw { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }\n'
-        '    @keyframes spinCcw { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }\n'
-        '    @keyframes breathe { 0%,100% { transform: scaleY(1); opacity: 0.78; } 50% { transform: scaleY(0.76); opacity: 1; } }\n'
+        '    @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }\n'
         '    @keyframes fadeUp { from { opacity: 0.01; transform: translateY(5px); } to { opacity: 1; transform: translateY(0); } }\n'
-        '    .arc-cw { transform-origin: 1052px 206px; animation: spinCw 34s linear infinite; }\n'
-        '    .arc-ccw { transform-origin: 1052px 206px; animation: spinCcw 48s linear infinite; }\n'
-        '    .bar { animation: breathe 4s ease-in-out infinite; }\n'
+        '    .cursor { animation: blink 1.15s steps(1) infinite; }\n'
         '    .col { animation: fadeUp 0.6s cubic-bezier(0.22,1,0.36,1) both; }\n'
-        '    @media (prefers-reduced-motion: reduce) { .arc-cw,.arc-ccw,.bar,.col { animation: none !important; } }\n'
+        '    .term-card { animation: fadeUp 0.65s cubic-bezier(0.22,1,0.36,1) 0.16s both; }\n'
+        '    @media (prefers-reduced-motion: reduce) { .cursor,.col,.term-card { animation: none !important; } }\n'
         '  </style>\n'
         '  <g clip-path="url(#cardClip)">\n'
         '    <rect width="1280" height="412" fill="url(#ambient)"/>\n'
-        '    <g fill="none">\n'
-        '      <circle cx="1052" cy="206" r="158" stroke="#1e222a" stroke-width="1"/>\n'
-        '      <circle cx="1052" cy="206" r="118" stroke="#1e222a" stroke-width="1" stroke-dasharray="2 6"/>\n'
-        '      <g class="arc-cw"><path d="M 1052 48 A 158 158 0 0 1 1196 142" stroke="#f4f4f5" stroke-width="2" stroke-linecap="round" opacity="0.82"/><path d="M 1052 364 A 158 158 0 0 1 924 298" stroke="#3f4654" stroke-width="1.5" stroke-linecap="round"/></g>\n'
-        '      <g class="arc-ccw"><path d="M 934 206 A 118 118 0 0 1 1052 88" stroke="#6b8afd" stroke-width="2.2" stroke-linecap="round" opacity="0.9"/><path d="M 1170 206 A 118 118 0 0 1 1052 324" stroke="#525866" stroke-width="1.4" stroke-linecap="round"/></g>\n'
-        '      <line x1="1044" y1="206" x2="1060" y2="206" stroke="#3f4654" stroke-width="1"/>\n'
-        '      <line x1="1052" y1="198" x2="1052" y2="214" stroke="#3f4654" stroke-width="1"/>\n'
-        '      <circle cx="1052" cy="206" r="46" stroke="#242933" stroke-width="1"/>\n'
-        '    </g>\n'
-        '    <g>\n'
-        + "\n".join(bars_svg) + '\n'
-        '      <line x1="928" y1="316" x2="1038" y2="316" stroke="#262a33" stroke-width="1"/>\n'
-        '    </g>\n'
-        '    <line x1="852" y1="54" x2="852" y2="358" stroke="#1e222a" stroke-width="1"/>\n'
         '    <g>\n'
         '      <rect x="64" y="54" width="144" height="32" rx="16" fill="#16191f" stroke="#2f343e" stroke-width="1"/>\n'
         f'      <text x="136" y="75" text-anchor="middle" fill="#f4f4f5" font-size="14" font-weight="600" letter-spacing="0.2" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace">@{escape(USERNAME)}</text>\n'
@@ -348,10 +319,29 @@ def render_hero_banner(values):
         '    <text x="62" y="170" fill="#fafafa" font-size="68" font-weight="700" letter-spacing="-2.2" font-family="-apple-system,BlinkMacSystemFont,\'Segoe UI\',Inter,Helvetica,Arial,sans-serif">Peter Adel</text>\n'
         '    <text x="65" y="212" fill="#a1a7b3" font-size="19.5" font-weight="400" letter-spacing="0.2" font-family="-apple-system,BlinkMacSystemFont,\'Segoe UI\',Inter,Helvetica,Arial,sans-serif">AI Engineer<tspan fill="#4b515e">  /  </tspan>Open Source<tspan fill="#4b515e">  /  </tspan>Research</text>\n'
         '    <rect x="64" y="242" width="48" height="2" rx="1" fill="#6b8afd"/>\n'
-        '    <line x1="120" y1="243" x2="784" y2="243" stroke="#1e222a" stroke-width="1"/>\n'
+        '    <line x1="120" y1="243" x2="776" y2="243" stroke="#1e222a" stroke-width="1"/>\n'
         f'    <rect x="{strip_x}" y="{strip_y}" width="{strip_w}" height="{strip_h}" rx="12" fill="#121418" stroke="#23262d" stroke-width="1"/>\n'
         + "\n".join(cols) + '\n'
-        '    <text x="1052" y="390" text-anchor="middle" fill="#5b616e" font-size="10" font-weight="500" letter-spacing="1.6" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace">AUTO-SYNCED</text>\n'
+        '    <g class="term-card">\n'
+        '      <rect x="828" y="54" width="388" height="312" rx="12" fill="#111317" stroke="#262a33" stroke-width="1"/>\n'
+        '      <circle cx="852" cy="76" r="4.2" fill="#2e333d"/><circle cx="868" cy="76" r="4.2" fill="#2e333d"/><circle cx="884" cy="76" r="4.2" fill="#2e333d"/>\n'
+        '      <text x="1022" y="80" text-anchor="middle" fill="#6f7684" font-size="11.5" font-weight="500" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace">profile.py</text>\n'
+        '      <line x1="828" y1="98" x2="1216" y2="98" stroke="#1e222a" stroke-width="1"/>\n'
+        '      <g font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="13.5">\n'
+        '        <text x="854" y="132"><tspan fill="#6b8afd">class</tspan><tspan fill="#fafafa"> PeterAdel</tspan><tspan fill="#6f7684">:</tspan></text>\n'
+        '        <text x="876" y="159"><tspan fill="#c7cbd4">role</tspan><tspan fill="#6f7684"> = </tspan><tspan fill="#9fd8b5">"AI Engineer"</tspan></text>\n'
+        '        <text x="876" y="186"><tspan fill="#c7cbd4">focus</tspan><tspan fill="#6f7684"> = [</tspan></text>\n'
+        '        <text x="898" y="211"><tspan fill="#9fd8b5">"Android AI agents"</tspan><tspan fill="#6f7684">,</tspan></text>\n'
+        '        <text x="898" y="236"><tspan fill="#9fd8b5">"MCP &amp; local tooling"</tspan><tspan fill="#6f7684">,</tspan></text>\n'
+        '        <text x="898" y="261"><tspan fill="#9fd8b5">"Linux desktop"</tspan><tspan fill="#6f7684">,</tspan></text>\n'
+        '        <text x="876" y="286"><tspan fill="#6f7684">]</tspan></text>\n'
+        '        <text x="876" y="313"><tspan fill="#c7cbd4">paper</tspan><tspan fill="#6f7684"> = </tspan><tspan fill="#9fd8b5">"arXiv:2611.24958"</tspan></text>\n'
+        '      </g>\n'
+        '      <line x1="828" y1="330" x2="1216" y2="330" stroke="#1e222a" stroke-width="1"/>\n'
+        '      <text x="854" y="352" fill="#6b8afd" font-size="12" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace">&gt;</text>\n'
+        '      <text x="872" y="352" fill="#8b909a" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace">open_source=True</text>\n'
+        '      <rect class="cursor" x="994" y="341" width="7" height="14" rx="1" fill="#e4e4e7"/>\n'
+        '    </g>\n'
         '  </g>\n'
         '  <rect x="1" y="1" width="1278" height="410" rx="16" fill="none" stroke="#262930" stroke-width="1"/>\n'
         '</svg>\n'
