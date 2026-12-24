@@ -88,7 +88,7 @@ I constructed 13 binary constant-weight codes that improve known lower bounds. T
     </td>
   </tr>
 </table>
-<details><summary>⏳ Open external pull requests (7)</summary>
+<details><summary><img src="assets/hourglass.svg" width="18" height="18" align="absmiddle" alt="" /> Open external pull requests (7)</summary>
 <ul>
 <li><a href="https://github.com/github/advisory-database/pull/12074">github/advisory-database #12074</a> — [GHSA-wfjf-896m-7r59] Add missing PyPI package and affected version ranges</li>
 <li><a href="https://github.com/github/advisory-database/pull/12103">github/advisory-database #12103</a> — [GHSA-r9g7-m2v3-69vq] Add missing lastversion package and fixed version</li>
