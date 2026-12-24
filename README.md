@@ -47,7 +47,7 @@ I constructed 13 binary constant-weight codes that improve known lower bounds. T
 <!-- RESEARCH PUBLICATIONS END -->
 
 <!-- OPEN SOURCE CONTRIBUTIONS START -->
-## 🌍 Open Source Contributions
+## <img src="assets/globe.svg" width="24" height="24" align="absmiddle" alt="" /> Open Source Contributions
 
 <p align="center"><b>⭐ 2 highlights</b> · <b>16</b> merged PRs across <b>6</b> external repos · Refreshed automatically via GitHub Actions</p>
 <table align="center">
