@@ -1,1 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="510" height="262" viewBox="0 0 510 262" role="img" aria-label="GitHub statistics"><rect x="1" y="1" width="508" height="260" rx="11" fill="#0d1117" stroke="#30363d" /><text x="30" y="36" fill="#e6edf3" font-size="17" font-weight="700">GITHUB STATS</text><text x="482" y="36" text-anchor="end" fill="#3fb950" font-size="12">0PeterAdel</text><path d="M30 51H480" stroke="#30363d" /><text x="32" y="89" fill="#58a6ff" font-size="27" font-weight="700">1,814</text><text x="32" y="112" fill="#8b949e" font-size="12">Contributions / last year</text><text x="271" y="89" fill="#58a6ff" font-size="27" font-weight="700">242</text><text x="271" y="112" fill="#8b949e" font-size="12">Merged pull requests</text><text x="32" y="171" fill="#58a6ff" font-size="27" font-weight="700">44</text><text x="32" y="194" fill="#8b949e" font-size="12">Public repositories</text><text x="271" y="171" fill="#58a6ff" font-size="27" font-weight="700">35</text><text x="271" y="194" fill="#8b949e" font-size="12">Followers</text><path d="M30 213H480" stroke="#30363d" /><text x="30" y="239" fill="#8b949e" font-size="11">Refreshed regularly via GitHub Actions</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="252" viewBox="0 0 540 252" role="img" aria-label="GitHub statistics for 0PeterAdel">
+  <defs>
+    <radialGradient id="night" cx="85%" cy="18%" r="72%">
+      <stop offset="0%" stop-color="#06132c" />
+      <stop offset="100%" stop-color="#010511" />
+    </radialGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#236ce8" stop-opacity="0.65" />
+      <stop offset="50%" stop-color="#00dffc" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#2151aa" stop-opacity="0.65" />
+    </linearGradient>
+    <clipPath id="card">
+      <rect x="1" y="1" width="538" height="250" rx="14" />
+    </clipPath>
+  </defs>
+  <rect x="1" y="1" width="538" height="250" rx="14" fill="url(#night)" stroke="url(#edge)" stroke-width="1.2" />
+  <g clip-path="url(#card)" fill="none" opacity="0.26">
+    <g transform="translate(492 26) rotate(-22)">
+      <ellipse rx="148" ry="42" stroke="#236ce8" stroke-width="2" stroke-dasharray="6 5" />
+      <ellipse rx="108" ry="29" stroke="#00dffc" stroke-width="1.4" stroke-dasharray="3 6" />
+    </g>
+  </g>
+  <text x="32" y="39" fill="#fafcff" font-size="14" font-weight="700" letter-spacing="1.4" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">GITHUB STATS</text>
+  <rect x="412" y="21" width="96" height="24" rx="12" fill="#092870" fill-opacity="0.55" stroke="#236ce8" stroke-opacity="0.55" />
+  <text x="460" y="37" text-anchor="middle" fill="#00dffc" font-size="11.5" font-weight="600" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">@0PeterAdel</text>
+  <line x1="32" y1="58" x2="508" y2="58" stroke="#2151aa" stroke-opacity="0.45" />
+  <rect x="32" y="80" width="3" height="36" rx="1.5" fill="#00dffc" fill-opacity="0.9" />
+  <text x="46" y="102" fill="#f1fbff" font-size="27" font-weight="700" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">1,715</text>
+  <text x="46" y="119" fill="#c1d7f5" fill-opacity="0.72" font-size="11.5" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Contributions / last year</text>
+  <rect x="284" y="80" width="3" height="36" rx="1.5" fill="#64acff" fill-opacity="0.9" />
+  <text x="298" y="102" fill="#f1fbff" font-size="27" font-weight="700" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">208</text>
+  <text x="298" y="119" fill="#c1d7f5" fill-opacity="0.72" font-size="11.5" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Merged pull requests</text>
+  <rect x="32" y="152" width="3" height="36" rx="1.5" fill="#4d9bff" fill-opacity="0.9" />
+  <text x="46" y="174" fill="#f1fbff" font-size="27" font-weight="700" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">44</text>
+  <text x="46" y="191" fill="#c1d7f5" fill-opacity="0.72" font-size="11.5" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Public repositories</text>
+  <rect x="284" y="152" width="3" height="36" rx="1.5" fill="#236ce8" fill-opacity="0.9" />
+  <text x="298" y="174" fill="#f1fbff" font-size="27" font-weight="700" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">35</text>
+  <text x="298" y="191" fill="#c1d7f5" fill-opacity="0.72" font-size="11.5" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Followers</text>
+  <line x1="32" y1="208" x2="508" y2="208" stroke="#2151aa" stroke-opacity="0.35" />
+  <text x="32" y="232" fill="#c1d7f5" fill-opacity="0.6" font-size="10.5" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Refreshed automatically via GitHub Actions</text>
+</svg>
