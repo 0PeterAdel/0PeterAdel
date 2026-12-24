@@ -60,7 +60,7 @@
       <!-- Metric 1: Contributions -->
       <text x="976" y="142" fill="#8b949e" font-size="12.5">contributions</text>
       <text x="1236" y="142" text-anchor="end" fill="#e6edf3" font-size="18" font-weight="700">
-        1,715
+        1,814
         <animate attributeName="opacity" values="1;0.75;1" dur="4s" begin="0s" repeatCount="indefinite"/>
       </text>
       <line x1="976" y1="162" x2="1236" y2="162" stroke="#21262d" stroke-width="1"/>
@@ -68,7 +68,7 @@
       <!-- Metric 2: Merged PRs -->
       <text x="976" y="202" fill="#8b949e" font-size="12.5">merged_prs</text>
       <text x="1236" y="202" text-anchor="end" fill="#e6edf3" font-size="18" font-weight="700">
-        208
+        242
         <animate attributeName="opacity" values="1;0.75;1" dur="4s" begin="1s" repeatCount="indefinite"/>
       </text>
       <line x1="976" y1="222" x2="1236" y2="222" stroke="#21262d" stroke-width="1"/>
