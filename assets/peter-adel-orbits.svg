@@ -7,14 +7,14 @@
     </clipPath>
     <clipPath id="typeQ">
       <rect x="92" y="72" width="0" height="28">
-        <animate attributeName="width" values="0;0;420;420;0" keyTimes="0;0.03;0.14;0.96;1" dur="14s" begin="loop.begin" repeatCount="indefinite"/>
+        <animate attributeName="width" values="0;0;420;420;0" keyTimes="0;0.02;0.14;0.96;1" dur="14s" begin="loop.begin" repeatCount="indefinite"/>
       </rect>
     </clipPath>
   </defs>
 
   <style>
     @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
-    .cursor { animation: blink 0.7s steps(1) infinite; }
+    .cursor { animation: blink 0.75s steps(1) infinite; }
     .mono { font-family: ui-monospace, 'Cascadia Mono', 'SF Mono', 'JetBrains Mono', Consolas, Menlo, monospace; }
     .static-view { display: none; }
     @media (prefers-reduced-motion: reduce) {
@@ -50,23 +50,23 @@
         <text x="92" y="92" fill="#e6edf3" font-size="16" font-weight="600">audit --user 0PeterAdel --no-fluff</text>
       </g>
       <rect class="cursor" x="424" y="76" width="9" height="19" fill="#3fb950" opacity="0">
-        <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.15;0.18;1" dur="14s" begin="loop.begin" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.15;0.17;1" dur="14s" begin="loop.begin" repeatCount="indefinite"/>
       </rect>
 
       <!-- Line 2: Human voice reply -->
       <g opacity="0">
-        <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.15;0.18;0.96;1" dur="14s" begin="loop.begin" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.14;0.17;0.96;1" dur="14s" begin="loop.begin" repeatCount="indefinite"/>
         <text x="48" y="132" fill="#8b949e" font-size="14">skipping the bio. checking what actually runs.</text>
       </g>
 
       <!-- Divider -->
       <line x1="48" y1="156" x2="1232" y2="156" stroke="#21262d" stroke-width="1" opacity="0">
-        <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.18;0.20;0.96;1" dur="14s" begin="loop.begin" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.17;0.19;0.96;1" dur="14s" begin="loop.begin" repeatCount="indefinite"/>
       </line>
 
       <!-- Check 1: AirPilot -->
       <g opacity="0">
-        <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.22;0.26;0.96;1" dur="14s" begin="loop.begin" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.20;0.23;0.96;1" dur="14s" begin="loop.begin" repeatCount="indefinite"/>
         <text x="48" y="198" fill="#6e7681" font-size="13">[01/04]</text>
         <text x="128" y="198" fill="#e6edf3" font-size="15" font-weight="700">AirPilot</text>
         <text x="290" y="198" fill="#8b949e" font-size="14">~750 KB APK. runs on your keys. zero proxy.</text>
@@ -75,7 +75,7 @@
 
       <!-- Check 2: FreeMCP -->
       <g opacity="0">
-        <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.34;0.38;0.96;1" dur="14s" begin="loop.begin" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.29;0.32;0.96;1" dur="14s" begin="loop.begin" repeatCount="indefinite"/>
         <text x="48" y="242" fill="#6e7681" font-size="13">[02/04]</text>
         <text x="128" y="242" fill="#e6edf3" font-size="15" font-weight="700">FreeMCP</text>
         <text x="290" y="242" fill="#8b949e" font-size="14">AI wants a shell? wait for approval. Apache-2.0.</text>
@@ -84,7 +84,7 @@
 
       <!-- Check 3: Open Source -->
       <g opacity="0">
-        <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.46;0.50;0.96;1" dur="14s" begin="loop.begin" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.38;0.41;0.96;1" dur="14s" begin="loop.begin" repeatCount="indefinite"/>
         <text x="48" y="286" fill="#6e7681" font-size="13">[03/04]</text>
         <text x="128" y="286" fill="#e6edf3" font-size="15" font-weight="700">upstream</text>
         <text x="290" y="286" fill="#8b949e" font-size="14">16 merged PRs · mozilla-ai/any-llm #1631 · huggingface_hub #5338</text>
@@ -93,7 +93,7 @@
 
       <!-- Check 4: Research (the shocking number) -->
       <g opacity="0">
-        <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.58;0.62;0.96;1" dur="14s" begin="loop.begin" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.47;0.50;0.96;1" dur="14s" begin="loop.begin" repeatCount="indefinite"/>
         <text x="48" y="330" fill="#6e7681" font-size="13">[04/04]</text>
         <text x="128" y="330" fill="#e6edf3" font-size="15" font-weight="700">arXiv:2611</text>
         <text x="290" y="330" fill="#79c0ff" font-size="14" font-weight="600">408,729 codewords. 13 new codes. credited in Brouwer's tables.</text>
@@ -102,12 +102,12 @@
 
       <!-- Divider 2 -->
       <line x1="48" y1="364" x2="1232" y2="364" stroke="#21262d" stroke-width="1" opacity="0">
-        <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.66;0.70;0.96;1" dur="14s" begin="loop.begin" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.53;0.56;0.96;1" dur="14s" begin="loop.begin" repeatCount="indefinite"/>
       </line>
 
       <!-- Verdict block (the punchline) -->
       <g opacity="0">
-        <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.70;0.74;0.96;1" dur="14s" begin="loop.begin" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.56;0.59;0.96;1" dur="14s" begin="loop.begin" repeatCount="indefinite"/>
         <text x="48" y="408" fill="#e6edf3" font-size="22" font-weight="700">looks right != runs.  count the receipts.</text>
         <text x="48" y="440" fill="#8b949e" font-size="13.5">Peter Adel  ·  Egypt  ·  1,715 commits  ·  208 merged PRs  ·  44 repos  ·  35 followers</text>
       </g>
