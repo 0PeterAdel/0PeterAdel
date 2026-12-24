@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 28 28" role="img" aria-label="Open Source Globe">
+  <defs>
+    <clipPath id="globeClip">
+      <circle cx="14" cy="14" r="11"/>
+    </clipPath>
+    <radialGradient id="oceanGrad" cx="35%" cy="32%" r="70%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="55%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#0c4a6e"/>
+    </radialGradient>
+  </defs>
+  <style>
+    @keyframes spinMeridian {
+      0%   { transform: translateX(0px); }
+      100% { transform: translateX(-22px); }
+    }
+    .continents { animation: spinMeridian 4.5s linear infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .continents { animation: none !important; }
+    }
+  </style>
+  <!-- Ocean sphere -->
+  <circle cx="14" cy="14" r="11" fill="url(#oceanGrad)"/>
+  <!-- Rotating stylized continents & latitude/longitude lines clipped to sphere -->
+  <g clip-path="url(#globeClip)">
+    <g class="continents">
+      <!-- Set 1 -->
+      <path d="M4 9 C6 7, 10 8, 11 11 C12 13, 9 14, 7 15 C5 16, 4 13, 4 9 Z" fill="#e0f2fe" fill-opacity="0.92"/>
+      <path d="M13 15 C15 14, 18 15, 19 18 C19 21, 16 23, 14 21 C12 19, 12 16, 13 15 Z" fill="#bae6fd" fill-opacity="0.9"/>
+      <path d="M16 7 C18 6, 21 7, 22 9 C21 11, 18 11, 16 10 Z" fill="#e0f2fe" fill-opacity="0.88"/>
+      <!-- Set 2 (seamless loop +22px) -->
+      <path d="M26 9 C28 7, 32 8, 33 11 C34 13, 31 14, 29 15 C27 16, 26 13, 26 9 Z" fill="#e0f2fe" fill-opacity="0.92"/>
+      <path d="M35 15 C37 14, 40 15, 41 18 C41 21, 38 23, 36 21 C34 19, 34 16, 35 15 Z" fill="#bae6fd" fill-opacity="0.9"/>
+      <path d="M38 7 C40 6, 43 7, 44 9 C43 11, 40 11, 38 10 Z" fill="#e0f2fe" fill-opacity="0.88"/>
+    </g>
+    <!-- Subtle latitude/equator lines -->
+    <ellipse cx="14" cy="14" rx="11" ry="4" fill="none" stroke="#e0f2fe" stroke-opacity="0.28" stroke-width="0.7"/>
+    <ellipse cx="14" cy="14" rx="5.5" ry="11" fill="none" stroke="#e0f2fe" stroke-opacity="0.22" stroke-width="0.7"/>
+  </g>
+  <!-- Crisp atmospheric rim -->
+  <circle cx="14" cy="14" r="11" fill="none" stroke="#7dd3fc" stroke-width="1"/>
+  <!-- Soft specular highlight -->
+  <ellipse cx="10" cy="9.5" rx="4" ry="2.2" transform="rotate(-32 10 9.5)" fill="#ffffff" fill-opacity="0.28"/>
+</svg>
