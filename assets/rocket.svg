@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 26 26" role="img" aria-label="Rocket">
+  <style>
+    @keyframes rocketFloat {
+      0%, 100% { transform: translate(0px, 0px) rotate(0deg); }
+      25% { transform: translate(1.2px, -1.8px) rotate(-4deg); }
+      50% { transform: translate(0px, -2.5px) rotate(2deg); }
+      75% { transform: translate(-1.0px, -1.2px) rotate(5deg); }
+    }
+    @keyframes flameFlicker {
+      0%, 100% { transform: scaleY(1); opacity: 0.9; }
+      50% { transform: scaleY(1.35); opacity: 1; }
+    }
+    .rocket { transform-origin: 13px 13px; animation: rocketFloat 1.4s ease-in-out infinite; }
+    .flame { transform-origin: 7px 19px; animation: flameFlicker 0.35s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .rocket, .flame { animation: none !important; }
+    }
+  </style>
+  <g class="rocket">
+    <!-- Flame trail -->
+    <path class="flame" d="M7 18 L4 22 L9 20 Z" fill="#38bdf8" opacity="0.85"/>
+    <path class="flame" d="M7.5 18.2 L5.5 21 L8.8 19.5 Z" fill="#e0f2fe"/>
+    <!-- Fins -->
+    <path d="M9 14 L5 15 L8 18 Z" fill="#7dd3fc"/>
+    <path d="M12 17 L11 21 L8 18 Z" fill="#38bdf8"/>
+    <!-- Rocket body -->
+    <path d="M19 7 C15 7 11 10 8 15 L11 18 C16 15 19 11 19 7 Z" fill="#e6edf3"/>
+    <!-- Nose cone -->
+    <path d="M19 7 C17.5 7 16 7.5 15 8.5 L17.5 11 C18.5 10 19 8.5 19 7 Z" fill="#38bdf8"/>
+    <!-- Window -->
+    <circle cx="14.2" cy="11.8" r="1.7" fill="#0d1117" stroke="#7dd3fc" stroke-width="0.9"/>
+  </g>
+</svg>
