@@ -47,9 +47,9 @@ I constructed 13 binary constant-weight codes that improve known lower bounds. T
 <!-- RESEARCH PUBLICATIONS END -->
 
 <!-- OPEN SOURCE CONTRIBUTIONS START -->
-## <img src="assets/globe.svg" width="24" height="24" align="absmiddle" alt="" /> Open Source Contributions
+## 🌍 Open Source Contributions
 
-<p align="center"><b>⭐ 2 highlights</b> · <b>16</b> merged PRs across <b>6</b> external repos · Refreshed automatically via GitHub Actions</p>
+<p align="center"><b>⭐ 2 highlights</b> · <b>17</b> merged PRs across <b>7</b> external repos · Refreshed automatically via GitHub Actions</p>
 <table align="center">
   <tr>
     <td align="center" valign="top" width="50%">
@@ -65,32 +65,38 @@ I constructed 13 binary constant-weight codes that improve known lower bounds. T
   </tr>
   <tr>
     <td align="center" valign="top" width="50%">
+      <a href="https://github.com/github/advisory-database"><img alt="advisory database" src="https://img.shields.io/badge/advisory%20database-OPEN%20SOURCE-0e75b6?style=for-the-badge&amp;logo=github&amp;logoColor=white" /></a>
+      <p><b>1 merged PR</b><br /><sub>[GHSA-wfjf-896m-7r59] Add missing PyPI package and affected version ranges</sub></p>
+      <a href="https://github.com/github/advisory-database/pull/12074"><img alt="PR #12074 merged" src="https://img.shields.io/badge/PR%20%2312074-MERGED-2ea44f?style=flat-square&amp;logo=github&amp;logoColor=white" /></a>
+    </td>
+    <td align="center" valign="top" width="50%">
       <a href="https://github.com/CrossGL/crosstl"><img alt="CrossTL" src="https://img.shields.io/badge/CrossTL-OPEN%20SOURCE-0e75b6?style=for-the-badge&amp;logo=github&amp;logoColor=white" /></a>
       <p><b>6 merged PRs</b><br /><sub>test(codegen): cover wave lane argument types</sub></p>
       <a href="https://github.com/CrossGL/crosstl/pull/4419"><img alt="PR #4419 merged" src="https://img.shields.io/badge/PR%20%234419-MERGED-2ea44f?style=flat-square&amp;logo=github&amp;logoColor=white" /></a> &nbsp; <a href="https://github.com/CrossGL/crosstl/pull/4424"><img alt="PR #4424 merged" src="https://img.shields.io/badge/PR%20%234424-MERGED-2ea44f?style=flat-square&amp;logo=github&amp;logoColor=white" /></a> &nbsp; <a href="https://github.com/CrossGL/crosstl/pull/4375"><img alt="PR #4375 merged" src="https://img.shields.io/badge/PR%20%234375-MERGED-2ea44f?style=flat-square&amp;logo=github&amp;logoColor=white" /></a> &nbsp; <a href="https://github.com/CrossGL/crosstl/pull/4362"><img alt="PR #4362 merged" src="https://img.shields.io/badge/PR%20%234362-MERGED-2ea44f?style=flat-square&amp;logo=github&amp;logoColor=white" /></a> &nbsp; <a href="https://github.com/CrossGL/crosstl/pull/4384"><img alt="PR #4384 merged" src="https://img.shields.io/badge/PR%20%234384-MERGED-2ea44f?style=flat-square&amp;logo=github&amp;logoColor=white" /></a> &nbsp; <a href="https://github.com/CrossGL/crosstl/pull/4266"><img alt="PR #4266 merged" src="https://img.shields.io/badge/PR%20%234266-MERGED-2ea44f?style=flat-square&amp;logo=github&amp;logoColor=white" /></a>
     </td>
+  </tr>
+  <tr>
     <td align="center" valign="top" width="50%">
       <a href="https://github.com/PXDiv/Div-Acer-Manager-Max"><img alt="Div Acer Manager Max" src="https://img.shields.io/badge/Div%20Acer%20Manager%20Max-OPEN%20SOURCE-0e75b6?style=for-the-badge&amp;logo=github&amp;logoColor=white" /></a>
       <p><b>2 merged PRs</b><br /><sub>feat(predator): add PHN16-72 back logo/lightbar controls</sub></p>
       <a href="https://github.com/PXDiv/Div-Acer-Manager-Max/pull/214"><img alt="PR #214 merged" src="https://img.shields.io/badge/PR%20%23214-MERGED-2ea44f?style=flat-square&amp;logo=github&amp;logoColor=white" /></a> &nbsp; <a href="https://github.com/PXDiv/Div-Acer-Manager-Max/pull/280"><img alt="PR #280 merged" src="https://img.shields.io/badge/PR%20%23280-MERGED-2ea44f?style=flat-square&amp;logo=github&amp;logoColor=white" /></a>
     </td>
-  </tr>
-  <tr>
     <td align="center" valign="top" width="50%">
       <a href="https://github.com/PXDiv/Div-Linuwu-Sense"><img alt="Div Linuwu Sense" src="https://img.shields.io/badge/Div%20Linuwu%20Sense-OPEN%20SOURCE-0e75b6?style=for-the-badge&amp;logo=github&amp;logoColor=white" /></a>
       <p><b>1 merged PR</b><br /><sub>feat(predator): add PHN16-72 back logo/lightbar support</sub></p>
       <a href="https://github.com/PXDiv/Div-Linuwu-Sense/pull/20"><img alt="PR #20 merged" src="https://img.shields.io/badge/PR%20%2320-MERGED-2ea44f?style=flat-square&amp;logo=github&amp;logoColor=white" /></a>
     </td>
-    <td align="center" valign="top" width="50%">
+  </tr>
+  <tr>
+    <td align="center" valign="top" colspan="2" width="100%">
       <a href="https://github.com/alltheplaces/alltheplaces"><img alt="AllThePlaces" src="https://img.shields.io/badge/AllThePlaces-OPEN%20SOURCE-0e75b6?style=for-the-badge&amp;logo=github&amp;logoColor=white" /></a>
       <p><b>5 merged PRs</b><br /><sub>[Staples CA] Filter wireless service locations</sub></p>
       <a href="https://github.com/alltheplaces/alltheplaces/pull/20473"><img alt="PR #20473 merged" src="https://img.shields.io/badge/PR%20%2320473-MERGED-2ea44f?style=flat-square&amp;logo=github&amp;logoColor=white" /></a> &nbsp; <a href="https://github.com/alltheplaces/alltheplaces/pull/20506"><img alt="PR #20506 merged" src="https://img.shields.io/badge/PR%20%2320506-MERGED-2ea44f?style=flat-square&amp;logo=github&amp;logoColor=white" /></a> &nbsp; <a href="https://github.com/alltheplaces/alltheplaces/pull/20474"><img alt="PR #20474 merged" src="https://img.shields.io/badge/PR%20%2320474-MERGED-2ea44f?style=flat-square&amp;logo=github&amp;logoColor=white" /></a> &nbsp; <a href="https://github.com/alltheplaces/alltheplaces/pull/20475"><img alt="PR #20475 merged" src="https://img.shields.io/badge/PR%20%2320475-MERGED-2ea44f?style=flat-square&amp;logo=github&amp;logoColor=white" /></a> &nbsp; <a href="https://github.com/alltheplaces/alltheplaces/pull/20456"><img alt="PR #20456 merged" src="https://img.shields.io/badge/PR%20%2320456-MERGED-2ea44f?style=flat-square&amp;logo=github&amp;logoColor=white" /></a>
     </td>
   </tr>
 </table>
-<details><summary><img src="assets/hourglass.svg" width="18" height="18" align="absmiddle" alt="" /> Open external pull requests (7)</summary>
+<details><summary>⏳ Open external pull requests (6)</summary>
 <ul>
-<li><a href="https://github.com/github/advisory-database/pull/12074">github/advisory-database #12074</a> — [GHSA-wfjf-896m-7r59] Add missing PyPI package and affected version ranges</li>
 <li><a href="https://github.com/github/advisory-database/pull/12103">github/advisory-database #12103</a> — [GHSA-r9g7-m2v3-69vq] Add missing lastversion package and fixed version</li>
 <li><a href="https://github.com/github/advisory-database/pull/12104">github/advisory-database #12104</a> — [GHSA-7xxf-5gcm-m2mv] Add missing bagel-mcp package and fixed version</li>
 <li><a href="https://github.com/github/advisory-database/pull/12072">github/advisory-database #12072</a> — [GHSA-8mgp-746c-j5xp] Correct stale patched-version description</li>
@@ -100,7 +106,7 @@ I constructed 13 binary constant-weight codes that improve known lower bounds. T
 </ul>
 <p align="center"><a href="https://github.com/pulls?q=is%3Apr%20is%3Aopen%20author%3A0PeterAdel">View all open PRs</a></p>
 </details>
-<p align="center"><sub>Last refreshed: 2026-12-20 15:14 UTC</sub></p>
+<p align="center"><sub>Last refreshed: 2026-12-24 15:23 UTC</sub></p>
 <!-- OPEN SOURCE CONTRIBUTIONS END -->
 
 ## <img src="assets/tools.svg" width="24" height="24" align="absmiddle" alt="" /> Tech stack

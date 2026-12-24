@@ -1,213 +1,177 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="520" viewBox="0 0 1280 520" role="img" aria-labelledby="audit-title audit-desc">
-  <title id="audit-title">0PeterAdel — audit and verified receipts.</title>
-  <desc id="audit-desc">A minimalist raw terminal audit session for @0PeterAdel verifying AirPilot, FreeMCP, Open Source PRs, and arXiv:2611.24958 alongside live General Information GitHub metrics and a smooth animated agents ticker. Plays once and stays readable with subtle ambient motion.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="412" viewBox="0 0 1280 412" role="img" aria-labelledby="hero-title hero-desc">
+  <title id="hero-title">Peter Adel — AI Engineer · Open Source · Research</title>
+  <desc id="hero-desc">Frosted winter ice-crystal windowpane GitHub profile banner with live stats and profile.py card for @0PeterAdel.</desc>
   <defs>
-    <clipPath id="winClip">
-      <rect x="0" y="0" width="1280" height="520" rx="14"/>
-    </clipPath>
-    <!-- Clip for command typing (no dollar sign, plays ONCE) -->
-    <clipPath id="typeQ">
-      <rect x="48" y="72" width="0" height="28">
-        <animate attributeName="width" from="0" to="420" dur="1.1s" begin="0.15s" fill="freeze"/>
-      </rect>
-    </clipPath>
-    <!-- Clip for smooth horizontal agent ticker marquee -->
-    <clipPath id="tickerClip">
-      <rect x="48" y="384" width="864" height="36" rx="6"/>
-    </clipPath>
-  </defs>
+    <!-- Cool winter silver-slate sky with bright frosty center clearing -->
+    <radialGradient id="frostSky" cx="56%" cy="46%" r="72%">
+      <stop offset="0%" stop-color="#f7fafc"/>
+      <stop offset="46%" stop-color="#e3ecf3"/>
+      <stop offset="78%" stop-color="#bacad6"/>
+      <stop offset="100%" stop-color="#879aaa"/>
+    </radialGradient>
 
+    <!-- Soft corner frost shadows (matches darker frozen window corners) -->
+    <radialGradient id="cornerFrostTL" cx="8%" cy="18%" r="48%">
+      <stop offset="0%" stop-color="#64748b" stop-opacity="0.46"/>
+      <stop offset="100%" stop-color="#64748b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cornerFrostBR" cx="88%" cy="92%" r="52%">
+      <stop offset="0%" stop-color="#5b6d7f" stop-opacity="0.44"/>
+      <stop offset="100%" stop-color="#5b6d7f" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Pure procedural crystalline frost texture (coarse ice clusters) -->
+    <filter id="iceCrystals" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.022 0.028" numOctaves="5" seed="11" result="macro"/>
+      <feDiffuseLighting in="macro" surfaceScale="5.5" lighting-color="#f8fbfe" result="litMacro">
+        <feDistantLight azimuth="45" elevation="58"/>
+      </feDiffuseLighting>
+      <feTurbulence type="turbulence" baseFrequency="0.095" numOctaves="4" seed="23" result="micro"/>
+      <feColorMatrix type="matrix" values="
+        0.32 0.32 0.32 0 0.38
+        0.34 0.34 0.34 0 0.41
+        0.36 0.36 0.36 0 0.45
+        0    0    0    0.58 0" in="micro" result="iceGrain"/>
+      <feBlend in="litMacro" in2="iceGrain" mode="multiply"/>
+    </filter>
+
+    <!-- Crisp translucent silver-white glass card fill -->
+    <linearGradient id="frostedCard" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.72"/>
+      <stop offset="52%" stop-color="#f1f6fa" stop-opacity="0.54"/>
+      <stop offset="100%" stop-color="#e2ebf2" stop-opacity="0.62"/>
+    </linearGradient>
+
+    <!-- Clean ice-white glass edge rim -->
+    <linearGradient id="iceRim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.96"/>
+      <stop offset="40%" stop-color="#dce6ef" stop-opacity="0.72"/>
+      <stop offset="76%" stop-color="#cbd5e1" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.92"/>
+    </linearGradient>
+
+    <!-- Subtle winter light sweep -->
+    <linearGradient id="iceSheen" x1="0" y1="0" x2="1" y2="0.18">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+
+    <filter id="cardShadow" x="-10%" y="-10%" width="124%" height="130%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#334155" flood-opacity="0.16"/>
+    </filter>
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="1278" height="410" rx="20"/>
+    </clipPath>
+    <!-- Soft radial mask so the frost crystals are densest around the edges and luminous in the center -->
+    <radialGradient id="edgeFrostMaskGrad" cx="56%" cy="46%" r="58%">
+      <stop offset="0%" stop-color="#555555"/>
+      <stop offset="52%" stop-color="#b8b8b8"/>
+      <stop offset="100%" stop-color="#ffffff"/>
+    </radialGradient>
+    <mask id="edgeFrostMask">
+      <rect width="1280" height="412" fill="url(#edgeFrostMaskGrad)"/>
+    </mask>
+  </defs>
   <style>
     @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
-    @keyframes softPulse { 0%, 100% { opacity: 0.55; } 50% { opacity: 1; } }
-    @keyframes tickerScroll {
-      0%   { transform: translateX(0); }
-      100% { transform: translateX(-860px); }
-    }
-    .cursor { animation: blink 0.85s steps(1) infinite; }
-    .pulse-dot { animation: softPulse 2.4s ease-in-out infinite; }
-    .ticker-track { animation: tickerScroll 18s linear infinite; }
-    .mono { font-family: ui-monospace, 'Cascadia Mono', 'SF Mono', 'JetBrains Mono', Consolas, Menlo, monospace; }
-    .static-view { display: none; }
+    @keyframes fadeUp { from { opacity: 0.01; transform: translateY(5px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes sheen { 0% { transform: translateX(-480px) skewX(-18deg); } 100% { transform: translateX(1620px) skewX(-18deg); } }
+    .cursor { animation: blink 1.15s steps(1) infinite; }
+    .col { animation: fadeUp 0.6s cubic-bezier(0.22,1,0.36,1) both; }
+    .term-card { animation: fadeUp 0.65s cubic-bezier(0.22,1,0.36,1) 0.14s both; }
+    .sheen-sweep { animation: sheen 13s ease-in-out infinite; }
     @media (prefers-reduced-motion: reduce) {
-      .cursor, .pulse-dot, .ticker-track { animation: none !important; }
-      .anim-view { display: none !important; }
-      .static-view { display: inline !important; }
+      .cursor,.col,.term-card,.sheen-sweep { animation: none !important; }
     }
   </style>
 
-  <g clip-path="url(#winClip)" class="mono">
-    <!-- Pure flat obsidian surface: zero gradients, zero glow, zero grid -->
-    <rect width="1280" height="520" fill="#0d1117"/>
+  <g clip-path="url(#cardClip)">
+    <!-- Base frosted silver-white sky -->
+    <rect width="1280" height="412" fill="url(#frostSky)"/>
 
-    <!-- Minimal top bar -->
-    <rect x="0" y="0" width="1280" height="40" fill="#161b22"/>
-    <line x1="0" y1="40" x2="1280" y2="40" stroke="#30363d" stroke-width="1"/>
-    <circle cx="24" cy="20" r="5" fill="#484f58"/>
-    <circle cx="42" cy="20" r="5" fill="#484f58"/>
-    <circle cx="60" cy="20" r="5" fill="#484f58"/>
-    <text x="640" y="25" text-anchor="middle" fill="#8b949e" font-size="12" font-weight="500">okal@arch — audit 0PeterAdel</text>
-    <text x="1252" y="25" text-anchor="end" fill="#6e7681" font-size="11">EXIT 0</text>
+    <!-- Procedural real crystalline ice-frost texture layer -->
+    <rect width="1280" height="412" filter="url(#iceCrystals)" opacity="0.68" mask="url(#edgeFrostMask)"/>
 
-    <!-- Vertical separator between left audit log and right General Information pane -->
-    <line x1="944" y1="40" x2="944" y2="476" stroke="#21262d" stroke-width="1"/>
+    <!-- Subtle frozen corner vignette for depth -->
+    <rect width="1280" height="412" fill="url(#cornerFrostTL)"/>
+    <rect width="1280" height="412" fill="url(#cornerFrostBR)"/>
 
-    <!-- RIGHT PANE: General Information (subtle breathing highlight on values) -->
-    <g>
-      <text x="976" y="88" fill="#8b949e" font-size="12" font-weight="700" letter-spacing="1.2">GENERAL INFO</text>
-      <line x1="976" y1="102" x2="1236" y2="102" stroke="#21262d" stroke-width="1"/>
+    <!-- Delicate ice sheen sweep -->
+    <rect class="sheen-sweep" x="0" y="-40" width="240" height="500" fill="url(#iceSheen)"/>
 
-      <!-- Metric 1: Contributions -->
-      <text x="976" y="142" fill="#8b949e" font-size="12.5">contributions</text>
-      <text x="1236" y="142" text-anchor="end" fill="#e6edf3" font-size="18" font-weight="700">
-        1,715
-        <animate attributeName="opacity" values="1;0.75;1" dur="4s" begin="0s" repeatCount="indefinite"/>
-      </text>
-      <line x1="976" y1="162" x2="1236" y2="162" stroke="#21262d" stroke-width="1"/>
-
-      <!-- Metric 2: Merged PRs -->
-      <text x="976" y="202" fill="#8b949e" font-size="12.5">merged_prs</text>
-      <text x="1236" y="202" text-anchor="end" fill="#e6edf3" font-size="18" font-weight="700">
-        208
-        <animate attributeName="opacity" values="1;0.75;1" dur="4s" begin="1s" repeatCount="indefinite"/>
-      </text>
-      <line x1="976" y1="222" x2="1236" y2="222" stroke="#21262d" stroke-width="1"/>
-
-      <!-- Metric 3: Public Repos -->
-      <text x="976" y="262" fill="#8b949e" font-size="12.5">public_repos</text>
-      <text x="1236" y="262" text-anchor="end" fill="#e6edf3" font-size="18" font-weight="700">
-        44
-        <animate attributeName="opacity" values="1;0.75;1" dur="4s" begin="2s" repeatCount="indefinite"/>
-      </text>
-      <line x1="976" y1="282" x2="1236" y2="282" stroke="#21262d" stroke-width="1"/>
-
-      <!-- Metric 4: Followers -->
-      <text x="976" y="322" fill="#8b949e" font-size="12.5">followers</text>
-      <text x="1236" y="322" text-anchor="end" fill="#e6edf3" font-size="18" font-weight="700">
-        35
-        <animate attributeName="opacity" values="1;0.75;1" dur="4s" begin="3s" repeatCount="indefinite"/>
-      </text>
-      <line x1="976" y1="342" x2="1236" y2="342" stroke="#21262d" stroke-width="1"/>
-
-      <!-- Extra concise identity block -->
-      <text x="976" y="382" fill="#6e7681" font-size="12">user:     <tspan fill="#e6edf3">@0PeterAdel</tspan></text>
-      <text x="976" y="408" fill="#6e7681" font-size="12">location: <tspan fill="#e6edf3">Egypt</tspan></text>
-      <text x="976" y="434" fill="#6e7681" font-size="12">license:  <tspan fill="#3fb950">Apache-2.0</tspan></text>
+    <!-- Left column: crisp frosted @username pill, bold dark slate name, subtitle, unified frosted stats strip -->
+    <g filter="url(#cardShadow)">
+      <rect x="64" y="54" width="146" height="34" rx="17" fill="url(#frostedCard)" stroke="url(#iceRim)" stroke-width="1.5"/>
+      <text x="137" y="76" text-anchor="middle" fill="#0f172a" font-size="14" font-weight="700" letter-spacing="0.2" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace">@0PeterAdel</text>
     </g>
 
-    <!-- LEFT PANE: PLAY-ONCE AUDIT SESSION (stays visible for easy reading) -->
-    <g class="anim-view">
-      <!-- Line 1: Command (NO dollar sign) -->
-      <g clip-path="url(#typeQ)">
-        <text x="48" y="92" fill="#e6edf3" font-size="16" font-weight="600">audit --user 0PeterAdel --no-fluff</text>
-      </g>
-      <!-- Cursor stays blinking gently after typing finishes -->
-      <rect class="cursor" x="382" y="76" width="9" height="19" fill="#3fb950"/>
+    <text x="62" y="170" fill="#0f172a" font-size="70" font-weight="800" letter-spacing="-2.4" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif">Peter Adel</text>
+    <text x="65" y="212" fill="#334155" font-size="19.5" font-weight="500" letter-spacing="0.2" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif">
+      AI Engineer<tspan fill="#64748b">  /  </tspan>Open Source<tspan fill="#64748b">  /  </tspan>Research
+    </text>
 
-      <!-- Line 2: Human voice reply -->
-      <g opacity="0">
-        <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="1.25s" fill="freeze"/>
-        <text x="48" y="132" fill="#8b949e" font-size="14">skipping the bio. checking what actually runs.</text>
-      </g>
+    <rect x="64" y="242" width="52" height="3" rx="1.5" fill="#0f172a" fill-opacity="0.72"/>
+    <line x1="124" y1="243.5" x2="776" y2="243.5" stroke="#ffffff" stroke-opacity="0.78" stroke-width="1"/>
 
-      <!-- Divider -->
-      <line x1="48" y1="156" x2="912" y2="156" stroke="#21262d" stroke-width="1" opacity="0">
-        <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="1.5s" fill="freeze"/>
-      </line>
-
-      <!-- Check 1: AirPilot -->
-      <g opacity="0">
-        <animate attributeName="opacity" from="0" to="1" dur="0.3s" begin="1.8s" fill="freeze"/>
-        <text x="48" y="198" fill="#6e7681" font-size="13">[01/04]</text>
-        <text x="122" y="198" fill="#e6edf3" font-size="15" font-weight="700">AirPilot</text>
-        <text x="234" y="198" fill="#8b949e" font-size="13.5">~750 KB APK. runs on your keys. zero proxy.</text>
-        <text x="912" y="198" text-anchor="end" fill="#3fb950" font-size="13" font-weight="700">PASS</text>
-      </g>
-
-      <!-- Check 2: FreeMCP -->
-      <g opacity="0">
-        <animate attributeName="opacity" from="0" to="1" dur="0.3s" begin="2.3s" fill="freeze"/>
-        <text x="48" y="242" fill="#6e7681" font-size="13">[02/04]</text>
-        <text x="122" y="242" fill="#e6edf3" font-size="15" font-weight="700">FreeMCP</text>
-        <text x="234" y="242" fill="#8b949e" font-size="13.5">AI wants a shell? wait for approval. Apache-2.0.</text>
-        <text x="912" y="242" text-anchor="end" fill="#3fb950" font-size="13" font-weight="700">PASS</text>
-      </g>
-
-      <!-- Check 3: Open Source -->
-      <g opacity="0">
-        <animate attributeName="opacity" from="0" to="1" dur="0.3s" begin="2.8s" fill="freeze"/>
-        <text x="48" y="286" fill="#6e7681" font-size="13">[03/04]</text>
-        <text x="122" y="286" fill="#e6edf3" font-size="15" font-weight="700">upstream</text>
-        <text x="234" y="286" fill="#8b949e" font-size="13.5">16 merged PRs · any-llm #1631 · hf_hub #5338</text>
-        <text x="912" y="286" text-anchor="end" fill="#3fb950" font-size="13" font-weight="700">PASS</text>
-      </g>
-
-      <!-- Check 4: Research -->
-      <g opacity="0">
-        <animate attributeName="opacity" from="0" to="1" dur="0.3s" begin="3.3s" fill="freeze"/>
-        <text x="48" y="330" fill="#6e7681" font-size="13">[04/04]</text>
-        <text x="122" y="330" fill="#e6edf3" font-size="15" font-weight="700">arXiv:2611</text>
-        <text x="234" y="330" fill="#79c0ff" font-size="13.5" font-weight="600">408,729 codewords. 13 new codes. Brouwer-credited.</text>
-        <text x="912" y="330" text-anchor="end" fill="#3fb950" font-size="13" font-weight="700">VERIFIED</text>
-      </g>
-
-      <!-- Divider 2 -->
-      <line x1="48" y1="364" x2="912" y2="364" stroke="#21262d" stroke-width="1" opacity="0">
-        <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="3.7s" fill="freeze"/>
-      </line>
-
-      <!-- Smooth Animated Agents / Robots Ticker Marquee (replaces the old sentence) -->
-      <g opacity="0">
-        <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="3.95s" fill="freeze"/>
-        <rect x="48" y="384" width="864" height="36" rx="6" fill="#161b22" stroke="#21262d" stroke-width="1"/>
-        <g clip-path="url(#tickerClip)">
-          <g class="ticker-track">
-            <text x="64" y="407" fill="#c9d1d9" font-size="13" font-weight="600">🤖 AI AGENTS   ·   ⚡ LOCAL-FIRST   ·   🛡️ GATED MCP   ·   🔬 CODING THEORY   ·   🚀 OPEN SOURCE   ·   </text>
-            <text x="924" y="407" fill="#c9d1d9" font-size="13" font-weight="600">🤖 AI AGENTS   ·   ⚡ LOCAL-FIRST   ·   🛡️ GATED MCP   ·   🔬 CODING THEORY   ·   🚀 OPEN SOURCE   ·   </text>
-          </g>
-        </g>
-        <text x="48" y="446" fill="#8b949e" font-size="13">Peter Adel  ·  AI Engineer  ·  Open Source  ·  Research</text>
-      </g>
+    <!-- Unified Frosted Glass Stats Strip -->
+    <g filter="url(#cardShadow)">
+      <rect x="64" y="280" width="712" height="86" rx="15" fill="url(#frostedCard)" stroke="url(#iceRim)" stroke-width="1.6"/>
+      <rect x="66" y="282" width="708" height="82" rx="13" fill="none" stroke="#ffffff" stroke-opacity="0.52" stroke-width="0.8"/>
+    </g>
+    <g class="col" style="animation-delay:0.06s">
+      <g transform="translate(86 300)"><circle cx="8" cy="8" r="2.4" fill="none" stroke="#1e293b" stroke-width="1.6"/><line x1="1.5" y1="8" x2="5.6" y2="8" stroke="#1e293b" stroke-width="1.6" stroke-linecap="round"/><line x1="10.4" y1="8" x2="14.5" y2="8" stroke="#1e293b" stroke-width="1.6" stroke-linecap="round"/></g>
+      <text x="110" y="313" fill="#475569" font-size="11.5" font-weight="600" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif">Contributions</text>
+      <text x="86" y="348" fill="#0f172a" font-size="28" font-weight="800" letter-spacing="-0.6" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif">1,836</text>
+    </g>
+    <line x1="242" y1="298" x2="242" y2="348" stroke="#ffffff" stroke-opacity="0.72" stroke-width="1"/>
+    <g class="col" style="animation-delay:0.14s">
+      <g transform="translate(264 300)"><circle cx="4.5" cy="4" r="1.8" fill="none" stroke="#334155" stroke-width="1.6"/><circle cx="4.5" cy="12" r="1.8" fill="none" stroke="#334155" stroke-width="1.6"/><circle cx="11.8" cy="10.5" r="1.8" fill="none" stroke="#334155" stroke-width="1.6"/><line x1="4.5" y1="5.8" x2="4.5" y2="10.2" stroke="#334155" stroke-width="1.6"/><path d="M4.5 6 C4.5 8.8, 7.6 10.5, 10 10.5" fill="none" stroke="#334155" stroke-width="1.6"/></g>
+      <text x="288" y="313" fill="#475569" font-size="11.5" font-weight="600" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif">Merged PRs</text>
+      <text x="264" y="348" fill="#0f172a" font-size="28" font-weight="800" letter-spacing="-0.6" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif">247</text>
+    </g>
+    <line x1="420" y1="298" x2="420" y2="348" stroke="#ffffff" stroke-opacity="0.72" stroke-width="1"/>
+    <g class="col" style="animation-delay:0.22s">
+      <g transform="translate(442 300)"><path d="M8 1.8 L13.5 5 L13.5 11 L8 14.2 L2.5 11 L2.5 5 Z" fill="none" stroke="#334155" stroke-width="1.5" stroke-linejoin="round"/><path d="M2.5 5 L8 8.2 L13.5 5 M8 8.2 L8 14.2" fill="none" stroke="#334155" stroke-width="1.3" stroke-opacity="0.78"/></g>
+      <text x="466" y="313" fill="#475569" font-size="11.5" font-weight="600" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif">Public repos</text>
+      <text x="442" y="348" fill="#0f172a" font-size="28" font-weight="800" letter-spacing="-0.6" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif">44</text>
+    </g>
+    <line x1="598" y1="298" x2="598" y2="348" stroke="#ffffff" stroke-opacity="0.72" stroke-width="1"/>
+    <g class="col" style="animation-delay:0.30s">
+      <g transform="translate(620 300)"><circle cx="6" cy="5.8" r="2.2" fill="none" stroke="#334155" stroke-width="1.5"/><path d="M2 13.2 C2 10.6, 3.8 9.4, 6 9.4 C8.2 9.4, 10 10.6, 10 13.2" fill="none" stroke="#334155" stroke-width="1.5" stroke-linecap="round"/><circle cx="11.4" cy="6.4" r="1.7" fill="none" stroke="#334155" stroke-width="1.4" stroke-opacity="0.82"/><path d="M10.8 9.5 C12.4 9.7, 13.8 10.8, 14 13" fill="none" stroke="#334155" stroke-width="1.4" stroke-linecap="round" stroke-opacity="0.82"/></g>
+      <text x="644" y="313" fill="#475569" font-size="11.5" font-weight="600" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif">Followers</text>
+      <text x="620" y="348" fill="#0f172a" font-size="28" font-weight="800" letter-spacing="-0.6" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif">35</text>
     </g>
 
-    <!-- LEFT PANE: STATIC FALLBACK -->
-    <g class="static-view">
-      <text x="48" y="92" fill="#e6edf3" font-size="16" font-weight="600">audit --user 0PeterAdel --no-fluff</text>
-      <text x="48" y="132" fill="#8b949e" font-size="14">skipping the bio. checking what actually runs.</text>
-      <line x1="48" y1="156" x2="912" y2="156" stroke="#21262d" stroke-width="1"/>
-      <text x="48" y="198" fill="#6e7681" font-size="13">[01/04]</text>
-      <text x="122" y="198" fill="#e6edf3" font-size="15" font-weight="700">AirPilot</text>
-      <text x="234" y="198" fill="#8b949e" font-size="13.5">~750 KB APK. runs on your keys. zero proxy.</text>
-      <text x="912" y="198" text-anchor="end" fill="#3fb950" font-size="13" font-weight="700">PASS</text>
-      <text x="48" y="242" fill="#6e7681" font-size="13">[02/04]</text>
-      <text x="122" y="242" fill="#e6edf3" font-size="15" font-weight="700">FreeMCP</text>
-      <text x="234" y="242" fill="#8b949e" font-size="13.5">AI wants a shell? wait for approval. Apache-2.0.</text>
-      <text x="912" y="242" text-anchor="end" fill="#3fb950" font-size="13" font-weight="700">PASS</text>
-      <text x="48" y="286" fill="#6e7681" font-size="13">[03/04]</text>
-      <text x="122" y="286" fill="#e6edf3" font-size="15" font-weight="700">upstream</text>
-      <text x="234" y="286" fill="#8b949e" font-size="13.5">16 merged PRs · any-llm #1631 · hf_hub #5338</text>
-      <text x="912" y="286" text-anchor="end" fill="#3fb950" font-size="13" font-weight="700">PASS</text>
-      <text x="48" y="330" fill="#6e7681" font-size="13">[04/04]</text>
-      <text x="122" y="330" fill="#e6edf3" font-size="15" font-weight="700">arXiv:2611</text>
-      <text x="234" y="330" fill="#79c0ff" font-size="13.5" font-weight="600">408,729 codewords. 13 new codes. Brouwer-credited.</text>
-      <text x="912" y="330" text-anchor="end" fill="#3fb950" font-size="13" font-weight="700">VERIFIED</text>
-      <line x1="48" y1="364" x2="912" y2="364" stroke="#21262d" stroke-width="1"/>
-      <rect x="48" y="384" width="864" height="36" rx="6" fill="#161b22" stroke="#21262d" stroke-width="1"/>
-      <text x="64" y="407" fill="#c9d1d9" font-size="13" font-weight="600">🤖 AI AGENTS   ·   ⚡ LOCAL-FIRST   ·   🛡️ GATED MCP   ·   🔬 CODING THEORY   ·   🚀 OPEN SOURCE</text>
-      <text x="48" y="446" fill="#8b949e" font-size="13">Peter Adel  ·  AI Engineer  ·  Open Source  ·  Research</text>
-    </g>
+    <!-- Right column: Frosted Glass profile.py Card -->
+    <g class="term-card" filter="url(#cardShadow)">
+      <rect x="828" y="54" width="388" height="312" rx="16" fill="url(#frostedCard)" stroke="url(#iceRim)" stroke-width="1.6"/>
+      <rect x="830" y="56" width="384" height="308" rx="14" fill="none" stroke="#ffffff" stroke-opacity="0.54" stroke-width="0.8"/>
+      <!-- Clean monochrome winter window dots -->
+      <circle cx="852" cy="76" r="4.2" fill="#64748b" fill-opacity="0.45"/>
+      <circle cx="868" cy="76" r="4.2" fill="#64748b" fill-opacity="0.34"/>
+      <circle cx="884" cy="76" r="4.2" fill="#64748b" fill-opacity="0.24"/>
+      <text x="1022" y="80" text-anchor="middle" fill="#475569" font-size="11.5" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace">profile.py</text>
+      <line x1="828" y1="98" x2="1216" y2="98" stroke="#ffffff" stroke-opacity="0.72" stroke-width="1"/>
 
-    <!-- Bottom status line -->
-    <rect x="0" y="476" width="1280" height="44" fill="#161b22"/>
-    <line x1="0" y1="476" x2="1280" y2="476" stroke="#30363d" stroke-width="1"/>
-    <circle class="pulse-dot" cx="52" cy="498" r="4" fill="#3fb950"/>
-    <text x="66" y="503" fill="#8b949e" font-size="12">status: <tspan fill="#3fb950" font-weight="700">all checks passed</tspan></text>
-    <text x="1236" y="503" text-anchor="end" fill="#6e7681" font-size="12">verified</text>
-    <!-- Progress bar fills once on load -->
-    <rect x="0" y="475" width="0" height="2" fill="#3fb950">
-      <animate attributeName="width" from="0" to="1280" dur="4.2s" begin="0s" fill="freeze"/>
-    </rect>
+      <g font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="13.5" font-weight="500">
+        <text x="854" y="132"><tspan fill="#0f172a" font-weight="700">class</tspan><tspan fill="#0f172a" font-weight="700"> PeterAdel</tspan><tspan fill="#64748b">:</tspan></text>
+        <text x="876" y="159"><tspan fill="#334155">role</tspan><tspan fill="#64748b"> = </tspan><tspan fill="#0369a1">"AI Engineer"</tspan></text>
+        <text x="876" y="186"><tspan fill="#334155">focus</tspan><tspan fill="#64748b"> = [</tspan></text>
+        <text x="898" y="211"><tspan fill="#0369a1">"Android AI agents"</tspan><tspan fill="#64748b">,</tspan></text>
+        <text x="898" y="236"><tspan fill="#0369a1">"MCP &amp; local tooling"</tspan><tspan fill="#64748b">,</tspan></text>
+        <text x="898" y="261"><tspan fill="#0369a1">"Linux desktop"</tspan><tspan fill="#64748b">,</tspan></text>
+        <text x="876" y="286"><tspan fill="#64748b">]</tspan></text>
+        <text x="876" y="313"><tspan fill="#334155">paper</tspan><tspan fill="#64748b"> = </tspan><tspan fill="#0369a1">"arXiv:2611.24958"</tspan></text>
+      </g>
+
+      <line x1="828" y1="330" x2="1216" y2="330" stroke="#ffffff" stroke-opacity="0.72" stroke-width="1"/>
+      <text x="854" y="352" fill="#0f172a" font-size="12" font-weight="700" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace">&gt;</text>
+      <text x="872" y="352" fill="#334155" font-size="12" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace">open_source=True</text>
+      <rect class="cursor" x="994" y="341" width="7" height="14" rx="1" fill="#0f172a"/>
+    </g>
   </g>
 
-  <rect x="0.5" y="0.5" width="1279" height="519" rx="14" fill="none" stroke="#30363d" stroke-width="1"/>
+  <!-- Crisp frosted outer border -->
+  <rect x="1" y="1" width="1278" height="410" rx="20" fill="none" stroke="url(#iceRim)" stroke-width="1.8"/>
 </svg>
