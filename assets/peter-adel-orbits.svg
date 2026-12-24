@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="520" viewBox="0 0 1280 520" role="img" aria-labelledby="audit-title audit-desc">
   <title id="audit-title">0PeterAdel — don't trust the claim. inspect the receipt.</title>
-  <desc id="audit-desc">A minimalist raw terminal audit session for @0PeterAdel verifying AirPilot, FreeMCP, Open Source PRs, and arXiv:2611.24958 with real receipts and zero decorative fluff.</desc>
+  <desc id="audit-desc">A minimalist raw terminal audit session for @0PeterAdel verifying AirPilot, FreeMCP, Open Source PRs, and arXiv:2611.24958 alongside live General Information GitHub metrics.</desc>
   <defs>
     <clipPath id="winClip">
       <rect x="0" y="0" width="1280" height="520" rx="14"/>
@@ -42,7 +42,41 @@
     <text x="640" y="25" text-anchor="middle" fill="#8b949e" font-size="12" font-weight="500">okal@arch — audit 0PeterAdel</text>
     <text x="1252" y="25" text-anchor="end" fill="#6e7681" font-size="11">EXIT 0</text>
 
-    <!-- ANIMATED SESSION -->
+    <!-- Vertical separator between left audit log and right General Information pane -->
+    <line x1="944" y1="40" x2="944" y2="476" stroke="#21262d" stroke-width="1"/>
+
+    <!-- RIGHT PANE: General Information (always visible, raw terminal style) -->
+    <g>
+      <text x="976" y="88" fill="#8b949e" font-size="12" font-weight="700" letter-spacing="1.2">GENERAL INFO</text>
+      <line x1="976" y1="102" x2="1236" y2="102" stroke="#21262d" stroke-width="1"/>
+
+      <!-- Metric 1: Contributions -->
+      <text x="976" y="142" fill="#8b949e" font-size="12.5">contributions</text>
+      <text x="1236" y="142" text-anchor="end" fill="#e6edf3" font-size="18" font-weight="700">1,715</text>
+      <line x1="976" y1="162" x2="1236" y2="162" stroke="#21262d" stroke-width="1"/>
+
+      <!-- Metric 2: Merged PRs -->
+      <text x="976" y="202" fill="#8b949e" font-size="12.5">merged_prs</text>
+      <text x="1236" y="202" text-anchor="end" fill="#e6edf3" font-size="18" font-weight="700">208</text>
+      <line x1="976" y1="222" x2="1236" y2="222" stroke="#21262d" stroke-width="1"/>
+
+      <!-- Metric 3: Public Repos -->
+      <text x="976" y="262" fill="#8b949e" font-size="12.5">public_repos</text>
+      <text x="1236" y="262" text-anchor="end" fill="#e6edf3" font-size="18" font-weight="700">44</text>
+      <line x1="976" y1="282" x2="1236" y2="282" stroke="#21262d" stroke-width="1"/>
+
+      <!-- Metric 4: Followers -->
+      <text x="976" y="322" fill="#8b949e" font-size="12.5">followers</text>
+      <text x="1236" y="322" text-anchor="end" fill="#e6edf3" font-size="18" font-weight="700">35</text>
+      <line x1="976" y1="342" x2="1236" y2="342" stroke="#21262d" stroke-width="1"/>
+
+      <!-- Extra concise identity block -->
+      <text x="976" y="382" fill="#6e7681" font-size="12">user:     <tspan fill="#e6edf3">@0PeterAdel</tspan></text>
+      <text x="976" y="408" fill="#6e7681" font-size="12">location: <tspan fill="#e6edf3">Egypt</tspan></text>
+      <text x="976" y="434" fill="#6e7681" font-size="12">license:  <tspan fill="#3fb950">Apache-2.0</tspan></text>
+    </g>
+
+    <!-- LEFT PANE: ANIMATED AUDIT SESSION -->
     <g class="anim-view">
       <!-- Line 1: The Hook / Question -->
       <text x="48" y="92" fill="#3fb950" font-size="16" font-weight="700">$</text>
@@ -60,7 +94,7 @@
       </g>
 
       <!-- Divider -->
-      <line x1="48" y1="156" x2="1232" y2="156" stroke="#21262d" stroke-width="1" opacity="0">
+      <line x1="48" y1="156" x2="912" y2="156" stroke="#21262d" stroke-width="1" opacity="0">
         <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.17;0.19;0.96;1" dur="14s" begin="loop.begin" repeatCount="indefinite"/>
       </line>
 
@@ -68,83 +102,83 @@
       <g opacity="0">
         <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.20;0.23;0.96;1" dur="14s" begin="loop.begin" repeatCount="indefinite"/>
         <text x="48" y="198" fill="#6e7681" font-size="13">[01/04]</text>
-        <text x="128" y="198" fill="#e6edf3" font-size="15" font-weight="700">AirPilot</text>
-        <text x="290" y="198" fill="#8b949e" font-size="14">~750 KB APK. runs on your keys. zero proxy.</text>
-        <text x="1232" y="198" text-anchor="end" fill="#3fb950" font-size="13" font-weight="700">PASS</text>
+        <text x="122" y="198" fill="#e6edf3" font-size="15" font-weight="700">AirPilot</text>
+        <text x="234" y="198" fill="#8b949e" font-size="13.5">~750 KB APK. runs on your keys. zero proxy.</text>
+        <text x="912" y="198" text-anchor="end" fill="#3fb950" font-size="13" font-weight="700">PASS</text>
       </g>
 
       <!-- Check 2: FreeMCP -->
       <g opacity="0">
         <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.29;0.32;0.96;1" dur="14s" begin="loop.begin" repeatCount="indefinite"/>
         <text x="48" y="242" fill="#6e7681" font-size="13">[02/04]</text>
-        <text x="128" y="242" fill="#e6edf3" font-size="15" font-weight="700">FreeMCP</text>
-        <text x="290" y="242" fill="#8b949e" font-size="14">AI wants a shell? wait for approval. Apache-2.0.</text>
-        <text x="1232" y="242" text-anchor="end" fill="#3fb950" font-size="13" font-weight="700">PASS</text>
+        <text x="122" y="242" fill="#e6edf3" font-size="15" font-weight="700">FreeMCP</text>
+        <text x="234" y="242" fill="#8b949e" font-size="13.5">AI wants a shell? wait for approval. Apache-2.0.</text>
+        <text x="912" y="242" text-anchor="end" fill="#3fb950" font-size="13" font-weight="700">PASS</text>
       </g>
 
       <!-- Check 3: Open Source -->
       <g opacity="0">
         <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.38;0.41;0.96;1" dur="14s" begin="loop.begin" repeatCount="indefinite"/>
         <text x="48" y="286" fill="#6e7681" font-size="13">[03/04]</text>
-        <text x="128" y="286" fill="#e6edf3" font-size="15" font-weight="700">upstream</text>
-        <text x="290" y="286" fill="#8b949e" font-size="14">16 merged PRs · mozilla-ai/any-llm #1631 · huggingface_hub #5338</text>
-        <text x="1232" y="286" text-anchor="end" fill="#3fb950" font-size="13" font-weight="700">PASS</text>
+        <text x="122" y="286" fill="#e6edf3" font-size="15" font-weight="700">upstream</text>
+        <text x="234" y="286" fill="#8b949e" font-size="13.5">16 merged PRs · any-llm #1631 · hf_hub #5338</text>
+        <text x="912" y="286" text-anchor="end" fill="#3fb950" font-size="13" font-weight="700">PASS</text>
       </g>
 
-      <!-- Check 4: Research (the shocking number) -->
+      <!-- Check 4: Research -->
       <g opacity="0">
         <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.47;0.50;0.96;1" dur="14s" begin="loop.begin" repeatCount="indefinite"/>
         <text x="48" y="330" fill="#6e7681" font-size="13">[04/04]</text>
-        <text x="128" y="330" fill="#e6edf3" font-size="15" font-weight="700">arXiv:2611</text>
-        <text x="290" y="330" fill="#79c0ff" font-size="14" font-weight="600">408,729 codewords. 13 new codes. credited in Brouwer's tables.</text>
-        <text x="1232" y="330" text-anchor="end" fill="#3fb950" font-size="13" font-weight="700">VERIFIED</text>
+        <text x="122" y="330" fill="#e6edf3" font-size="15" font-weight="700">arXiv:2611</text>
+        <text x="234" y="330" fill="#79c0ff" font-size="13.5" font-weight="600">408,729 codewords. 13 new codes. Brouwer-credited.</text>
+        <text x="912" y="330" text-anchor="end" fill="#3fb950" font-size="13" font-weight="700">VERIFIED</text>
       </g>
 
       <!-- Divider 2 -->
-      <line x1="48" y1="364" x2="1232" y2="364" stroke="#21262d" stroke-width="1" opacity="0">
+      <line x1="48" y1="364" x2="912" y2="364" stroke="#21262d" stroke-width="1" opacity="0">
         <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.53;0.56;0.96;1" dur="14s" begin="loop.begin" repeatCount="indefinite"/>
       </line>
 
-      <!-- Verdict block (the punchline) -->
+      <!-- Verdict block -->
       <g opacity="0">
         <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.56;0.59;0.96;1" dur="14s" begin="loop.begin" repeatCount="indefinite"/>
         <text x="48" y="408" fill="#e6edf3" font-size="22" font-weight="700">looks right != runs.  count the receipts.</text>
-        <text x="48" y="440" fill="#8b949e" font-size="13.5">Peter Adel  ·  Egypt  ·  1,715 commits  ·  208 merged PRs  ·  44 repos  ·  35 followers</text>
+        <text x="48" y="438" fill="#8b949e" font-size="13">Peter Adel  ·  AI Engineer  ·  Open Source  ·  Research</text>
       </g>
     </g>
 
-    <!-- STATIC FALLBACK (complete readable poster for prefers-reduced-motion) -->
+    <!-- LEFT PANE: STATIC FALLBACK -->
     <g class="static-view">
       <text x="48" y="92" fill="#3fb950" font-size="16" font-weight="700">$</text>
       <text x="92" y="92" fill="#e6edf3" font-size="16" font-weight="600">audit --user 0PeterAdel --no-fluff</text>
       <text x="48" y="132" fill="#8b949e" font-size="14">skipping the bio. checking what actually runs.</text>
-      <line x1="48" y1="156" x2="1232" y2="156" stroke="#21262d" stroke-width="1"/>
+      <line x1="48" y1="156" x2="912" y2="156" stroke="#21262d" stroke-width="1"/>
       <text x="48" y="198" fill="#6e7681" font-size="13">[01/04]</text>
-      <text x="128" y="198" fill="#e6edf3" font-size="15" font-weight="700">AirPilot</text>
-      <text x="290" y="198" fill="#8b949e" font-size="14">~750 KB APK. runs on your keys. zero proxy.</text>
-      <text x="1232" y="198" text-anchor="end" fill="#3fb950" font-size="13" font-weight="700">PASS</text>
+      <text x="122" y="198" fill="#e6edf3" font-size="15" font-weight="700">AirPilot</text>
+      <text x="234" y="198" fill="#8b949e" font-size="13.5">~750 KB APK. runs on your keys. zero proxy.</text>
+      <text x="912" y="198" text-anchor="end" fill="#3fb950" font-size="13" font-weight="700">PASS</text>
       <text x="48" y="242" fill="#6e7681" font-size="13">[02/04]</text>
-      <text x="128" y="242" fill="#e6edf3" font-size="15" font-weight="700">FreeMCP</text>
-      <text x="290" y="242" fill="#8b949e" font-size="14">AI wants a shell? wait for approval. Apache-2.0.</text>
-      <text x="1232" y="242" text-anchor="end" fill="#3fb950" font-size="13" font-weight="700">PASS</text>
+      <text x="122" y="242" fill="#e6edf3" font-size="15" font-weight="700">FreeMCP</text>
+      <text x="234" y="242" fill="#8b949e" font-size="13.5">AI wants a shell? wait for approval. Apache-2.0.</text>
+      <text x="912" y="242" text-anchor="end" fill="#3fb950" font-size="13" font-weight="700">PASS</text>
       <text x="48" y="286" fill="#6e7681" font-size="13">[03/04]</text>
-      <text x="128" y="286" fill="#e6edf3" font-size="15" font-weight="700">upstream</text>
-      <text x="290" y="286" fill="#8b949e" font-size="14">16 merged PRs · mozilla-ai/any-llm #1631 · huggingface_hub #5338</text>
-      <text x="1232" y="286" text-anchor="end" fill="#3fb950" font-size="13" font-weight="700">PASS</text>
+      <text x="122" y="286" fill="#e6edf3" font-size="15" font-weight="700">upstream</text>
+      <text x="234" y="286" fill="#8b949e" font-size="13.5">16 merged PRs · any-llm #1631 · hf_hub #5338</text>
+      <text x="912" y="286" text-anchor="end" fill="#3fb950" font-size="13" font-weight="700">PASS</text>
       <text x="48" y="330" fill="#6e7681" font-size="13">[04/04]</text>
-      <text x="128" y="330" fill="#e6edf3" font-size="15" font-weight="700">arXiv:2611</text>
-      <text x="290" y="330" fill="#79c0ff" font-size="14" font-weight="600">408,729 codewords. 13 new codes. credited in Brouwer's tables.</text>
-      <text x="1232" y="330" text-anchor="end" fill="#3fb950" font-size="13" font-weight="700">VERIFIED</text>
-      <line x1="48" y1="364" x2="1232" y2="364" stroke="#21262d" stroke-width="1"/>
+      <text x="122" y="330" fill="#e6edf3" font-size="15" font-weight="700">arXiv:2611</text>
+      <text x="234" y="330" fill="#79c0ff" font-size="13.5" font-weight="600">408,729 codewords. 13 new codes. Brouwer-credited.</text>
+      <text x="912" y="330" text-anchor="end" fill="#3fb950" font-size="13" font-weight="700">VERIFIED</text>
+      <line x1="48" y1="364" x2="912" y2="364" stroke="#21262d" stroke-width="1"/>
       <text x="48" y="408" fill="#e6edf3" font-size="22" font-weight="700">looks right != runs.  count the receipts.</text>
-      <text x="48" y="440" fill="#8b949e" font-size="13.5">Peter Adel  ·  Egypt  ·  1,715 commits  ·  208 merged PRs  ·  44 repos  ·  35 followers</text>
+      <text x="48" y="438" fill="#8b949e" font-size="13">Peter Adel  ·  AI Engineer  ·  Open Source  ·  Research</text>
     </g>
 
     <!-- Bottom status line -->
     <rect x="0" y="476" width="1280" height="44" fill="#161b22"/>
     <line x1="0" y1="476" x2="1280" y2="476" stroke="#30363d" stroke-width="1"/>
     <text x="48" y="503" fill="#8b949e" font-size="12">status: <tspan fill="#3fb950" font-weight="700">all checks passed</tspan></text>
-    <text x="1232" y="503" text-anchor="end" fill="#6e7681" font-size="12">re-run in 14s</text>
+    <text x="1236" y="503" text-anchor="end" fill="#6e7681" font-size="12">re-run in 14s</text>
     <rect x="0" y="475" width="0" height="2" fill="#3fb950">
       <animate attributeName="width" from="0" to="1280" dur="14s" begin="loop.begin" repeatCount="indefinite"/>
     </rect>
