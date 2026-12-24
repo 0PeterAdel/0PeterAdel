@@ -3,16 +3,17 @@
 </p>
 
 <p align="center">
-  Computer science student in Egypt · Open source contributor<br />
+  Open source contributor<br />
   I build tools that connect AI assistants to local computers, customize Linux desktops and test machine learning models.
 </p>
 <p align="center">
   <a href="https://www.linkedin.com/in/1peteradel/">LinkedIn</a> ·
   <a href="mailto:1peteradel@gmail.com">Email</a> ·
-  <a href="https://arxiv.org/a/iskandar_p_1">arXiv</a>
+  <a href="https://arxiv.org/a/iskandar_p_1">arXiv</a> ·
+  <a href="https://x.com/0peter_adel">X</a>
 </p>
 
-## 🚀 Featured projects
+## <img src="assets/rocket.svg" width="22" height="22" align="absmiddle" alt="" /> Featured projects
 
 **[AirPilot](https://github.com/0PeterAdel/airpilot)** · <sub>Kotlin · Gemini Live · Android · Apache-2.0</sub><br />
 Open-source, free-first Android voice & vision AI agent (~750 KB APK). Control apps using your own keys via Gemini Live, OpenRouter OAuth PKCE or Ollama — no proxy server, no subscription. [Website](https://0peteradel.github.io/airpilot/)
