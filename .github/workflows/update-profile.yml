@@ -54,6 +54,7 @@ jobs:
         run: |
           git add README.md
           if [ -f assets/github-stats-dark.svg ]; then git add assets/github-stats-dark.svg; fi
+          if [ -f assets/peter-adel-orbits.svg ]; then git add assets/peter-adel-orbits.svg; fi
           if git diff --cached --quiet; then
             echo "No profile changes to publish."
             exit 0
