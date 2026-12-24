@@ -1,18 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="520" viewBox="0 0 1280 520" role="img" aria-labelledby="audit-title audit-desc">
   <title id="audit-title">0PeterAdel — audit and verified receipts.</title>
-  <desc id="audit-desc">A minimalist raw terminal audit session for @0PeterAdel verifying AirPilot, FreeMCP, Open Source PRs, and arXiv:2611.24958 alongside live General Information GitHub metrics and a smooth marquee ticker. Plays once and stays readable with subtle ambient motion.</desc>
+  <desc id="audit-desc">A minimalist raw terminal audit session for @0PeterAdel verifying AirPilot, FreeMCP, Open Source PRs, and arXiv:2611.24958 alongside live General Information GitHub metrics and a smooth animated agents ticker. Plays once and stays readable with subtle ambient motion.</desc>
   <defs>
     <clipPath id="winClip">
       <rect x="0" y="0" width="1280" height="520" rx="14"/>
     </clipPath>
-    <!-- Plays ONCE: types the command in 1.1s and stays open -->
+    <!-- Clip for command typing (no dollar sign, plays ONCE) -->
     <clipPath id="typeQ">
       <rect x="48" y="72" width="0" height="28">
         <animate attributeName="width" from="0" to="420" dur="1.1s" begin="0.15s" fill="freeze"/>
       </rect>
     </clipPath>
-    <!-- Clip for smooth agent marquee ticker -->
-    <clipPath id="marqueeClip">
+    <!-- Clip for smooth horizontal agent ticker marquee -->
+    <clipPath id="tickerClip">
       <rect x="48" y="384" width="864" height="36" rx="6"/>
     </clipPath>
   </defs>
@@ -20,17 +20,17 @@
   <style>
     @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
     @keyframes softPulse { 0%, 100% { opacity: 0.55; } 50% { opacity: 1; } }
-    @keyframes marqueeScroll {
-      0%   { transform: translateX(0px); }
-      100% { transform: translateX(-820px); }
+    @keyframes tickerScroll {
+      0%   { transform: translateX(0); }
+      100% { transform: translateX(-860px); }
     }
     .cursor { animation: blink 0.85s steps(1) infinite; }
     .pulse-dot { animation: softPulse 2.4s ease-in-out infinite; }
-    .marquee-track { animation: marqueeScroll 22s linear infinite; }
+    .ticker-track { animation: tickerScroll 18s linear infinite; }
     .mono { font-family: ui-monospace, 'Cascadia Mono', 'SF Mono', 'JetBrains Mono', Consolas, Menlo, monospace; }
     .static-view { display: none; }
     @media (prefers-reduced-motion: reduce) {
-      .cursor, .pulse-dot, .marquee-track { animation: none !important; }
+      .cursor, .pulse-dot, .ticker-track { animation: none !important; }
       .anim-view { display: none !important; }
       .static-view { display: inline !important; }
     }
@@ -61,7 +61,7 @@
       <text x="976" y="142" fill="#8b949e" font-size="12.5">contributions</text>
       <text x="1236" y="142" text-anchor="end" fill="#e6edf3" font-size="18" font-weight="700">
         1,715
-        <animate attributeName="opacity" values="1;0.76;1" dur="4s" begin="0s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="1;0.75;1" dur="4s" begin="0s" repeatCount="indefinite"/>
       </text>
       <line x1="976" y1="162" x2="1236" y2="162" stroke="#21262d" stroke-width="1"/>
 
@@ -69,7 +69,7 @@
       <text x="976" y="202" fill="#8b949e" font-size="12.5">merged_prs</text>
       <text x="1236" y="202" text-anchor="end" fill="#e6edf3" font-size="18" font-weight="700">
         208
-        <animate attributeName="opacity" values="1;0.76;1" dur="4s" begin="1s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="1;0.75;1" dur="4s" begin="1s" repeatCount="indefinite"/>
       </text>
       <line x1="976" y1="222" x2="1236" y2="222" stroke="#21262d" stroke-width="1"/>
 
@@ -77,7 +77,7 @@
       <text x="976" y="262" fill="#8b949e" font-size="12.5">public_repos</text>
       <text x="1236" y="262" text-anchor="end" fill="#e6edf3" font-size="18" font-weight="700">
         44
-        <animate attributeName="opacity" values="1;0.76;1" dur="4s" begin="2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="1;0.75;1" dur="4s" begin="2s" repeatCount="indefinite"/>
       </text>
       <line x1="976" y1="282" x2="1236" y2="282" stroke="#21262d" stroke-width="1"/>
 
@@ -85,17 +85,17 @@
       <text x="976" y="322" fill="#8b949e" font-size="12.5">followers</text>
       <text x="1236" y="322" text-anchor="end" fill="#e6edf3" font-size="18" font-weight="700">
         35
-        <animate attributeName="opacity" values="1;0.76;1" dur="4s" begin="3s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="1;0.75;1" dur="4s" begin="3s" repeatCount="indefinite"/>
       </text>
       <line x1="976" y1="342" x2="1236" y2="342" stroke="#21262d" stroke-width="1"/>
 
-      <!-- Identity block -->
+      <!-- Extra concise identity block -->
       <text x="976" y="382" fill="#6e7681" font-size="12">user:     <tspan fill="#e6edf3">@0PeterAdel</tspan></text>
       <text x="976" y="408" fill="#6e7681" font-size="12">location: <tspan fill="#e6edf3">Egypt</tspan></text>
       <text x="976" y="434" fill="#6e7681" font-size="12">license:  <tspan fill="#3fb950">Apache-2.0</tspan></text>
     </g>
 
-    <!-- LEFT PANE: PLAY-ONCE AUDIT SESSION (stays visible for reading) -->
+    <!-- LEFT PANE: PLAY-ONCE AUDIT SESSION (stays visible for easy reading) -->
     <g class="anim-view">
       <!-- Line 1: Command (NO dollar sign) -->
       <g clip-path="url(#typeQ)">
@@ -156,13 +156,14 @@
         <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="3.7s" fill="freeze"/>
       </line>
 
-      <!-- Professional Robot / Agent Ticker Strip (replaces old slogan) -->
+      <!-- Smooth Animated Agents / Robots Ticker Marquee (replaces the old sentence) -->
       <g opacity="0">
-        <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="4.0s" fill="freeze"/>
-        <rect x="48" y="384" width="864" height="36" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1"/>
-        <g clip-path="url(#marqueeClip)">
-          <g class="marquee-track" font-size="13" font-weight="600" fill="#c9d1d9">
-            <text x="64" y="407">🤖 <tspan fill="#e6edf3">AI Agents</tspan>   ·   ⚡ <tspan fill="#3fb950">Local-First Runtime</tspan>   ·   🛡️ <tspan fill="#79c0ff">Gated MCP Execution</tspan>   ·   🧠 <tspan fill="#e6edf3">AirPilot Android</tspan>   ·   🔬 <tspan fill="#79c0ff">Coding Theory</tspan>   ·   🤖 <tspan fill="#e6edf3">AI Agents</tspan>   ·   ⚡ <tspan fill="#3fb950">Local-First Runtime</tspan>   ·   🛡️ <tspan fill="#79c0ff">Gated MCP Execution</tspan>   ·   🧠 <tspan fill="#e6edf3">AirPilot Android</tspan>   ·   🔬 <tspan fill="#79c0ff">Coding Theory</tspan></text>
+        <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="3.95s" fill="freeze"/>
+        <rect x="48" y="384" width="864" height="36" rx="6" fill="#161b22" stroke="#21262d" stroke-width="1"/>
+        <g clip-path="url(#tickerClip)">
+          <g class="ticker-track">
+            <text x="64" y="407" fill="#c9d1d9" font-size="13" font-weight="600">🤖 AI AGENTS   ·   ⚡ LOCAL-FIRST   ·   🛡️ GATED MCP   ·   🔬 CODING THEORY   ·   🚀 OPEN SOURCE   ·   </text>
+            <text x="924" y="407" fill="#c9d1d9" font-size="13" font-weight="600">🤖 AI AGENTS   ·   ⚡ LOCAL-FIRST   ·   🛡️ GATED MCP   ·   🔬 CODING THEORY   ·   🚀 OPEN SOURCE   ·   </text>
           </g>
         </g>
         <text x="48" y="446" fill="#8b949e" font-size="13">Peter Adel  ·  AI Engineer  ·  Open Source  ·  Research</text>
@@ -191,8 +192,8 @@
       <text x="234" y="330" fill="#79c0ff" font-size="13.5" font-weight="600">408,729 codewords. 13 new codes. Brouwer-credited.</text>
       <text x="912" y="330" text-anchor="end" fill="#3fb950" font-size="13" font-weight="700">VERIFIED</text>
       <line x1="48" y1="364" x2="912" y2="364" stroke="#21262d" stroke-width="1"/>
-      <rect x="48" y="384" width="864" height="36" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1"/>
-      <text x="64" y="407" font-size="13" font-weight="600" fill="#c9d1d9">🤖 AI Agents  ·  ⚡ Local-First Runtime  ·  🛡️ Gated MCP Execution  ·  🧠 AirPilot Android</text>
+      <rect x="48" y="384" width="864" height="36" rx="6" fill="#161b22" stroke="#21262d" stroke-width="1"/>
+      <text x="64" y="407" fill="#c9d1d9" font-size="13" font-weight="600">🤖 AI AGENTS   ·   ⚡ LOCAL-FIRST   ·   🛡️ GATED MCP   ·   🔬 CODING THEORY   ·   🚀 OPEN SOURCE</text>
       <text x="48" y="446" fill="#8b949e" font-size="13">Peter Adel  ·  AI Engineer  ·  Open Source  ·  Research</text>
     </g>
 
