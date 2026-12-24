@@ -1,337 +1,236 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="412" viewBox="0 0 1280 412" role="img" aria-labelledby="hero-title hero-desc">
-  <title id="hero-title">Peter Adel — AI Engineer · Open Source · Research</title>
-  <desc id="hero-desc">Frosted winter ice-crystal glassmorphic GitHub profile banner with a choreographed 24-second SVG session: typing command, 3 branching glass tracks for Agents, OSS, and Research, and verified lock-in for @0PeterAdel.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="520" viewBox="0 0 1280 520" role="img" aria-labelledby="stage-title stage-desc">
+  <title id="stage-title">Peter Adel — Full-Canvas Orchestrator Stage</title>
+  <desc id="stage-desc">A dark rock-and-ice glassmorphic full-canvas orchestrator stage for @0PeterAdel, choreographing an intake command into three live evidence cards: Agents, Open Source, and Research.</desc>
   <defs>
-    <!-- Cool winter silver-slate sky with bright frosty center clearing -->
-    <radialGradient id="frostSky" cx="56%" cy="46%" r="72%">
-      <stop offset="0%" stop-color="#f7fafc"/>
-      <stop offset="46%" stop-color="#e3ecf3"/>
-      <stop offset="78%" stop-color="#bacad6"/>
-      <stop offset="100%" stop-color="#879aaa"/>
+    <!-- Dark rock-and-ice atmospheric background -->
+    <radialGradient id="stageBg" cx="50%" cy="18%" r="85%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="48%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#080d17"/>
     </radialGradient>
 
-    <!-- Soft corner frost shadows -->
-    <radialGradient id="cornerFrostTL" cx="8%" cy="18%" r="48%">
-      <stop offset="0%" stop-color="#64748b" stop-opacity="0.46"/>
-      <stop offset="100%" stop-color="#64748b" stop-opacity="0"/>
+    <!-- Subtle ice-light pools behind the 3 cards -->
+    <radialGradient id="iceGlowL" cx="18%" cy="62%" r="36%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="cornerFrostBR" cx="88%" cy="92%" r="52%">
-      <stop offset="0%" stop-color="#5b6d7f" stop-opacity="0.44"/>
-      <stop offset="100%" stop-color="#5b6d7f" stop-opacity="0"/>
+    <radialGradient id="iceGlowC" cx="50%" cy="62%" r="36%">
+      <stop offset="0%" stop-color="#94a3b8" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#94a3b8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="iceGlowR" cx="82%" cy="62%" r="36%">
+      <stop offset="0%" stop-color="#7dd3fc" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#7dd3fc" stop-opacity="0"/>
     </radialGradient>
 
-    <!-- Procedural crystalline frost texture -->
-    <filter id="iceCrystals" x="0%" y="0%" width="100%" height="100%">
-      <feTurbulence type="fractalNoise" baseFrequency="0.022 0.028" numOctaves="5" seed="11" result="macro"/>
-      <feDiffuseLighting in="macro" surfaceScale="5.5" lighting-color="#f8fbfe" result="litMacro">
-        <feDistantLight azimuth="45" elevation="58"/>
-      </feDiffuseLighting>
-      <feTurbulence type="turbulence" baseFrequency="0.095" numOctaves="4" seed="23" result="micro"/>
-      <feColorMatrix type="matrix" values="
-        0.32 0.32 0.32 0 0.38
-        0.34 0.34 0.34 0 0.41
-        0.36 0.36 0.36 0 0.45
-        0    0    0    0.58 0" in="micro" result="iceGrain"/>
-      <feBlend in="litMacro" in2="iceGrain" mode="multiply"/>
+    <!-- Frosted dark-ice glass card fill -->
+    <linearGradient id="glassCard" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.09"/>
+      <stop offset="50%" stop-color="#e2e8f0" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#94a3b8" stop-opacity="0.07"/>
+    </linearGradient>
+
+    <!-- Crisp ice edge rim -->
+    <linearGradient id="glassRim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e2e8f0" stop-opacity="0.34"/>
+      <stop offset="45%" stop-color="#94a3b8" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#cbd5e1" stop-opacity="0.28"/>
+    </linearGradient>
+
+    <!-- Command bar glass -->
+    <linearGradient id="cmdGlass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#cbd5e1" stop-opacity="0.05"/>
+    </linearGradient>
+
+    <!-- Soft drop shadow -->
+    <filter id="softShadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#020617" flood-opacity="0.55"/>
     </filter>
 
-    <!-- Frosted glass card fill -->
-    <linearGradient id="frostedCard" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.76"/>
-      <stop offset="52%" stop-color="#f1f6fa" stop-opacity="0.58"/>
-      <stop offset="100%" stop-color="#e2ebf2" stop-opacity="0.66"/>
-    </linearGradient>
-
-    <!-- Inner glass lane fill -->
-    <linearGradient id="laneFill" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.72"/>
-      <stop offset="100%" stop-color="#eef4f9" stop-opacity="0.48"/>
-    </linearGradient>
-
-    <!-- Crisp ice-white glass edge rim -->
-    <linearGradient id="iceRim" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.96"/>
-      <stop offset="40%" stop-color="#dce6ef" stop-opacity="0.74"/>
-      <stop offset="76%" stop-color="#cbd5e1" stop-opacity="0.66"/>
-      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.92"/>
-    </linearGradient>
-
-    <!-- Subtle winter light sweep -->
-    <linearGradient id="iceSheen" x1="0" y1="0" x2="1" y2="0.18">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.26"/>
-      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
-    </linearGradient>
-
-    <filter id="cardShadow" x="-10%" y="-10%" width="124%" height="130%">
-      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#334155" flood-opacity="0.16"/>
-    </filter>
-    <clipPath id="cardClip">
-      <rect x="1" y="1" width="1278" height="410" rx="20"/>
+    <!-- Outer clip -->
+    <clipPath id="stageClip">
+      <rect x="1" y="1" width="1278" height="518" rx="22"/>
     </clipPath>
-    <!-- Animated clipPath for typing effect (0s to 3.4s) -->
-    <clipPath id="typeClip">
-      <rect x="852" y="109" width="0" height="24">
-        <animate attributeName="width" values="0;0;228;228" keyTimes="0;0.03;0.15;1" dur="24s" begin="loop.begin" repeatCount="indefinite"/>
+
+    <!-- Typing reveal for top orchestrator command -->
+    <clipPath id="cmdTypeClip">
+      <rect x="180" y="72" width="0" height="32">
+        <animate attributeName="width" values="0;0;520;520;0" keyTimes="0;0.03;0.18;0.96;1" dur="22s" begin="loop.begin" repeatCount="indefinite"/>
       </rect>
     </clipPath>
-    <radialGradient id="edgeFrostMaskGrad" cx="56%" cy="46%" r="58%">
-      <stop offset="0%" stop-color="#555555"/>
-      <stop offset="52%" stop-color="#b8b8b8"/>
-      <stop offset="100%" stop-color="#ffffff"/>
-    </radialGradient>
-    <mask id="edgeFrostMask">
-      <rect width="1280" height="412" fill="url(#edgeFrostMaskGrad)"/>
-    </mask>
   </defs>
 
   <style>
     @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
-    @keyframes fadeUp { from { opacity: 0.01; transform: translateY(5px); } to { opacity: 1; transform: translateY(0); } }
-    @keyframes sheen { 0% { transform: translateX(-480px) skewX(-18deg); } 100% { transform: translateX(1620px) skewX(-18deg); } }
-    .cursor { animation: blink 1.05s steps(1) infinite; }
-    .col { animation: fadeUp 0.6s cubic-bezier(0.22,1,0.36,1) both; }
-    .term-card { animation: fadeUp 0.65s cubic-bezier(0.22,1,0.36,1) 0.14s both; }
-    .sheen-sweep { animation: sheen 13s ease-in-out infinite; }
-    .static-view { display: none; }
+    @keyframes drift { 0%, 100% { transform: translateX(0px); } 50% { transform: translateX(18px); } }
+    .cursor { animation: blink 1s steps(1) infinite; }
+    .ambient-glow { animation: drift 14s ease-in-out infinite; }
+    .static-stage { display: none; }
     @media (prefers-reduced-motion: reduce) {
-      .cursor, .col, .term-card, .sheen-sweep { animation: none !important; }
-      .anim-view { display: none !important; }
-      .static-view { display: inline !important; }
+      .cursor, .ambient-glow { animation: none !important; }
+      .anim-stage { display: none !important; }
+      .static-stage { display: inline !important; }
     }
   </style>
 
-  <!-- Master 24s synchronized SMIL loop -->
+  <!-- Master 22s synchronized loop -->
   <rect width="0" height="0">
-    <animate id="loop" attributeName="x" from="0" to="0" dur="24s" begin="0s;loop.end" restart="always"/>
+    <animate id="loop" attributeName="x" from="0" to="0" dur="22s" begin="0s;loop.end" restart="always"/>
   </rect>
 
-  <g clip-path="url(#cardClip)">
-    <!-- Base frosted silver-white sky -->
-    <rect width="1280" height="412" fill="url(#frostSky)"/>
-    <!-- Procedural crystalline ice-frost texture layer -->
-    <rect width="1280" height="412" filter="url(#iceCrystals)" opacity="0.68" mask="url(#edgeFrostMask)"/>
-    <!-- Subtle frozen corner vignette -->
-    <rect width="1280" height="412" fill="url(#cornerFrostTL)"/>
-    <rect width="1280" height="412" fill="url(#cornerFrostBR)"/>
-    <!-- Delicate ice sheen sweep -->
-    <rect class="sheen-sweep" x="0" y="-40" width="240" height="500" fill="url(#iceSheen)"/>
-
-    <!-- Left column: @username pill, name, subtitle, unified frosted stats strip -->
-    <g filter="url(#cardShadow)">
-      <rect x="64" y="54" width="146" height="34" rx="17" fill="url(#frostedCard)" stroke="url(#iceRim)" stroke-width="1.5"/>
-      <text x="137" y="76" text-anchor="middle" fill="#0f172a" font-size="14" font-weight="700" letter-spacing="0.2" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace">@0PeterAdel</text>
+  <g clip-path="url(#stageClip)">
+    <!-- Background -->
+    <rect width="1280" height="520" fill="url(#stageBg)"/>
+    <g class="ambient-glow">
+      <rect width="1280" height="520" fill="url(#iceGlowL)"/>
+      <rect width="1280" height="520" fill="url(#iceGlowC)"/>
+      <rect width="1280" height="520" fill="url(#iceGlowR)"/>
     </g>
 
-    <text x="62" y="170" fill="#0f172a" font-size="70" font-weight="800" letter-spacing="-2.4" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif">Peter Adel</text>
-    <text x="65" y="212" fill="#334155" font-size="19.5" font-weight="500" letter-spacing="0.2" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif">
-      AI Engineer<tspan fill="#64748b">  /  </tspan>Open Source<tspan fill="#64748b">  /  </tspan>Research
-    </text>
+    <!-- Subtle top window chrome -->
+    <rect x="0" y="0" width="1280" height="44" fill="#ffffff" fill-opacity="0.03"/>
+    <line x1="0" y1="44" x2="1280" y2="44" stroke="#cbd5e1" stroke-opacity="0.14" stroke-width="1"/>
+    <circle cx="28" cy="22" r="4.5" fill="#64748b" fill-opacity="0.6"/>
+    <circle cx="46" cy="22" r="4.5" fill="#64748b" fill-opacity="0.4"/>
+    <circle cx="64" cy="22" r="4.5" fill="#64748b" fill-opacity="0.25"/>
+    <text x="640" y="27" text-anchor="middle" fill="#94a3b8" font-size="12" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace">@0PeterAdel — runtime.verify.stage</text>
+    <text x="1248" y="27" text-anchor="end" fill="#38bdf8" font-size="11" font-weight="700" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace">LIVE</text>
 
-    <!-- Accent divider line -->
-    <rect x="64" y="242" width="52" height="3" rx="1.5" fill="#0f172a" fill-opacity="0.72"/>
-    <line x1="124" y1="243.5" x2="776" y2="243.5" stroke="#ffffff" stroke-opacity="0.78" stroke-width="1"/>
-
-    <!-- Unified Frosted Glass Stats Strip -->
-    <g filter="url(#cardShadow)">
-      <rect x="64" y="280" width="712" height="86" rx="15" fill="url(#frostedCard)" stroke="url(#iceRim)" stroke-width="1.6"/>
-      <rect x="66" y="282" width="708" height="82" rx="13" fill="none" stroke="#ffffff" stroke-opacity="0.52" stroke-width="0.8"/>
+    <!-- Orchestrator Command Bar (Top Center) -->
+    <g filter="url(#softShadow)">
+      <rect x="44" y="64" width="1192" height="52" rx="14" fill="url(#cmdGlass)" stroke="url(#glassRim)" stroke-width="1.2"/>
     </g>
+    <text x="68" y="95" fill="#38bdf8" font-size="14" font-weight="700" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace">0PeterAdel &gt;</text>
 
-    <!-- Subtle highlight pills linked to the verified lock-in -->
-    <rect x="72" y="288" width="162" height="70" rx="10" fill="#0369a1" fill-opacity="0">
-      <animate attributeName="fill-opacity" values="0;0;0.08;0.08;0" keyTimes="0;0.68;0.74;0.94;1" dur="24s" begin="loop.begin" repeatCount="indefinite"/>
-    </rect>
-    <rect x="250" y="288" width="162" height="70" rx="10" fill="#0369a1" fill-opacity="0">
-      <animate attributeName="fill-opacity" values="0;0;0.08;0.08;0" keyTimes="0;0.42;0.48;0.94;1" dur="24s" begin="loop.begin" repeatCount="indefinite"/>
-    </rect>
-    <rect x="428" y="288" width="162" height="70" rx="10" fill="#0369a1" fill-opacity="0">
-      <animate attributeName="fill-opacity" values="0;0;0.08;0.08;0" keyTimes="0;0.34;0.40;0.94;1" dur="24s" begin="loop.begin" repeatCount="indefinite"/>
-    </rect>
-
-    <!-- Stat 1: Contributions -->
-    <g class="col" style="animation-delay:0.06s">
-      <g transform="translate(86 300)"><circle cx="8" cy="8" r="2.4" fill="none" stroke="#1e293b" stroke-width="1.6"/><line x1="1.5" y1="8" x2="5.6" y2="8" stroke="#1e293b" stroke-width="1.6" stroke-linecap="round"/><line x1="10.4" y1="8" x2="14.5" y2="8" stroke="#1e293b" stroke-width="1.6" stroke-linecap="round"/></g>
-      <text x="110" y="313" fill="#475569" font-size="11.5" font-weight="600" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif">Contributions</text>
-      <text x="86" y="348" fill="#0f172a" font-size="28" font-weight="800" letter-spacing="-0.6" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif">1,715</text>
-    </g>
-    <line x1="242" y1="298" x2="242" y2="348" stroke="#ffffff" stroke-opacity="0.72" stroke-width="1"/>
-
-    <!-- Stat 2: Merged PRs -->
-    <g class="col" style="animation-delay:0.14s">
-      <g transform="translate(264 300)"><circle cx="4.5" cy="4" r="1.8" fill="none" stroke="#334155" stroke-width="1.6"/><circle cx="4.5" cy="12" r="1.8" fill="none" stroke="#334155" stroke-width="1.6"/><circle cx="11.8" cy="10.5" r="1.8" fill="none" stroke="#334155" stroke-width="1.6"/><line x1="4.5" y1="5.8" x2="4.5" y2="10.2" stroke="#334155" stroke-width="1.6"/><path d="M4.5 6 C4.5 8.8, 7.6 10.5, 10 10.5" fill="none" stroke="#334155" stroke-width="1.6"/></g>
-      <text x="288" y="313" fill="#475569" font-size="11.5" font-weight="600" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif">Merged PRs</text>
-      <text x="264" y="348" fill="#0f172a" font-size="28" font-weight="800" letter-spacing="-0.6" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif">208</text>
-    </g>
-    <line x1="420" y1="298" x2="420" y2="348" stroke="#ffffff" stroke-opacity="0.72" stroke-width="1"/>
-
-    <!-- Stat 3: Public repos -->
-    <g class="col" style="animation-delay:0.22s">
-      <g transform="translate(442 300)"><path d="M8 1.8 L13.5 5 L13.5 11 L8 14.2 L2.5 11 L2.5 5 Z" fill="none" stroke="#334155" stroke-width="1.5" stroke-linejoin="round"/><path d="M2.5 5 L8 8.2 L13.5 5 M8 8.2 L8 14.2" fill="none" stroke="#334155" stroke-width="1.3" stroke-opacity="0.78"/></g>
-      <text x="466" y="313" fill="#475569" font-size="11.5" font-weight="600" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif">Public repos</text>
-      <text x="442" y="348" fill="#0f172a" font-size="28" font-weight="800" letter-spacing="-0.6" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif">44</text>
-    </g>
-    <line x1="598" y1="298" x2="598" y2="348" stroke="#ffffff" stroke-opacity="0.72" stroke-width="1"/>
-
-    <!-- Stat 4: Followers -->
-    <g class="col" style="animation-delay:0.30s">
-      <g transform="translate(620 300)"><circle cx="6" cy="5.8" r="2.2" fill="none" stroke="#334155" stroke-width="1.5"/><path d="M2 13.2 C2 10.6, 3.8 9.4, 6 9.4 C8.2 9.4, 10 10.6, 10 13.2" fill="none" stroke="#334155" stroke-width="1.5" stroke-linecap="round"/><circle cx="11.4" cy="6.4" r="1.7" fill="none" stroke="#334155" stroke-width="1.4" stroke-opacity="0.82"/><path d="M10.8 9.5 C12.4 9.7, 13.8 10.8, 14 13" fill="none" stroke="#334155" stroke-width="1.4" stroke-linecap="round" stroke-opacity="0.82"/></g>
-      <text x="644" y="313" fill="#475569" font-size="11.5" font-weight="600" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif">Followers</text>
-      <text x="620" y="348" fill="#0f172a" font-size="28" font-weight="800" letter-spacing="-0.6" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif">35</text>
-    </g>
-
-    <!-- Right column: Choreographed Frosted Glass Evidence Pipeline Card -->
-    <g class="term-card" filter="url(#cardShadow)">
-      <rect x="816" y="54" width="400" height="312" rx="16" fill="url(#frostedCard)" stroke="url(#iceRim)" stroke-width="1.6"/>
-      <rect x="818" y="56" width="396" height="308" rx="14" fill="none" stroke="#ffffff" stroke-opacity="0.54" stroke-width="0.8"/>
-
-      <!-- Window chrome -->
-      <circle cx="840" cy="76" r="4.2" fill="#64748b" fill-opacity="0.48"/>
-      <circle cx="856" cy="76" r="4.2" fill="#64748b" fill-opacity="0.34"/>
-      <circle cx="872" cy="76" r="4.2" fill="#64748b" fill-opacity="0.22"/>
-      <text x="1016" y="80" text-anchor="middle" fill="#475569" font-size="11.5" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace">okal-verify.session</text>
-      <text x="1194" y="80" text-anchor="end" fill="#0369a1" font-size="10.5" font-weight="700" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace">LIVE</text>
-      <line x1="816" y1="98" x2="1216" y2="98" stroke="#ffffff" stroke-opacity="0.72" stroke-width="1"/>
-
-      <!-- ANIMATED CHOREOGRAPHY VIEW (24s loop) -->
-      <g class="anim-view" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace">
-        <!-- Step 1: Typing command (0s - 3.6s) -->
-        <text x="838" y="125" fill="#0f172a" font-size="12.5" font-weight="700">&gt;</text>
-        <g clip-path="url(#typeClip)">
-          <text x="854" y="125" fill="#0f172a" font-size="12.5" font-weight="700">okal verify @0PeterAdel</text>
-        </g>
-        <!-- Origin dot pulses once typed -->
-        <circle cx="1016" cy="142" r="3" fill="#0369a1" opacity="0">
-          <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.15;0.17;1" dur="24s" begin="loop.begin" repeatCount="indefinite"/>
-        </circle>
-
-        <!-- Step 2: 3 Branching SVG paths drawn via stroke-dashoffset (3.6s - 6.8s) -->
-        <g fill="none" stroke="#0369a1" stroke-width="1.6" stroke-opacity="0.68" stroke-linecap="round">
-          <!-- Center trunk to Research (middle) -->
-          <path d="M1016 142 L1016 178" stroke-dasharray="36" stroke-dashoffset="36">
-            <animate attributeName="stroke-dashoffset" values="36;36;0;0" keyTimes="0;0.16;0.24;1" dur="24s" begin="loop.begin" repeatCount="indefinite"/>
-          </path>
-          <!-- Left branch to Agents -->
-          <path d="M1016 142 C1016 160, 896 154, 896 178" stroke-dasharray="145" stroke-dashoffset="145">
-            <animate attributeName="stroke-dashoffset" values="145;145;0;0" keyTimes="0;0.17;0.27;1" dur="24s" begin="loop.begin" repeatCount="indefinite"/>
-          </path>
-          <!-- Right branch to OSS -->
-          <path d="M1016 142 C1016 160, 1136 154, 1136 178" stroke-dasharray="145" stroke-dashoffset="145">
-            <animate attributeName="stroke-dashoffset" values="145;145;0;0" keyTimes="0;0.18;0.28;1" dur="24s" begin="loop.begin" repeatCount="indefinite"/>
-          </path>
-        </g>
-
-        <!-- Step 3: 3 Glass Lane Cards settle side-by-side (6.2s - 15s) -->
-        <!-- Lane 1: AGENTS -->
-        <g opacity="0">
-          <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.25;0.31;1" dur="24s" begin="loop.begin" repeatCount="indefinite"/>
-          <rect x="838" y="178" width="112" height="106" rx="10" fill="url(#laneFill)" stroke="#ffffff" stroke-opacity="0.9" stroke-width="1.2"/>
-          <text x="849" y="198" fill="#0369a1" font-size="10.5" font-weight="700" letter-spacing="0.5">AGENTS</text>
-          <line x1="849" y1="205" x2="939" y2="205" stroke="#cbd5e1" stroke-width="0.9"/>
-          <text x="849" y="224" fill="#0f172a" font-size="11" font-weight="700">AirPilot</text>
-          <text x="849" y="241" fill="#0f172a" font-size="11" font-weight="700">FreeMCP</text>
-          <text x="849" y="261" fill="#475569" font-size="9.5">runs locally.</text>
-          <text x="849" y="274" fill="#475569" font-size="9.5">zero proxy.</text>
-        </g>
-
-        <!-- Lane 2: OSS -->
-        <g opacity="0">
-          <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.34;0.40;1" dur="24s" begin="loop.begin" repeatCount="indefinite"/>
-          <rect x="960" y="178" width="112" height="106" rx="10" fill="url(#laneFill)" stroke="#ffffff" stroke-opacity="0.9" stroke-width="1.2"/>
-          <text x="971" y="198" fill="#0369a1" font-size="10.5" font-weight="700" letter-spacing="0.5">OSS</text>
-          <line x1="971" y1="205" x2="1061" y2="205" stroke="#cbd5e1" stroke-width="0.9"/>
-          <text x="971" y="224" fill="#0f172a" font-size="11" font-weight="700">16 PRs</text>
-          <text x="971" y="241" fill="#0f172a" font-size="11" font-weight="700">6 repos</text>
-          <text x="971" y="261" fill="#475569" font-size="9.5">any-llm · HF</text>
-          <text x="971" y="274" fill="#475569" font-size="9.5">receipts live.</text>
-        </g>
-
-        <!-- Lane 3: RESEARCH -->
-        <g opacity="0">
-          <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.43;0.49;1" dur="24s" begin="loop.begin" repeatCount="indefinite"/>
-          <rect x="1082" y="178" width="112" height="106" rx="10" fill="url(#laneFill)" stroke="#ffffff" stroke-opacity="0.9" stroke-width="1.2"/>
-          <text x="1093" y="198" fill="#0369a1" font-size="10.5" font-weight="700" letter-spacing="0.5">RESEARCH</text>
-          <line x1="1093" y1="205" x2="1183" y2="205" stroke="#cbd5e1" stroke-width="0.9"/>
-          <text x="1093" y="224" fill="#0f172a" font-size="11" font-weight="700">13 codes</text>
-          <text x="1093" y="241" fill="#0f172a" font-size="10" font-weight="700">arXiv:2611</text>
-          <text x="1093" y="261" fill="#475569" font-size="9.5">Brouwer</text>
-          <text x="1093" y="274" fill="#475569" font-size="9.5">verified.</text>
-        </g>
-
-        <!-- Step 4: Convergence / Lock-in rails (13s - 17s) -->
-        <g fill="none" stroke="#15803d" stroke-width="1.5" stroke-opacity="0.72" stroke-linecap="round">
-          <path d="M894 284 C894 300, 1016 296, 1016 308" stroke-dasharray="140" stroke-dashoffset="140">
-            <animate attributeName="stroke-dashoffset" values="140;140;0;0" keyTimes="0;0.54;0.64;1" dur="24s" begin="loop.begin" repeatCount="indefinite"/>
-          </path>
-          <path d="M1016 284 L1016 308" stroke-dasharray="24" stroke-dashoffset="24">
-            <animate attributeName="stroke-dashoffset" values="24;24;0;0" keyTimes="0;0.55;0.63;1" dur="24s" begin="loop.begin" repeatCount="indefinite"/>
-          </path>
-          <path d="M1138 284 C1138 300, 1016 296, 1016 308" stroke-dasharray="140" stroke-dashoffset="140">
-            <animate attributeName="stroke-dashoffset" values="140;140;0;0" keyTimes="0;0.56;0.66;1" dur="24s" begin="loop.begin" repeatCount="indefinite"/>
-          </path>
-        </g>
-
-        <!-- Step 5: Verified badge lock-in (holds as full poster 16.5s - 24s) -->
-        <g opacity="0">
-          <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.66;0.71;1" dur="24s" begin="loop.begin" repeatCount="indefinite"/>
-          <rect x="936" y="303" width="160" height="20" rx="10" fill="#dcfce7" stroke="#15803d" stroke-opacity="0.55" stroke-width="1"/>
-          <text x="1016" y="317" text-anchor="middle" fill="#15803d" font-size="10.5" font-weight="700">✓ verified · 3/3 tracks</text>
-        </g>
+    <!-- Animated Stage -->
+    <g class="anim-stage">
+      <!-- Typing command -->
+      <g clip-path="url(#cmdTypeClip)">
+        <text x="182" y="95" fill="#f1f5f9" font-size="14" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace">verify --profile --receipts --all-lanes</text>
       </g>
-
-      <!-- STATIC FALLBACK (for prefers-reduced-motion: shows completed poster) -->
-      <g class="static-view" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace">
-        <text x="838" y="125" fill="#0f172a" font-size="12.5" font-weight="700">&gt; okal verify @0PeterAdel</text>
-        <circle cx="1016" cy="142" r="3" fill="#0369a1"/>
-        <g fill="none" stroke="#0369a1" stroke-width="1.6" stroke-opacity="0.68" stroke-linecap="round">
-          <path d="M1016 142 L1016 178"/>
-          <path d="M1016 142 C1016 160, 896 154, 896 178"/>
-          <path d="M1016 142 C1016 160, 1136 154, 1136 178"/>
-        </g>
-        <rect x="838" y="178" width="112" height="106" rx="10" fill="url(#laneFill)" stroke="#ffffff" stroke-opacity="0.9" stroke-width="1.2"/>
-        <text x="849" y="198" fill="#0369a1" font-size="10.5" font-weight="700" letter-spacing="0.5">AGENTS</text>
-        <line x1="849" y1="205" x2="939" y2="205" stroke="#cbd5e1" stroke-width="0.9"/>
-        <text x="849" y="224" fill="#0f172a" font-size="11" font-weight="700">AirPilot</text>
-        <text x="849" y="241" fill="#0f172a" font-size="11" font-weight="700">FreeMCP</text>
-        <text x="849" y="261" fill="#475569" font-size="9.5">runs locally.</text>
-        <text x="849" y="274" fill="#475569" font-size="9.5">zero proxy.</text>
-
-        <rect x="960" y="178" width="112" height="106" rx="10" fill="url(#laneFill)" stroke="#ffffff" stroke-opacity="0.9" stroke-width="1.2"/>
-        <text x="971" y="198" fill="#0369a1" font-size="10.5" font-weight="700" letter-spacing="0.5">OSS</text>
-        <line x1="971" y1="205" x2="1061" y2="205" stroke="#cbd5e1" stroke-width="0.9"/>
-        <text x="971" y="224" fill="#0f172a" font-size="11" font-weight="700">16 PRs</text>
-        <text x="971" y="241" fill="#0f172a" font-size="11" font-weight="700">6 repos</text>
-        <text x="971" y="261" fill="#475569" font-size="9.5">any-llm · HF</text>
-        <text x="971" y="274" fill="#475569" font-size="9.5">receipts live.</text>
-
-        <rect x="1082" y="178" width="112" height="106" rx="10" fill="url(#laneFill)" stroke="#ffffff" stroke-opacity="0.9" stroke-width="1.2"/>
-        <text x="1093" y="198" fill="#0369a1" font-size="10.5" font-weight="700" letter-spacing="0.5">RESEARCH</text>
-        <line x1="1093" y1="205" x2="1183" y2="205" stroke="#cbd5e1" stroke-width="0.9"/>
-        <text x="1093" y="224" fill="#0f172a" font-size="11" font-weight="700">13 codes</text>
-        <text x="1093" y="241" fill="#0f172a" font-size="10" font-weight="700">arXiv:2611</text>
-        <text x="1093" y="261" fill="#475569" font-size="9.5">Brouwer</text>
-        <text x="1093" y="274" fill="#475569" font-size="9.5">verified.</text>
-
-        <g fill="none" stroke="#15803d" stroke-width="1.5" stroke-opacity="0.72" stroke-linecap="round">
-          <path d="M894 284 C894 300, 1016 296, 1016 308"/>
-          <path d="M1016 284 L1016 308"/>
-          <path d="M1138 284 C1138 300, 1016 296, 1016 308"/>
-        </g>
-        <rect x="936" y="303" width="160" height="20" rx="10" fill="#dcfce7" stroke="#15803d" stroke-opacity="0.55" stroke-width="1"/>
-        <text x="1016" y="317" text-anchor="middle" fill="#15803d" font-size="10.5" font-weight="700">✓ verified · 3/3 tracks</text>
-      </g>
-
-      <!-- Bottom Status & 24s Progress Bar -->
-      <line x1="816" y1="332" x2="1216" y2="332" stroke="#ffffff" stroke-opacity="0.72" stroke-width="1"/>
-      <rect x="838" y="331" width="0" height="2" rx="1" fill="#0369a1" fill-opacity="0.72">
-        <animate attributeName="width" from="0" to="356" dur="24s" begin="loop.begin" repeatCount="indefinite"/>
+      <rect class="cursor" x="518" y="81" width="8" height="17" rx="1" fill="#38bdf8" opacity="0">
+        <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.19;0.22;1" dur="22s" begin="loop.begin" repeatCount="indefinite"/>
       </rect>
-      <text x="838" y="354" fill="#0f172a" font-size="11.5" font-weight="700" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace">&gt;</text>
-      <text x="852" y="354" fill="#334155" font-size="11.5" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace">open_source=True</text>
-      <rect class="cursor" x="970" y="343" width="6.5" height="13" rx="1" fill="#0f172a"/>
+
+      <!-- Verified badge on right side of command bar -->
+      <g opacity="0">
+        <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.58;0.63;0.96;1" dur="22s" begin="loop.begin" repeatCount="indefinite"/>
+        <rect x="1084" y="76" width="132" height="28" rx="14" fill="#10b981" fill-opacity="0.16" stroke="#10b981" stroke-opacity="0.45" stroke-width="1"/>
+        <text x="1150" y="94" text-anchor="middle" fill="#6ee7b7" font-size="11.5" font-weight="700" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace">✓ 3/3 VERIFIED</text>
+      </g>
+
+      <!-- Orchestrator dispatch lines (stroke-dashoffset) -->
+      <!-- Trunk down -->
+      <path d="M640 116 L640 144" fill="none" stroke="#38bdf8" stroke-opacity="0.7" stroke-width="1.8" stroke-dasharray="32" stroke-dashoffset="32">
+        <animate attributeName="stroke-dashoffset" values="32;32;0;0;32" keyTimes="0;0.16;0.21;0.95;1" dur="22s" begin="loop.begin" repeatCount="indefinite"/>
+      </path>
+      <!-- Left branch -->
+      <path d="M640 144 L232 144 L232 174" fill="none" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1.6" stroke-dasharray="450" stroke-dashoffset="450">
+        <animate attributeName="stroke-dashoffset" values="450;450;0;0;450" keyTimes="0;0.19;0.30;0.95;1" dur="22s" begin="loop.begin" repeatCount="indefinite"/>
+      </path>
+      <!-- Center branch -->
+      <path d="M640 144 L640 174" fill="none" stroke="#94a3b8" stroke-opacity="0.65" stroke-width="1.6" stroke-dasharray="40" stroke-dashoffset="40">
+        <animate attributeName="stroke-dashoffset" values="40;40;0;0;40" keyTimes="0;0.21;0.28;0.95;1" dur="22s" begin="loop.begin" repeatCount="indefinite"/>
+      </path>
+      <!-- Right branch -->
+      <path d="M640 144 L1048 144 L1048 174" fill="none" stroke="#7dd3fc" stroke-opacity="0.55" stroke-width="1.6" stroke-dasharray="450" stroke-dashoffset="450">
+        <animate attributeName="stroke-dashoffset" values="450;450;0;0;450" keyTimes="0;0.23;0.34;0.95;1" dur="22s" begin="loop.begin" repeatCount="indefinite"/>
+      </path>
+
+      <!-- CARD 1: AGENTS (Mini Runtime Terminal) -->
+      <g filter="url(#softShadow)" opacity="0">
+        <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.27;0.34;0.95;1" dur="22s" begin="loop.begin" repeatCount="indefinite"/>
+        <rect x="44" y="176" width="376" height="236" rx="16" fill="url(#glassCard)" stroke="url(#glassRim)" stroke-width="1.2"/>
+        <rect x="44" y="176" width="376" height="40" rx="16" fill="#ffffff" fill-opacity="0.04"/>
+        <line x1="44" y1="216" x2="420" y2="216" stroke="#cbd5e1" stroke-opacity="0.14" stroke-width="1"/>
+        <text x="66" y="201" fill="#38bdf8" font-size="11.5" font-weight="700" letter-spacing="0.8" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace">01 · AGENTS</text>
+        <text x="398" y="201" text-anchor="end" fill="#6ee7b7" font-size="10.5" font-weight="700" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace">LOCAL-FIRST</text>
+
+        <text x="66" y="250" fill="#f8fafc" font-size="22" font-weight="800" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif">AirPilot · FreeMCP</text>
+        <text x="66" y="276" fill="#94a3b8" font-size="13" font-weight="500" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif">runs locally. zero proxy. Apache-2.0.</text>
+
+        <rect x="66" y="298" width="332" height="92" rx="10" fill="#020617" fill-opacity="0.45" stroke="#cbd5e1" stroke-opacity="0.12" stroke-width="1"/>
+        <text x="82" y="324" fill="#64748b" font-size="11.5" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace">$ airpilot --apk ~750KB</text>
+        <text x="82" y="348" fill="#38bdf8" font-size="11.5" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace">→ voice + vision · Gemini Live</text>
+        <text x="82" y="372" fill="#cbd5e1" font-size="11.5" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace">→ FreeMCP bridge · gated access</text>
+      </g>
+
+      <!-- CARD 2: OPEN SOURCE (PR Receipts Card) -->
+      <g filter="url(#softShadow)" opacity="0">
+        <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.37;0.44;0.95;1" dur="22s" begin="loop.begin" repeatCount="indefinite"/>
+        <rect x="452" y="176" width="376" height="236" rx="16" fill="url(#glassCard)" stroke="url(#glassRim)" stroke-width="1.2"/>
+        <rect x="452" y="176" width="376" height="40" rx="16" fill="#ffffff" fill-opacity="0.04"/>
+        <line x1="452" y1="216" x2="828" y2="216" stroke="#cbd5e1" stroke-opacity="0.14" stroke-width="1"/>
+        <text x="474" y="201" fill="#cbd5e1" font-size="11.5" font-weight="700" letter-spacing="0.8" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace">02 · OPEN SOURCE</text>
+        <text x="806" y="201" text-anchor="end" fill="#6ee7b7" font-size="10.5" font-weight="700" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace">16 MERGED</text>
+
+        <text x="474" y="250" fill="#f8fafc" font-size="22" font-weight="800" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif">Receipts, not claims.</text>
+        <text x="474" y="276" fill="#94a3b8" font-size="13" font-weight="500" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif">Merged PRs across 6 external repos.</text>
+
+        <rect x="474" y="298" width="332" height="92" rx="10" fill="#020617" fill-opacity="0.45" stroke="#cbd5e1" stroke-opacity="0.12" stroke-width="1"/>
+        <text x="490" y="324" fill="#6ee7b7" font-size="11.5" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace">✓ mozilla-ai/any-llm  #1631</text>
+        <text x="490" y="348" fill="#6ee7b7" font-size="11.5" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace">✓ huggingface_hub     #5338</text>
+        <text x="490" y="372" fill="#cbd5e1" font-size="11.5" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace">✓ CrossTL (6) · AllThePlaces (5)</text>
+      </g>
+
+      <!-- CARD 3: RESEARCH (arXiv Card) -->
+      <g filter="url(#softShadow)" opacity="0">
+        <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.47;0.54;0.95;1" dur="22s" begin="loop.begin" repeatCount="indefinite"/>
+        <rect x="860" y="176" width="376" height="236" rx="16" fill="url(#glassCard)" stroke="url(#glassRim)" stroke-width="1.2"/>
+        <rect x="860" y="176" width="376" height="40" rx="16" fill="#ffffff" fill-opacity="0.04"/>
+        <line x1="860" y1="216" x2="1236" y2="216" stroke="#cbd5e1" stroke-opacity="0.14" stroke-width="1"/>
+        <text x="882" y="201" fill="#7dd3fc" font-size="11.5" font-weight="700" letter-spacing="0.8" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace">03 · RESEARCH</text>
+        <text x="1214" y="201" text-anchor="end" fill="#7dd3fc" font-size="10.5" font-weight="700" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace">ARXIV:2611</text>
+
+        <text x="882" y="250" fill="#f8fafc" font-size="22" font-weight="800" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif">13 New Binary Codes</text>
+        <text x="882" y="276" fill="#94a3b8" font-size="13" font-weight="500" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif">Brouwer-verified. Explicit orbits.</text>
+
+        <rect x="882" y="298" width="332" height="92" rx="10" fill="#020617" fill-opacity="0.45" stroke="#cbd5e1" stroke-opacity="0.12" stroke-width="1"/>
+        <text x="898" y="324" fill="#7dd3fc" font-size="11.5" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace">codewords   = 408,729</text>
+        <text x="898" y="348" fill="#cbd5e1" font-size="11.5" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace">orbits      = 11,386</text>
+        <text x="898" y="372" fill="#6ee7b7" font-size="11.5" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace">status      = credited in Brouwer</text>
+      </g>
     </g>
+
+    <!-- Static Fallback (for prefers-reduced-motion: complete poster state) -->
+    <g class="static-stage">
+      <text x="182" y="95" fill="#f1f5f9" font-size="14" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace">verify --profile --receipts --all-lanes</text>
+      <rect x="1084" y="76" width="132" height="28" rx="14" fill="#10b981" fill-opacity="0.16" stroke="#10b981" stroke-opacity="0.45" stroke-width="1"/>
+      <text x="1150" y="94" text-anchor="middle" fill="#6ee7b7" font-size="11.5" font-weight="700" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace">✓ 3/3 VERIFIED</text>
+      <path d="M640 116 L640 174 M640 144 L232 144 L232 174 M640 144 L1048 144 L1048 174" fill="none" stroke="#38bdf8" stroke-opacity="0.5" stroke-width="1.6"/>
+      <rect x="44" y="176" width="376" height="236" rx="16" fill="url(#glassCard)" stroke="url(#glassRim)" stroke-width="1.2"/>
+      <text x="66" y="250" fill="#f8fafc" font-size="22" font-weight="800" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif">AirPilot · FreeMCP</text>
+      <text x="66" y="276" fill="#94a3b8" font-size="13" font-weight="500" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif">runs locally. zero proxy. Apache-2.0.</text>
+      <rect x="452" y="176" width="376" height="236" rx="16" fill="url(#glassCard)" stroke="url(#glassRim)" stroke-width="1.2"/>
+      <text x="474" y="250" fill="#f8fafc" font-size="22" font-weight="800" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif">Receipts, not claims.</text>
+      <text x="474" y="276" fill="#94a3b8" font-size="13" font-weight="500" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif">Merged PRs across 6 external repos.</text>
+      <rect x="860" y="176" width="376" height="236" rx="16" fill="url(#glassCard)" stroke="url(#glassRim)" stroke-width="1.2"/>
+      <text x="882" y="250" fill="#f8fafc" font-size="22" font-weight="800" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif">13 New Binary Codes</text>
+      <text x="882" y="276" fill="#94a3b8" font-size="13" font-weight="500" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif">Brouwer-verified. Explicit orbits.</text>
+    </g>
+
+    <!-- Bottom Unified Telemetry / Stats Bar -->
+    <rect x="44" y="440" width="1192" height="52" rx="14" fill="url(#cmdGlass)" stroke="url(#glassRim)" stroke-width="1"/>
+    <text x="72" y="471" fill="#f8fafc" font-size="14" font-weight="800" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif">Peter Adel</text>
+    <text x="160" y="471" fill="#64748b" font-size="13" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace">·</text>
+    <text x="178" y="471" fill="#94a3b8" font-size="12.5" font-weight="500" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace">AI Engineer · Open Source · Research</text>
+
+    <g font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="12.5" text-anchor="end">
+      <text x="1208" y="471" fill="#cbd5e1">
+        <tspan fill="#f8fafc" font-weight="700">1,715</tspan><tspan fill="#64748b"> commits   </tspan>
+        <tspan fill="#f8fafc" font-weight="700">208</tspan><tspan fill="#64748b"> PRs   </tspan>
+        <tspan fill="#f8fafc" font-weight="700">44</tspan><tspan fill="#64748b"> repos   </tspan>
+        <tspan fill="#f8fafc" font-weight="700">35</tspan><tspan fill="#64748b"> followers</tspan>
+      </text>
+    </g>
+
+    <!-- Subtle 22s progress bar along bottom edge -->
+    <rect x="44" y="490" width="0" height="2" rx="1" fill="#38bdf8" fill-opacity="0.8">
+      <animate attributeName="width" from="0" to="1192" dur="22s" begin="loop.begin" repeatCount="indefinite"/>
+    </rect>
   </g>
 
-  <!-- Crisp frosted outer border -->
-  <rect x="1" y="1" width="1278" height="410" rx="20" fill="none" stroke="url(#iceRim)" stroke-width="1.8"/>
+  <!-- Crisp outer border -->
+  <rect x="1" y="1" width="1278" height="518" rx="22" fill="none" stroke="url(#glassRim)" stroke-width="1.6"/>
 </svg>
