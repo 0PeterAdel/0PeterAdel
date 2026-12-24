@@ -103,7 +103,7 @@ I constructed 13 binary constant-weight codes that improve known lower bounds. T
 <p align="center"><sub>Last refreshed: 2026-12-20 15:14 UTC</sub></p>
 <!-- OPEN SOURCE CONTRIBUTIONS END -->
 
-## 🛠️ Tech stack
+## <img src="assets/tools.svg" width="24" height="24" align="absmiddle" alt="" /> Tech stack
 
 <table>
   <tr>
