@@ -1,247 +1,154 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="500" viewBox="0 0 1280 500" role="img" aria-labelledby="orbit-title orbit-desc">
-  <title id="orbit-title">Peter Adel — The Living Orbit Matrix</title>
-  <desc id="orbit-desc">Dark rock-and-ice geometric GitHub profile banner built around concentric cyclic orbits with 13 luminous nodes representing arXiv:2611.24958 constant-weight codes and clean hairline callouts for AirPilot, FreeMCP, Open Source, and Research.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="520" viewBox="0 0 1280 520" role="img" aria-labelledby="audit-title audit-desc">
+  <title id="audit-title">0PeterAdel — don't trust the claim. inspect the receipt.</title>
+  <desc id="audit-desc">A minimalist raw terminal audit session for @0PeterAdel verifying AirPilot, FreeMCP, Open Source PRs, and arXiv:2611.24958 with real receipts and zero decorative fluff.</desc>
   <defs>
-    <!-- Deep obsidian-slate rock-and-ice atmosphere -->
-    <radialGradient id="obsidianBg" cx="50%" cy="50%" r="78%">
-      <stop offset="0%" stop-color="#132238"/>
-      <stop offset="46%" stop-color="#0b1322"/>
-      <stop offset="100%" stop-color="#050911"/>
-    </radialGradient>
-
-    <!-- Soft ice nebula halo at orbit core -->
-    <radialGradient id="coreHalo" cx="50%" cy="50%" r="42%">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.18"/>
-      <stop offset="45%" stop-color="#0284c7" stop-opacity="0.06"/>
-      <stop offset="100%" stop-color="#0284c7" stop-opacity="0"/>
-    </radialGradient>
-
-    <!-- Crisp edge rim gradient -->
-    <linearGradient id="frameRim" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#e2e8f0" stop-opacity="0.28"/>
-      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.12"/>
-      <stop offset="100%" stop-color="#cbd5e1" stop-opacity="0.24"/>
-    </linearGradient>
-
-    <!-- Orbital ring stroke gradients -->
-    <linearGradient id="ringGradA" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#e0f2fe" stop-opacity="0.48"/>
-      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.14"/>
-      <stop offset="100%" stop-color="#bae6fd" stop-opacity="0.42"/>
-    </linearGradient>
-    <linearGradient id="ringGradB" x1="1" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#94a3b8" stop-opacity="0.34"/>
-      <stop offset="50%" stop-color="#7dd3fc" stop-opacity="0.18"/>
-      <stop offset="100%" stop-color="#cbd5e1" stop-opacity="0.28"/>
-    </linearGradient>
-
-    <clipPath id="bannerClip">
-      <rect x="0" y="0" width="1280" height="500" rx="20"/>
+    <clipPath id="winClip">
+      <rect x="0" y="0" width="1280" height="520" rx="14"/>
+    </clipPath>
+    <clipPath id="typeQ">
+      <rect x="92" y="72" width="0" height="28">
+        <animate attributeName="width" values="0;0;420;420;0" keyTimes="0;0.03;0.14;0.96;1" dur="28s" begin="loop.begin" repeatCount="indefinite"/>
+      </rect>
     </clipPath>
   </defs>
 
   <style>
-    @keyframes spinCW  { from { transform: rotate(0deg); }   to { transform: rotate(360deg); } }
-    @keyframes spinCCW { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
-    @keyframes pulseCore { 0%, 100% { opacity: 0.55; } 50% { opacity: 0.95; } }
-    .rot-slow  { transform-origin: 640px 250px; animation: spinCW  46s linear infinite; }
-    .rot-med   { transform-origin: 640px 250px; animation: spinCCW 32s linear infinite; }
-    .core-glow { animation: pulseCore 6s ease-in-out infinite; }
+    @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    .cursor { animation: blink 1s steps(1) infinite; }
+    .mono { font-family: ui-monospace, 'Cascadia Mono', 'SF Mono', 'JetBrains Mono', Consolas, Menlo, monospace; }
+    .static-view { display: none; }
     @media (prefers-reduced-motion: reduce) {
-      .rot-slow, .rot-med, .core-glow { animation: none !important; }
+      .cursor { animation: none !important; }
+      .anim-view { display: none !important; }
+      .static-view { display: inline !important; }
     }
   </style>
 
-  <g clip-path="url(#bannerClip)">
-    <!-- Background -->
-    <rect width="1280" height="500" fill="url(#obsidianBg)"/>
-    <rect class="core-glow" width="1280" height="500" fill="url(#coreHalo)"/>
+  <!-- Master 28s loop -->
+  <rect width="0" height="0">
+    <animate id="loop" attributeName="x" from="0" to="0" dur="28s" begin="0s;loop.end" restart="always"/>
+  </rect>
 
-    <!-- Subtle hairline crosshairs (celestial coordinate axes, no grid) -->
-    <line x1="640" y1="24" x2="640" y2="476" stroke="#cbd5e1" stroke-opacity="0.06" stroke-width="1"/>
-    <line x1="48" y1="250" x2="1232" y2="250" stroke="#cbd5e1" stroke-opacity="0.06" stroke-width="1"/>
+  <g clip-path="url(#winClip)" class="mono">
+    <!-- Pure flat obsidian surface: zero gradients, zero glow, zero grid -->
+    <rect width="1280" height="520" fill="#0d1117"/>
 
-    <!-- Minimal top-left / top-right metadata (floating directly on canvas, zero boxes) -->
-    <text x="52" y="46" fill="#7dd3fc" font-size="11.5" font-weight="700" letter-spacing="1.6" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace">@0PETERADEL</text>
-    <text x="1228" y="46" text-anchor="end" fill="#64748b" font-size="11" font-weight="600" letter-spacing="1.2" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace">CYCLIC ORBIT CERTIFICATE · 13 CODES</text>
+    <!-- Minimal top bar -->
+    <rect x="0" y="0" width="1280" height="40" fill="#161b22"/>
+    <line x1="0" y1="40" x2="1280" y2="40" stroke="#30363d" stroke-width="1"/>
+    <circle cx="24" cy="20" r="5" fill="#484f58"/>
+    <circle cx="42" cy="20" r="5" fill="#484f58"/>
+    <circle cx="60" cy="20" r="5" fill="#484f58"/>
+    <text x="640" y="25" text-anchor="middle" fill="#8b949e" font-size="12" font-weight="500">okal@arch — audit 0PeterAdel</text>
+    <text x="1252" y="25" text-anchor="end" fill="#6e7681" font-size="11">EXIT 0</text>
 
-    <!-- Concentric Cyclic Orbit Ellipses -->
-    <ellipse cx="640" cy="250" rx="127" ry="79"  fill="none" stroke="url(#ringGradA)" stroke-width="1.2"/>
-    <ellipse cx="640" cy="250" rx="234" ry="142" fill="none" stroke="url(#ringGradB)" stroke-width="1.1"/>
-    <ellipse cx="640" cy="250" rx="340" ry="200" fill="none" stroke="url(#ringGradA)" stroke-width="0.95" stroke-dasharray="4 7"/>
+    <!-- ANIMATED SESSION -->
+    <g class="anim-view">
+      <!-- Line 1: The Hook / Question -->
+      <text x="48" y="92" fill="#3fb950" font-size="16" font-weight="700">$</text>
+      <g clip-path="url(#typeQ)">
+        <text x="92" y="92" fill="#e6edf3" font-size="16" font-weight="600">audit --user 0PeterAdel --no-fluff</text>
+      </g>
+      <rect class="cursor" x="424" y="76" width="9" height="19" fill="#3fb950" opacity="0">
+        <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.15;0.18;1" dur="28s" begin="loop.begin" repeatCount="indefinite"/>
+      </rect>
 
-    <!-- Tilted secondary orbital planes for true 3D cyclic depth -->
-    <g transform="rotate(-11 640 250)">
-      <ellipse cx="640" cy="250" rx="292" ry="118" fill="none" stroke="#38bdf8" stroke-opacity="0.16" stroke-width="1"/>
-    </g>
-    <g transform="rotate(11 640 250)">
-      <ellipse cx="640" cy="250" rx="292" ry="118" fill="none" stroke="#e2e8f0" stroke-opacity="0.10" stroke-width="1"/>
-    </g>
-
-    <!-- Rotating sweep arcs (living motion) -->
-    <g class="rot-slow">
-      <path d="M 640 68 A 182 182 0 0 1 822 250" fill="none" stroke="#38bdf8" stroke-opacity="0.22" stroke-width="1.3" stroke-linecap="round"/>
-      <path d="M 640 432 A 182 182 0 0 1 458 250" fill="none" stroke="#bae6fd" stroke-opacity="0.16" stroke-width="1.1" stroke-linecap="round"/>
-    </g>
-    <g class="rot-med">
-      <circle cx="768" cy="250" r="2.2" fill="#e0f2fe" opacity="0.85"/>
-      <circle cx="512" cy="250" r="1.8" fill="#7dd3fc" opacity="0.7"/>
-    </g>
-
-    <!-- 13 Luminous Research Nodes (arXiv:2611.24958) -->
-    
-      <g>
-        <circle cx="640.0" cy="170.9" r="11.8" fill="#7dd3fc" opacity="0.10">
-          <animate attributeName="r" values="8.4;16.0;8.4" dur="4.6s" begin="0.00s" repeatCount="indefinite"/>
-          <animate attributeName="opacity" values="0.06;0.24;0.06" dur="4.6s" begin="0.00s" repeatCount="indefinite"/>
-        </circle>
-        <circle cx="640.0" cy="170.9" r="4.2" fill="#7dd3fc"/>
-        <circle cx="640.0" cy="170.9" r="1.8" fill="#f8fafc"/>
-      </g>
-      <g>
-        <circle cx="750.0" cy="289.6" r="11.8" fill="#7dd3fc" opacity="0.10">
-          <animate attributeName="r" values="8.4;16.0;8.4" dur="4.6s" begin="0.45s" repeatCount="indefinite"/>
-          <animate attributeName="opacity" values="0.06;0.24;0.06" dur="4.6s" begin="0.45s" repeatCount="indefinite"/>
-        </circle>
-        <circle cx="750.0" cy="289.6" r="4.2" fill="#7dd3fc"/>
-        <circle cx="750.0" cy="289.6" r="1.8" fill="#f8fafc"/>
-      </g>
-      <g>
-        <circle cx="530.0" cy="289.6" r="11.8" fill="#7dd3fc" opacity="0.10">
-          <animate attributeName="r" values="8.4;16.0;8.4" dur="4.6s" begin="0.90s" repeatCount="indefinite"/>
-          <animate attributeName="opacity" values="0.06;0.24;0.06" dur="4.6s" begin="0.90s" repeatCount="indefinite"/>
-        </circle>
-        <circle cx="530.0" cy="289.6" r="4.2" fill="#7dd3fc"/>
-        <circle cx="530.0" cy="289.6" r="1.8" fill="#f8fafc"/>
-      </g>
-      <g>
-        <circle cx="813.8" cy="154.8" r="10.1" fill="#38bdf8" opacity="0.10">
-          <animate attributeName="r" values="7.2;13.7;7.2" dur="4.6s" begin="1.35s" repeatCount="indefinite"/>
-          <animate attributeName="opacity" values="0.06;0.24;0.06" dur="4.6s" begin="1.35s" repeatCount="indefinite"/>
-        </circle>
-        <circle cx="813.8" cy="154.8" r="3.6" fill="#38bdf8"/>
-        <circle cx="813.8" cy="154.8" r="1.5" fill="#f8fafc"/>
-      </g>
-      <g>
-        <circle cx="813.8" cy="345.2" r="10.1" fill="#38bdf8" opacity="0.10">
-          <animate attributeName="r" values="7.2;13.7;7.2" dur="4.6s" begin="1.80s" repeatCount="indefinite"/>
-          <animate attributeName="opacity" values="0.06;0.24;0.06" dur="4.6s" begin="1.80s" repeatCount="indefinite"/>
-        </circle>
-        <circle cx="813.8" cy="345.2" r="3.6" fill="#38bdf8"/>
-        <circle cx="813.8" cy="345.2" r="1.5" fill="#f8fafc"/>
-      </g>
-      <g>
-        <circle cx="466.2" cy="345.2" r="10.1" fill="#38bdf8" opacity="0.10">
-          <animate attributeName="r" values="7.2;13.7;7.2" dur="4.6s" begin="2.25s" repeatCount="indefinite"/>
-          <animate attributeName="opacity" values="0.06;0.24;0.06" dur="4.6s" begin="2.25s" repeatCount="indefinite"/>
-        </circle>
-        <circle cx="466.2" cy="345.2" r="3.6" fill="#38bdf8"/>
-        <circle cx="466.2" cy="345.2" r="1.5" fill="#f8fafc"/>
-      </g>
-      <g>
-        <circle cx="466.2" cy="154.8" r="10.1" fill="#38bdf8" opacity="0.10">
-          <animate attributeName="r" values="7.2;13.7;7.2" dur="4.6s" begin="2.70s" repeatCount="indefinite"/>
-          <animate attributeName="opacity" values="0.06;0.24;0.06" dur="4.6s" begin="2.70s" repeatCount="indefinite"/>
-        </circle>
-        <circle cx="466.2" cy="154.8" r="3.6" fill="#38bdf8"/>
-        <circle cx="466.2" cy="154.8" r="1.5" fill="#f8fafc"/>
-      </g>
-      <g>
-        <circle cx="963.4" cy="188.0" r="9.0" fill="#bae6fd" opacity="0.10">
-          <animate attributeName="r" values="6.4;12.2;6.4" dur="4.6s" begin="3.15s" repeatCount="indefinite"/>
-          <animate attributeName="opacity" values="0.06;0.24;0.06" dur="4.6s" begin="3.15s" repeatCount="indefinite"/>
-        </circle>
-        <circle cx="963.4" cy="188.0" r="3.2" fill="#bae6fd"/>
-        <circle cx="963.4" cy="188.0" r="1.3" fill="#f8fafc"/>
-      </g>
-      <g>
-        <circle cx="963.4" cy="312.0" r="9.0" fill="#bae6fd" opacity="0.10">
-          <animate attributeName="r" values="6.4;12.2;6.4" dur="4.6s" begin="3.60s" repeatCount="indefinite"/>
-          <animate attributeName="opacity" values="0.06;0.24;0.06" dur="4.6s" begin="3.60s" repeatCount="indefinite"/>
-        </circle>
-        <circle cx="963.4" cy="312.0" r="3.2" fill="#bae6fd"/>
-        <circle cx="963.4" cy="312.0" r="1.3" fill="#f8fafc"/>
-      </g>
-      <g>
-        <circle cx="663.7" cy="450.1" r="9.0" fill="#bae6fd" opacity="0.10">
-          <animate attributeName="r" values="6.4;12.2;6.4" dur="4.6s" begin="4.05s" repeatCount="indefinite"/>
-          <animate attributeName="opacity" values="0.06;0.24;0.06" dur="4.6s" begin="4.05s" repeatCount="indefinite"/>
-        </circle>
-        <circle cx="663.7" cy="450.1" r="3.2" fill="#bae6fd"/>
-        <circle cx="663.7" cy="450.1" r="1.3" fill="#f8fafc"/>
-      </g>
-      <g>
-        <circle cx="316.6" cy="312.0" r="9.0" fill="#bae6fd" opacity="0.10">
-          <animate attributeName="r" values="6.4;12.2;6.4" dur="4.6s" begin="4.50s" repeatCount="indefinite"/>
-          <animate attributeName="opacity" values="0.06;0.24;0.06" dur="4.6s" begin="4.50s" repeatCount="indefinite"/>
-        </circle>
-        <circle cx="316.6" cy="312.0" r="3.2" fill="#bae6fd"/>
-        <circle cx="316.6" cy="312.0" r="1.3" fill="#f8fafc"/>
-      </g>
-      <g>
-        <circle cx="316.6" cy="188.0" r="9.0" fill="#bae6fd" opacity="0.10">
-          <animate attributeName="r" values="6.4;12.2;6.4" dur="4.6s" begin="4.95s" repeatCount="indefinite"/>
-          <animate attributeName="opacity" values="0.06;0.24;0.06" dur="4.6s" begin="4.95s" repeatCount="indefinite"/>
-        </circle>
-        <circle cx="316.6" cy="188.0" r="3.2" fill="#bae6fd"/>
-        <circle cx="316.6" cy="188.0" r="1.3" fill="#f8fafc"/>
-      </g>
-      <g>
-        <circle cx="616.3" cy="49.9" r="9.0" fill="#bae6fd" opacity="0.10">
-          <animate attributeName="r" values="6.4;12.2;6.4" dur="4.6s" begin="5.40s" repeatCount="indefinite"/>
-          <animate attributeName="opacity" values="0.06;0.24;0.06" dur="4.6s" begin="5.40s" repeatCount="indefinite"/>
-        </circle>
-        <circle cx="616.3" cy="49.9" r="3.2" fill="#bae6fd"/>
-        <circle cx="616.3" cy="49.9" r="1.3" fill="#f8fafc"/>
+      <!-- Line 2: Human voice reply -->
+      <g opacity="0">
+        <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.15;0.18;0.96;1" dur="28s" begin="loop.begin" repeatCount="indefinite"/>
+        <text x="48" y="132" fill="#8b949e" font-size="14">skipping the bio. checking what actually runs.</text>
       </g>
 
-    <!-- Center Typography (pure typographic anchor in the orbit core) -->
-    <text x="640" y="242" text-anchor="middle" fill="#f8fafc" font-size="38" font-weight="800" letter-spacing="-1.2" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif">Peter Adel</text>
-    <text x="640" y="269" text-anchor="middle" fill="#94a3b8" font-size="11.5" font-weight="600" letter-spacing="2.6" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace">AI · OPEN SOURCE · RESEARCH</text>
+      <!-- Divider -->
+      <line x1="48" y1="156" x2="1232" y2="156" stroke="#21262d" stroke-width="1" opacity="0">
+        <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.18;0.20;0.96;1" dur="28s" begin="loop.begin" repeatCount="indefinite"/>
+      </line>
 
-    <!-- 4 Clean Hairline Callouts (NO cards, NO rectangles) -->
-    <!-- Callout 1: Top-Left -> AirPilot -->
-    <g font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace">
-      <polyline points="466.2,154.8 340,126 52,126" fill="none" stroke="#38bdf8" stroke-opacity="0.48" stroke-width="1"/>
-      <circle cx="466.2" cy="154.8" r="6.5" fill="none" stroke="#38bdf8" stroke-opacity="0.65" stroke-width="1"/>
-      <text x="52" y="116" fill="#f8fafc" font-size="16" font-weight="700" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif">AirPilot</text>
-      <text x="52" y="144" fill="#94a3b8" font-size="11.5">Android voice &amp; vision agent</text>
-      <text x="52" y="162" fill="#7dd3fc" font-size="10.5">runs locally · zero proxy</text>
+      <!-- Check 1: AirPilot -->
+      <g opacity="0">
+        <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.22;0.26;0.96;1" dur="28s" begin="loop.begin" repeatCount="indefinite"/>
+        <text x="48" y="198" fill="#6e7681" font-size="13">[01/04]</text>
+        <text x="128" y="198" fill="#e6edf3" font-size="15" font-weight="700">AirPilot</text>
+        <text x="290" y="198" fill="#8b949e" font-size="14">~750 KB APK. runs on your keys. zero proxy.</text>
+        <text x="1232" y="198" text-anchor="end" fill="#3fb950" font-size="13" font-weight="700">PASS</text>
+      </g>
+
+      <!-- Check 2: FreeMCP -->
+      <g opacity="0">
+        <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.34;0.38;0.96;1" dur="28s" begin="loop.begin" repeatCount="indefinite"/>
+        <text x="48" y="242" fill="#6e7681" font-size="13">[02/04]</text>
+        <text x="128" y="242" fill="#e6edf3" font-size="15" font-weight="700">FreeMCP</text>
+        <text x="290" y="242" fill="#8b949e" font-size="14">AI wants a shell? wait for approval. Apache-2.0.</text>
+        <text x="1232" y="242" text-anchor="end" fill="#3fb950" font-size="13" font-weight="700">PASS</text>
+      </g>
+
+      <!-- Check 3: Open Source -->
+      <g opacity="0">
+        <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.46;0.50;0.96;1" dur="28s" begin="loop.begin" repeatCount="indefinite"/>
+        <text x="48" y="286" fill="#6e7681" font-size="13">[03/04]</text>
+        <text x="128" y="286" fill="#e6edf3" font-size="15" font-weight="700">upstream</text>
+        <text x="290" y="286" fill="#8b949e" font-size="14">16 merged PRs · mozilla-ai/any-llm #1631 · huggingface_hub #5338</text>
+        <text x="1232" y="286" text-anchor="end" fill="#3fb950" font-size="13" font-weight="700">PASS</text>
+      </g>
+
+      <!-- Check 4: Research (the shocking number) -->
+      <g opacity="0">
+        <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.58;0.62;0.96;1" dur="28s" begin="loop.begin" repeatCount="indefinite"/>
+        <text x="48" y="330" fill="#6e7681" font-size="13">[04/04]</text>
+        <text x="128" y="330" fill="#e6edf3" font-size="15" font-weight="700">arXiv:2611</text>
+        <text x="290" y="330" fill="#79c0ff" font-size="14" font-weight="600">408,729 codewords. 13 new codes. credited in Brouwer's tables.</text>
+        <text x="1232" y="330" text-anchor="end" fill="#3fb950" font-size="13" font-weight="700">VERIFIED</text>
+      </g>
+
+      <!-- Divider 2 -->
+      <line x1="48" y1="364" x2="1232" y2="364" stroke="#21262d" stroke-width="1" opacity="0">
+        <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.66;0.70;0.96;1" dur="28s" begin="loop.begin" repeatCount="indefinite"/>
+      </line>
+
+      <!-- Verdict block (the punchline) -->
+      <g opacity="0">
+        <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.70;0.74;0.96;1" dur="28s" begin="loop.begin" repeatCount="indefinite"/>
+        <text x="48" y="408" fill="#e6edf3" font-size="22" font-weight="700">looks right != runs.  count the receipts.</text>
+        <text x="48" y="440" fill="#8b949e" font-size="13.5">Peter Adel  ·  Egypt  ·  1,715 commits  ·  208 merged PRs  ·  44 repos  ·  35 followers</text>
+      </g>
     </g>
 
-    <!-- Callout 2: Bottom-Left -> FreeMCP -->
-    <g font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace">
-      <polyline points="466.2,345.2 340,374 52,374" fill="none" stroke="#cbd5e1" stroke-opacity="0.38" stroke-width="1"/>
-      <circle cx="466.2" cy="345.2" r="6.5" fill="none" stroke="#cbd5e1" stroke-opacity="0.55" stroke-width="1"/>
-      <text x="52" y="364" fill="#f8fafc" font-size="16" font-weight="700" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif">FreeMCP</text>
-      <text x="52" y="392" fill="#94a3b8" font-size="11.5">Self-hosted device-to-MCP bridge</text>
-      <text x="52" y="410" fill="#cbd5e1" font-size="10.5">Apache-2.0 · gated access</text>
+    <!-- STATIC FALLBACK (complete readable poster for prefers-reduced-motion) -->
+    <g class="static-view">
+      <text x="48" y="92" fill="#3fb950" font-size="16" font-weight="700">$</text>
+      <text x="92" y="92" fill="#e6edf3" font-size="16" font-weight="600">audit --user 0PeterAdel --no-fluff</text>
+      <text x="48" y="132" fill="#8b949e" font-size="14">skipping the bio. checking what actually runs.</text>
+      <line x1="48" y1="156" x2="1232" y2="156" stroke="#21262d" stroke-width="1"/>
+      <text x="48" y="198" fill="#6e7681" font-size="13">[01/04]</text>
+      <text x="128" y="198" fill="#e6edf3" font-size="15" font-weight="700">AirPilot</text>
+      <text x="290" y="198" fill="#8b949e" font-size="14">~750 KB APK. runs on your keys. zero proxy.</text>
+      <text x="1232" y="198" text-anchor="end" fill="#3fb950" font-size="13" font-weight="700">PASS</text>
+      <text x="48" y="242" fill="#6e7681" font-size="13">[02/04]</text>
+      <text x="128" y="242" fill="#e6edf3" font-size="15" font-weight="700">FreeMCP</text>
+      <text x="290" y="242" fill="#8b949e" font-size="14">AI wants a shell? wait for approval. Apache-2.0.</text>
+      <text x="1232" y="242" text-anchor="end" fill="#3fb950" font-size="13" font-weight="700">PASS</text>
+      <text x="48" y="286" fill="#6e7681" font-size="13">[03/04]</text>
+      <text x="128" y="286" fill="#e6edf3" font-size="15" font-weight="700">upstream</text>
+      <text x="290" y="286" fill="#8b949e" font-size="14">16 merged PRs · mozilla-ai/any-llm #1631 · huggingface_hub #5338</text>
+      <text x="1232" y="286" text-anchor="end" fill="#3fb950" font-size="13" font-weight="700">PASS</text>
+      <text x="48" y="330" fill="#6e7681" font-size="13">[04/04]</text>
+      <text x="128" y="330" fill="#e6edf3" font-size="15" font-weight="700">arXiv:2611</text>
+      <text x="290" y="330" fill="#79c0ff" font-size="14" font-weight="600">408,729 codewords. 13 new codes. credited in Brouwer's tables.</text>
+      <text x="1232" y="330" text-anchor="end" fill="#3fb950" font-size="13" font-weight="700">VERIFIED</text>
+      <line x1="48" y1="364" x2="1232" y2="364" stroke="#21262d" stroke-width="1"/>
+      <text x="48" y="408" fill="#e6edf3" font-size="22" font-weight="700">looks right != runs.  count the receipts.</text>
+      <text x="48" y="440" fill="#8b949e" font-size="13.5">Peter Adel  ·  Egypt  ·  1,715 commits  ·  208 merged PRs  ·  44 repos  ·  35 followers</text>
     </g>
 
-    <!-- Callout 3: Top-Right -> OSS -->
-    <g font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace">
-      <polyline points="813.8,154.8 940,126 1228,126" fill="none" stroke="#6ee7b7" stroke-opacity="0.48" stroke-width="1"/>
-      <circle cx="813.8" cy="154.8" r="6.5" fill="none" stroke="#6ee7b7" stroke-opacity="0.65" stroke-width="1"/>
-      <text x="1228" y="116" text-anchor="end" fill="#f8fafc" font-size="16" font-weight="700" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif">Open Source</text>
-      <text x="1228" y="144" text-anchor="end" fill="#94a3b8" font-size="11.5">16 merged PRs · 6 external repos</text>
-      <text x="1228" y="162" text-anchor="end" fill="#6ee7b7" font-size="10.5">any-llm · huggingface_hub · CrossTL</text>
-    </g>
-
-    <!-- Callout 4: Bottom-Right -> arXiv -->
-    <g font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace">
-      <polyline points="813.8,345.2 940,374 1228,374" fill="none" stroke="#7dd3fc" stroke-opacity="0.52" stroke-width="1"/>
-      <circle cx="813.8" cy="345.2" r="6.5" fill="none" stroke="#7dd3fc" stroke-opacity="0.7" stroke-width="1"/>
-      <text x="1228" y="364" text-anchor="end" fill="#f8fafc" font-size="16" font-weight="700" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif">arXiv:2611.24958</text>
-      <text x="1228" y="392" text-anchor="end" fill="#94a3b8" font-size="11.5">408,729 codewords · 11,386 orbits</text>
-      <text x="1228" y="410" text-anchor="end" fill="#7dd3fc" font-size="10.5">13 codes · credited in Brouwer’s tables</text>
-    </g>
-
-    <!-- Bare floating telemetry line at bottom (zero container) -->
-    <text x="640" y="468" text-anchor="middle" fill="#64748b" font-size="11.5" font-weight="500" letter-spacing="1.4" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace">
-      <tspan fill="#e2e8f0" font-weight="700">1,715</tspan> COMMITS   ·   <tspan fill="#e2e8f0" font-weight="700">208</tspan> MERGED PRS   ·   <tspan fill="#e2e8f0" font-weight="700">44</tspan> PUBLIC REPOS   ·   <tspan fill="#e2e8f0" font-weight="700">35</tspan> FOLLOWERS
-    </text>
+    <!-- Bottom status line -->
+    <rect x="0" y="476" width="1280" height="44" fill="#161b22"/>
+    <line x1="0" y1="476" x2="1280" y2="476" stroke="#30363d" stroke-width="1"/>
+    <text x="48" y="503" fill="#8b949e" font-size="12">status: <tspan fill="#3fb950" font-weight="700">all checks passed</tspan></text>
+    <text x="1232" y="503" text-anchor="end" fill="#6e7681" font-size="12">re-run in 28s</text>
+    <rect x="0" y="475" width="0" height="2" fill="#3fb950">
+      <animate attributeName="width" from="0" to="1280" dur="28s" begin="loop.begin" repeatCount="indefinite"/>
+    </rect>
   </g>
 
-  <!-- Hairline outer edge -->
-  <rect x="0.75" y="0.75" width="1278.5" height="498.5" rx="20" fill="none" stroke="url(#frameRim)" stroke-width="1.2"/>
+  <rect x="0.5" y="0.5" width="1279" height="519" rx="14" fill="none" stroke="#30363d" stroke-width="1"/>
 </svg>
