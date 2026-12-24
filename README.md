@@ -13,7 +13,7 @@
   <a href="https://x.com/0peter_adel">X</a>
 </p>
 
-## <img src="assets/rocket.svg" width="22" height="22" align="absmiddle" alt="" /> Featured projects
+## <img src="assets/rocket.svg" width="28" height="28" align="absmiddle" alt="" /> Featured projects
 
 **[AirPilot](https://github.com/0PeterAdel/airpilot)** · <sub>Kotlin · Gemini Live · Android · Apache-2.0</sub><br />
 Open-source, free-first Android voice & vision AI agent (~750 KB APK). Control apps using your own keys via Gemini Live, OpenRouter OAuth PKCE or Ollama — no proxy server, no subscription. [Website](https://0peteradel.github.io/airpilot/)
@@ -34,7 +34,7 @@ Upload a dataset, preview its contents and explore patterns with interactive cha
 Configure and run LoRA fine-tuning for DeepSeek-R1-Distill-Qwen-14B on cybersecurity tasks.
 
 <!-- RESEARCH PUBLICATIONS START -->
-## 📚 Research
+## <img src="assets/books.svg" width="26" height="26" align="absmiddle" alt="" /> Research
 
 **[Thirteen Improved Binary Constant-Weight Codes with Explicit Cyclic Orbit Certificates](https://arxiv.org/abs/2611.24958)**<br />
 Peter Rafat Adel Iskandar · Preprint, 2026
