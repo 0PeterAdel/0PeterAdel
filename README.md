@@ -27,8 +27,8 @@ Control music on Omarchy from a desktop overlay that adapts its colors to the cu
 **[AI Firewall](https://github.com/0PeterAdel/AI_Firewall)** · <sub>scikit-learn · MLflow · FastAPI</sub><br />
 Compare prompt injection classifiers, track experiments and try the selected model in a web interface that shows the predicted probability.
 
-**[Data-Verse](https://github.com/0PeterAdel/Data-Verse-UI)** · <sub>TypeScript · React · D3</sub><br />
-Upload a dataset, preview its contents and explore patterns with interactive charts.
+**[ShiftCore Mission Control](https://github.com/Shift-Core/ShiftCore-Mission-Control)** · <sub>JavaScript · MIT</sub><br />
+Tracking projects, dashboard, sprints, tasks, blockers, delivery KPIs, and deterministic weekly summaries. [Docs](https://platform.shiftcore.workers.dev/docs/mission-control)
 
 **[CyberBrain](https://github.com/0PeterAdel/CyberBrain_Model)** · <sub>PyTorch · Unsloth · LoRA</sub><br />
 Configure and run LoRA fine-tuning for DeepSeek-R1-Distill-Qwen-14B on cybersecurity tasks.
