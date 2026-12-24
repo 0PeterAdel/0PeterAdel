@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="412" viewBox="0 0 1280 412" role="img" aria-labelledby="hero-title hero-desc">
   <title id="hero-title">Peter Adel — AI Engineer · Open Source · Research</title>
-  <desc id="hero-desc">Frosted winter ice-crystal glassmorphic GitHub profile banner with a 24-second choreographed evidence verification pipeline for @0PeterAdel.</desc>
+  <desc id="hero-desc">Frosted winter ice-crystal glassmorphic GitHub profile banner with a choreographed 24-second SVG session: typing command, 3 branching glass tracks for Agents, OSS, and Research, and verified lock-in for @0PeterAdel.</desc>
   <defs>
     <!-- Cool winter silver-slate sky with bright frosty center clearing -->
     <radialGradient id="frostSky" cx="56%" cy="46%" r="72%">
@@ -42,6 +42,12 @@
       <stop offset="100%" stop-color="#e2ebf2" stop-opacity="0.66"/>
     </linearGradient>
 
+    <!-- Inner glass lane fill -->
+    <linearGradient id="laneFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#eef4f9" stop-opacity="0.48"/>
+    </linearGradient>
+
     <!-- Crisp ice-white glass edge rim -->
     <linearGradient id="iceRim" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#ffffff" stop-opacity="0.96"/>
@@ -57,26 +63,18 @@
       <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
     </linearGradient>
 
-    <!-- Lane glass fill -->
-    <linearGradient id="laneGlass" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.72"/>
-      <stop offset="100%" stop-color="#e8f0f6" stop-opacity="0.50"/>
-    </linearGradient>
-
     <filter id="cardShadow" x="-10%" y="-10%" width="124%" height="130%">
       <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#334155" flood-opacity="0.16"/>
     </filter>
     <clipPath id="cardClip">
       <rect x="1" y="1" width="1278" height="410" rx="20"/>
     </clipPath>
-
-    <!-- Animated typing clipPath for command line -->
+    <!-- Animated clipPath for typing effect (0s to 3.4s) -->
     <clipPath id="typeClip">
-      <rect x="854" y="108" width="0" height="24">
-        <animate attributeName="width" values="0;0;220;220;0" keyTimes="0;0.02;0.16;0.96;1" dur="24s" begin="loop.begin" repeatCount="indefinite"/>
+      <rect x="852" y="109" width="0" height="24">
+        <animate attributeName="width" values="0;0;228;228" keyTimes="0;0.03;0.15;1" dur="24s" begin="loop.begin" repeatCount="indefinite"/>
       </rect>
     </clipPath>
-
     <radialGradient id="edgeFrostMaskGrad" cx="56%" cy="46%" r="58%">
       <stop offset="0%" stop-color="#555555"/>
       <stop offset="52%" stop-color="#b8b8b8"/>
@@ -140,15 +138,15 @@
       <rect x="66" y="282" width="708" height="82" rx="13" fill="none" stroke="#ffffff" stroke-opacity="0.52" stroke-width="0.8"/>
     </g>
 
-    <!-- Synchronized highlight pills linked to the 24s choreography -->
+    <!-- Subtle highlight pills linked to the verified lock-in -->
     <rect x="72" y="288" width="162" height="70" rx="10" fill="#0369a1" fill-opacity="0">
-      <animate attributeName="fill-opacity" values="0;0;0.10;0.10;0;0" keyTimes="0;0.54;0.58;0.74;0.78;1" dur="24s" begin="loop.begin" repeatCount="indefinite"/>
+      <animate attributeName="fill-opacity" values="0;0;0.08;0.08;0" keyTimes="0;0.68;0.74;0.94;1" dur="24s" begin="loop.begin" repeatCount="indefinite"/>
     </rect>
     <rect x="250" y="288" width="162" height="70" rx="10" fill="#0369a1" fill-opacity="0">
-      <animate attributeName="fill-opacity" values="0;0;0.10;0.10;0;0" keyTimes="0;0.41;0.45;0.58;0.62;1" dur="24s" begin="loop.begin" repeatCount="indefinite"/>
+      <animate attributeName="fill-opacity" values="0;0;0.08;0.08;0" keyTimes="0;0.42;0.48;0.94;1" dur="24s" begin="loop.begin" repeatCount="indefinite"/>
     </rect>
     <rect x="428" y="288" width="162" height="70" rx="10" fill="#0369a1" fill-opacity="0">
-      <animate attributeName="fill-opacity" values="0;0;0.10;0.10;0;0" keyTimes="0;0.31;0.35;0.45;0.49;1" dur="24s" begin="loop.begin" repeatCount="indefinite"/>
+      <animate attributeName="fill-opacity" values="0;0;0.08;0.08;0" keyTimes="0;0.34;0.40;0.94;1" dur="24s" begin="loop.begin" repeatCount="indefinite"/>
     </rect>
 
     <!-- Stat 1: Contributions -->
@@ -182,7 +180,7 @@
       <text x="620" y="348" fill="#0f172a" font-size="28" font-weight="800" letter-spacing="-0.6" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif">35</text>
     </g>
 
-    <!-- Right column: Choreographed Frosted Glass Evidence Pipeline -->
+    <!-- Right column: Choreographed Frosted Glass Evidence Pipeline Card -->
     <g class="term-card" filter="url(#cardShadow)">
       <rect x="816" y="54" width="400" height="312" rx="16" fill="url(#frostedCard)" stroke="url(#iceRim)" stroke-width="1.6"/>
       <rect x="818" y="56" width="396" height="308" rx="14" fill="none" stroke="#ffffff" stroke-opacity="0.54" stroke-width="0.8"/>
@@ -191,106 +189,146 @@
       <circle cx="840" cy="76" r="4.2" fill="#64748b" fill-opacity="0.48"/>
       <circle cx="856" cy="76" r="4.2" fill="#64748b" fill-opacity="0.34"/>
       <circle cx="872" cy="76" r="4.2" fill="#64748b" fill-opacity="0.22"/>
-      <text x="1016" y="80" text-anchor="middle" fill="#475569" font-size="11.5" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace">evidence.session</text>
+      <text x="1016" y="80" text-anchor="middle" fill="#475569" font-size="11.5" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace">okal-verify.session</text>
       <text x="1194" y="80" text-anchor="end" fill="#0369a1" font-size="10.5" font-weight="700" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace">LIVE</text>
       <line x1="816" y1="98" x2="1216" y2="98" stroke="#ffffff" stroke-opacity="0.72" stroke-width="1"/>
 
-      <!-- Animated Choreography View -->
+      <!-- ANIMATED CHOREOGRAPHY VIEW (24s loop) -->
       <g class="anim-view" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace">
-        <!-- Step 1: Typing command prompt (0s - 4s) -->
-        <text x="840" y="125" fill="#0f172a" font-size="12.5" font-weight="700">$</text>
+        <!-- Step 1: Typing command (0s - 3.6s) -->
+        <text x="838" y="125" fill="#0f172a" font-size="12.5" font-weight="700">&gt;</text>
         <g clip-path="url(#typeClip)">
-          <text x="854" y="125" fill="#0f172a" font-size="12.5" font-weight="600">okal verify @0PeterAdel</text>
+          <text x="854" y="125" fill="#0f172a" font-size="12.5" font-weight="700">okal verify @0PeterAdel</text>
         </g>
-
-        <!-- Forking node pulse -->
-        <circle cx="846" cy="144" r="3" fill="#0369a1" opacity="0">
-          <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.15;0.18;0.96;1" dur="24s" begin="loop.begin" repeatCount="indefinite"/>
+        <!-- Origin dot pulses once typed -->
+        <circle cx="1016" cy="142" r="3" fill="#0369a1" opacity="0">
+          <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.15;0.17;1" dur="24s" begin="loop.begin" repeatCount="indefinite"/>
         </circle>
 
-        <!-- Step 2: 3 branching connector paths via stroke-dashoffset (4s - 8s) -->
-        <!-- Vertical spine -->
-        <path d="M846 144 L846 280" fill="none" stroke="#0369a1" stroke-opacity="0.55" stroke-width="1.6" stroke-dasharray="140" stroke-dashoffset="140">
-          <animate attributeName="stroke-dashoffset" values="140;140;0;0;140" keyTimes="0;0.16;0.29;0.95;1" dur="24s" begin="loop.begin" repeatCount="indefinite"/>
-        </path>
-        <!-- Branch 1 -> Agents -->
-        <path d="M846 176 L864 176" fill="none" stroke="#0369a1" stroke-opacity="0.7" stroke-width="1.6" stroke-dasharray="22" stroke-dashoffset="22">
-          <animate attributeName="stroke-dashoffset" values="22;22;0;0;22" keyTimes="0;0.19;0.25;0.95;1" dur="24s" begin="loop.begin" repeatCount="indefinite"/>
-        </path>
-        <!-- Branch 2 -> OSS -->
-        <path d="M846 228 L864 228" fill="none" stroke="#0369a1" stroke-opacity="0.7" stroke-width="1.6" stroke-dasharray="22" stroke-dashoffset="22">
-          <animate attributeName="stroke-dashoffset" values="22;22;0;0;22" keyTimes="0;0.23;0.29;0.95;1" dur="24s" begin="loop.begin" repeatCount="indefinite"/>
-        </path>
-        <!-- Branch 3 -> Research -->
-        <path d="M846 280 L864 280" fill="none" stroke="#0369a1" stroke-opacity="0.7" stroke-width="1.6" stroke-dasharray="22" stroke-dashoffset="22">
-          <animate attributeName="stroke-dashoffset" values="22;22;0;0;22" keyTimes="0;0.27;0.33;0.95;1" dur="24s" begin="loop.begin" repeatCount="indefinite"/>
-        </path>
-
-        <!-- Step 3: 3 Glassmorphic Lanes (Agents, OSS, Research) -->
-        <!-- Lane 1: AGENTS (appears ~6.5s, stays through poster state) -->
-        <g opacity="0">
-          <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.25;0.31;0.95;1" dur="24s" begin="loop.begin" repeatCount="indefinite"/>
-          <rect x="866" y="152" width="326" height="44" rx="10" fill="url(#laneGlass)" stroke="#ffffff" stroke-opacity="0.9" stroke-width="1.1"/>
-          <text x="880" y="170" fill="#0369a1" font-size="10" font-weight="700" letter-spacing="0.8">01 · AGENTS</text>
-          <text x="1178" y="170" text-anchor="end" fill="#0f172a" font-size="11" font-weight="700">AirPilot · FreeMCP</text>
-          <text x="880" y="187" fill="#334155" font-size="10.8" font-weight="500">runs locally. zero proxy.</text>
+        <!-- Step 2: 3 Branching SVG paths drawn via stroke-dashoffset (3.6s - 6.8s) -->
+        <g fill="none" stroke="#0369a1" stroke-width="1.6" stroke-opacity="0.68" stroke-linecap="round">
+          <!-- Center trunk to Research (middle) -->
+          <path d="M1016 142 L1016 178" stroke-dasharray="36" stroke-dashoffset="36">
+            <animate attributeName="stroke-dashoffset" values="36;36;0;0" keyTimes="0;0.16;0.24;1" dur="24s" begin="loop.begin" repeatCount="indefinite"/>
+          </path>
+          <!-- Left branch to Agents -->
+          <path d="M1016 142 C1016 160, 896 154, 896 178" stroke-dasharray="145" stroke-dashoffset="145">
+            <animate attributeName="stroke-dashoffset" values="145;145;0;0" keyTimes="0;0.17;0.27;1" dur="24s" begin="loop.begin" repeatCount="indefinite"/>
+          </path>
+          <!-- Right branch to OSS -->
+          <path d="M1016 142 C1016 160, 1136 154, 1136 178" stroke-dasharray="145" stroke-dashoffset="145">
+            <animate attributeName="stroke-dashoffset" values="145;145;0;0" keyTimes="0;0.18;0.28;1" dur="24s" begin="loop.begin" repeatCount="indefinite"/>
+          </path>
         </g>
 
-        <!-- Lane 2: OSS (appears ~9s, stays through poster state) -->
+        <!-- Step 3: 3 Glass Lane Cards settle side-by-side (6.2s - 15s) -->
+        <!-- Lane 1: AGENTS -->
         <g opacity="0">
-          <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.36;0.42;0.95;1" dur="24s" begin="loop.begin" repeatCount="indefinite"/>
-          <rect x="866" y="204" width="326" height="44" rx="10" fill="url(#laneGlass)" stroke="#ffffff" stroke-opacity="0.9" stroke-width="1.1"/>
-          <text x="880" y="222" fill="#0369a1" font-size="10" font-weight="700" letter-spacing="0.8">02 · OSS</text>
-          <text x="1178" y="222" text-anchor="end" fill="#0f172a" font-size="11" font-weight="700">16 PRs · 6 repos</text>
-          <text x="880" y="239" fill="#334155" font-size="10.8" font-weight="500">receipts linked. CI green.</text>
+          <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.25;0.31;1" dur="24s" begin="loop.begin" repeatCount="indefinite"/>
+          <rect x="838" y="178" width="112" height="106" rx="10" fill="url(#laneFill)" stroke="#ffffff" stroke-opacity="0.9" stroke-width="1.2"/>
+          <text x="849" y="198" fill="#0369a1" font-size="10.5" font-weight="700" letter-spacing="0.5">AGENTS</text>
+          <line x1="849" y1="205" x2="939" y2="205" stroke="#cbd5e1" stroke-width="0.9"/>
+          <text x="849" y="224" fill="#0f172a" font-size="11" font-weight="700">AirPilot</text>
+          <text x="849" y="241" fill="#0f172a" font-size="11" font-weight="700">FreeMCP</text>
+          <text x="849" y="261" fill="#475569" font-size="9.5">runs locally.</text>
+          <text x="849" y="274" fill="#475569" font-size="9.5">zero proxy.</text>
         </g>
 
-        <!-- Lane 3: RESEARCH (appears ~11.5s, stays through poster state) -->
+        <!-- Lane 2: OSS -->
         <g opacity="0">
-          <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.47;0.53;0.95;1" dur="24s" begin="loop.begin" repeatCount="indefinite"/>
-          <rect x="866" y="256" width="326" height="44" rx="10" fill="url(#laneGlass)" stroke="#ffffff" stroke-opacity="0.9" stroke-width="1.1"/>
-          <text x="880" y="274" fill="#0369a1" font-size="10" font-weight="700" letter-spacing="0.8">03 · RESEARCH</text>
-          <text x="1178" y="274" text-anchor="end" fill="#0f172a" font-size="11" font-weight="700">arXiv:2611.24958</text>
-          <text x="880" y="291" fill="#334155" font-size="10.8" font-weight="500">13 new codes · Brouwer-verified.</text>
+          <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.34;0.40;1" dur="24s" begin="loop.begin" repeatCount="indefinite"/>
+          <rect x="960" y="178" width="112" height="106" rx="10" fill="url(#laneFill)" stroke="#ffffff" stroke-opacity="0.9" stroke-width="1.2"/>
+          <text x="971" y="198" fill="#0369a1" font-size="10.5" font-weight="700" letter-spacing="0.5">OSS</text>
+          <line x1="971" y1="205" x2="1061" y2="205" stroke="#cbd5e1" stroke-width="0.9"/>
+          <text x="971" y="224" fill="#0f172a" font-size="11" font-weight="700">16 PRs</text>
+          <text x="971" y="241" fill="#0f172a" font-size="11" font-weight="700">6 repos</text>
+          <text x="971" y="261" fill="#475569" font-size="9.5">any-llm · HF</text>
+          <text x="971" y="274" fill="#475569" font-size="9.5">receipts live.</text>
         </g>
 
-        <!-- Step 4: Verification Lock & Poster Status (14s - 23s) -->
+        <!-- Lane 3: RESEARCH -->
         <g opacity="0">
-          <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.58;0.63;0.95;1" dur="24s" begin="loop.begin" repeatCount="indefinite"/>
-          <rect x="1102" y="110" width="90" height="20" rx="10" fill="#15803d" fill-opacity="0.14" stroke="#15803d" stroke-opacity="0.45" stroke-width="1"/>
-          <text x="1147" y="124" text-anchor="middle" fill="#15803d" font-size="10" font-weight="700">✓ verified</text>
+          <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.43;0.49;1" dur="24s" begin="loop.begin" repeatCount="indefinite"/>
+          <rect x="1082" y="178" width="112" height="106" rx="10" fill="url(#laneFill)" stroke="#ffffff" stroke-opacity="0.9" stroke-width="1.2"/>
+          <text x="1093" y="198" fill="#0369a1" font-size="10.5" font-weight="700" letter-spacing="0.5">RESEARCH</text>
+          <line x1="1093" y1="205" x2="1183" y2="205" stroke="#cbd5e1" stroke-width="0.9"/>
+          <text x="1093" y="224" fill="#0f172a" font-size="11" font-weight="700">13 codes</text>
+          <text x="1093" y="241" fill="#0f172a" font-size="10" font-weight="700">arXiv:2611</text>
+          <text x="1093" y="261" fill="#475569" font-size="9.5">Brouwer</text>
+          <text x="1093" y="274" fill="#475569" font-size="9.5">verified.</text>
+        </g>
+
+        <!-- Step 4: Convergence / Lock-in rails (13s - 17s) -->
+        <g fill="none" stroke="#15803d" stroke-width="1.5" stroke-opacity="0.72" stroke-linecap="round">
+          <path d="M894 284 C894 300, 1016 296, 1016 308" stroke-dasharray="140" stroke-dashoffset="140">
+            <animate attributeName="stroke-dashoffset" values="140;140;0;0" keyTimes="0;0.54;0.64;1" dur="24s" begin="loop.begin" repeatCount="indefinite"/>
+          </path>
+          <path d="M1016 284 L1016 308" stroke-dasharray="24" stroke-dashoffset="24">
+            <animate attributeName="stroke-dashoffset" values="24;24;0;0" keyTimes="0;0.55;0.63;1" dur="24s" begin="loop.begin" repeatCount="indefinite"/>
+          </path>
+          <path d="M1138 284 C1138 300, 1016 296, 1016 308" stroke-dasharray="140" stroke-dashoffset="140">
+            <animate attributeName="stroke-dashoffset" values="140;140;0;0" keyTimes="0;0.56;0.66;1" dur="24s" begin="loop.begin" repeatCount="indefinite"/>
+          </path>
+        </g>
+
+        <!-- Step 5: Verified badge lock-in (holds as full poster 16.5s - 24s) -->
+        <g opacity="0">
+          <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.66;0.71;1" dur="24s" begin="loop.begin" repeatCount="indefinite"/>
+          <rect x="936" y="303" width="160" height="20" rx="10" fill="#dcfce7" stroke="#15803d" stroke-opacity="0.55" stroke-width="1"/>
+          <text x="1016" y="317" text-anchor="middle" fill="#15803d" font-size="10.5" font-weight="700">✓ verified · 3/3 tracks</text>
         </g>
       </g>
 
-      <!-- Static Fallback (for prefers-reduced-motion: complete poster state) -->
+      <!-- STATIC FALLBACK (for prefers-reduced-motion: shows completed poster) -->
       <g class="static-view" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace">
-        <text x="840" y="125" fill="#0f172a" font-size="12.5" font-weight="700">$</text>
-        <text x="854" y="125" fill="#0f172a" font-size="12.5" font-weight="600">okal verify @0PeterAdel</text>
-        <rect x="1102" y="110" width="90" height="20" rx="10" fill="#15803d" fill-opacity="0.14" stroke="#15803d" stroke-opacity="0.45" stroke-width="1"/>
-        <text x="1147" y="124" text-anchor="middle" fill="#15803d" font-size="10" font-weight="700">✓ verified</text>
-        <path d="M846 144 L846 280 M846 176 L864 176 M846 228 L864 228 M846 280 L864 280" fill="none" stroke="#0369a1" stroke-opacity="0.65" stroke-width="1.6"/>
-        <rect x="866" y="152" width="326" height="44" rx="10" fill="url(#laneGlass)" stroke="#ffffff" stroke-opacity="0.9" stroke-width="1.1"/>
-        <text x="880" y="170" fill="#0369a1" font-size="10" font-weight="700" letter-spacing="0.8">01 · AGENTS</text>
-        <text x="1178" y="170" text-anchor="end" fill="#0f172a" font-size="11" font-weight="700">AirPilot · FreeMCP</text>
-        <text x="880" y="187" fill="#334155" font-size="10.8" font-weight="500">runs locally. zero proxy.</text>
-        <rect x="866" y="204" width="326" height="44" rx="10" fill="url(#laneGlass)" stroke="#ffffff" stroke-opacity="0.9" stroke-width="1.1"/>
-        <text x="880" y="222" fill="#0369a1" font-size="10" font-weight="700" letter-spacing="0.8">02 · OSS</text>
-        <text x="1178" y="222" text-anchor="end" fill="#0f172a" font-size="11" font-weight="700">16 PRs · 6 repos</text>
-        <text x="880" y="239" fill="#334155" font-size="10.8" font-weight="500">receipts linked. CI green.</text>
-        <rect x="866" y="256" width="326" height="44" rx="10" fill="url(#laneGlass)" stroke="#ffffff" stroke-opacity="0.9" stroke-width="1.1"/>
-        <text x="880" y="274" fill="#0369a1" font-size="10" font-weight="700" letter-spacing="0.8">03 · RESEARCH</text>
-        <text x="1178" y="274" text-anchor="end" fill="#0f172a" font-size="11" font-weight="700">arXiv:2611.24958</text>
-        <text x="880" y="291" fill="#334155" font-size="10.8" font-weight="500">13 new codes · Brouwer-verified.</text>
+        <text x="838" y="125" fill="#0f172a" font-size="12.5" font-weight="700">&gt; okal verify @0PeterAdel</text>
+        <circle cx="1016" cy="142" r="3" fill="#0369a1"/>
+        <g fill="none" stroke="#0369a1" stroke-width="1.6" stroke-opacity="0.68" stroke-linecap="round">
+          <path d="M1016 142 L1016 178"/>
+          <path d="M1016 142 C1016 160, 896 154, 896 178"/>
+          <path d="M1016 142 C1016 160, 1136 154, 1136 178"/>
+        </g>
+        <rect x="838" y="178" width="112" height="106" rx="10" fill="url(#laneFill)" stroke="#ffffff" stroke-opacity="0.9" stroke-width="1.2"/>
+        <text x="849" y="198" fill="#0369a1" font-size="10.5" font-weight="700" letter-spacing="0.5">AGENTS</text>
+        <line x1="849" y1="205" x2="939" y2="205" stroke="#cbd5e1" stroke-width="0.9"/>
+        <text x="849" y="224" fill="#0f172a" font-size="11" font-weight="700">AirPilot</text>
+        <text x="849" y="241" fill="#0f172a" font-size="11" font-weight="700">FreeMCP</text>
+        <text x="849" y="261" fill="#475569" font-size="9.5">runs locally.</text>
+        <text x="849" y="274" fill="#475569" font-size="9.5">zero proxy.</text>
+
+        <rect x="960" y="178" width="112" height="106" rx="10" fill="url(#laneFill)" stroke="#ffffff" stroke-opacity="0.9" stroke-width="1.2"/>
+        <text x="971" y="198" fill="#0369a1" font-size="10.5" font-weight="700" letter-spacing="0.5">OSS</text>
+        <line x1="971" y1="205" x2="1061" y2="205" stroke="#cbd5e1" stroke-width="0.9"/>
+        <text x="971" y="224" fill="#0f172a" font-size="11" font-weight="700">16 PRs</text>
+        <text x="971" y="241" fill="#0f172a" font-size="11" font-weight="700">6 repos</text>
+        <text x="971" y="261" fill="#475569" font-size="9.5">any-llm · HF</text>
+        <text x="971" y="274" fill="#475569" font-size="9.5">receipts live.</text>
+
+        <rect x="1082" y="178" width="112" height="106" rx="10" fill="url(#laneFill)" stroke="#ffffff" stroke-opacity="0.9" stroke-width="1.2"/>
+        <text x="1093" y="198" fill="#0369a1" font-size="10.5" font-weight="700" letter-spacing="0.5">RESEARCH</text>
+        <line x1="1093" y1="205" x2="1183" y2="205" stroke="#cbd5e1" stroke-width="0.9"/>
+        <text x="1093" y="224" fill="#0f172a" font-size="11" font-weight="700">13 codes</text>
+        <text x="1093" y="241" fill="#0f172a" font-size="10" font-weight="700">arXiv:2611</text>
+        <text x="1093" y="261" fill="#475569" font-size="9.5">Brouwer</text>
+        <text x="1093" y="274" fill="#475569" font-size="9.5">verified.</text>
+
+        <g fill="none" stroke="#15803d" stroke-width="1.5" stroke-opacity="0.72" stroke-linecap="round">
+          <path d="M894 284 C894 300, 1016 296, 1016 308"/>
+          <path d="M1016 284 L1016 308"/>
+          <path d="M1138 284 C1138 300, 1016 296, 1016 308"/>
+        </g>
+        <rect x="936" y="303" width="160" height="20" rx="10" fill="#dcfce7" stroke="#15803d" stroke-opacity="0.55" stroke-width="1"/>
+        <text x="1016" y="317" text-anchor="middle" fill="#15803d" font-size="10.5" font-weight="700">✓ verified · 3/3 tracks</text>
       </g>
 
       <!-- Bottom Status & 24s Progress Bar -->
-      <line x1="816" y1="326" x2="1216" y2="326" stroke="#ffffff" stroke-opacity="0.72" stroke-width="1"/>
-      <rect x="840" y="325" width="0" height="2" rx="1" fill="#0369a1" fill-opacity="0.75">
-        <animate attributeName="width" from="0" to="352" dur="24s" begin="loop.begin" repeatCount="indefinite"/>
+      <line x1="816" y1="332" x2="1216" y2="332" stroke="#ffffff" stroke-opacity="0.72" stroke-width="1"/>
+      <rect x="838" y="331" width="0" height="2" rx="1" fill="#0369a1" fill-opacity="0.72">
+        <animate attributeName="width" from="0" to="356" dur="24s" begin="loop.begin" repeatCount="indefinite"/>
       </rect>
-      <text x="840" y="350" fill="#0f172a" font-size="12" font-weight="700" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace">&gt;</text>
-      <text x="856" y="350" fill="#334155" font-size="12" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace">open_source=True</text>
-      <rect class="cursor" x="978" y="339" width="7" height="14" rx="1" fill="#0f172a"/>
+      <text x="838" y="354" fill="#0f172a" font-size="11.5" font-weight="700" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace">&gt;</text>
+      <text x="852" y="354" fill="#334155" font-size="11.5" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace">open_source=True</text>
+      <rect class="cursor" x="970" y="343" width="6.5" height="13" rx="1" fill="#0f172a"/>
     </g>
   </g>
 
