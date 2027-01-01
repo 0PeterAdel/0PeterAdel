@@ -122,13 +122,13 @@
     <g class="col" style="animation-delay:0.06s">
       <g transform="translate(86 300)"><circle cx="8" cy="8" r="2.4" fill="none" stroke="#1e293b" stroke-width="1.6"/><line x1="1.5" y1="8" x2="5.6" y2="8" stroke="#1e293b" stroke-width="1.6" stroke-linecap="round"/><line x1="10.4" y1="8" x2="14.5" y2="8" stroke="#1e293b" stroke-width="1.6" stroke-linecap="round"/></g>
       <text x="110" y="313" fill="#475569" font-size="11.5" font-weight="600" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif">Contributions</text>
-      <text x="86" y="348" fill="#0f172a" font-size="28" font-weight="800" letter-spacing="-0.6" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif">1,953</text>
+      <text x="86" y="348" fill="#0f172a" font-size="28" font-weight="800" letter-spacing="-0.6" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif">1,959</text>
     </g>
     <line x1="242" y1="298" x2="242" y2="348" stroke="#ffffff" stroke-opacity="0.72" stroke-width="1"/>
     <g class="col" style="animation-delay:0.14s">
       <g transform="translate(264 300)"><circle cx="4.5" cy="4" r="1.8" fill="none" stroke="#334155" stroke-width="1.6"/><circle cx="4.5" cy="12" r="1.8" fill="none" stroke="#334155" stroke-width="1.6"/><circle cx="11.8" cy="10.5" r="1.8" fill="none" stroke="#334155" stroke-width="1.6"/><line x1="4.5" y1="5.8" x2="4.5" y2="10.2" stroke="#334155" stroke-width="1.6"/><path d="M4.5 6 C4.5 8.8, 7.6 10.5, 10 10.5" fill="none" stroke="#334155" stroke-width="1.6"/></g>
       <text x="288" y="313" fill="#475569" font-size="11.5" font-weight="600" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif">Merged PRs</text>
-      <text x="264" y="348" fill="#0f172a" font-size="28" font-weight="800" letter-spacing="-0.6" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif">259</text>
+      <text x="264" y="348" fill="#0f172a" font-size="28" font-weight="800" letter-spacing="-0.6" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif">262</text>
     </g>
     <line x1="420" y1="298" x2="420" y2="348" stroke="#ffffff" stroke-opacity="0.72" stroke-width="1"/>
     <g class="col" style="animation-delay:0.22s">
@@ -140,7 +140,7 @@
     <g class="col" style="animation-delay:0.30s">
       <g transform="translate(620 300)"><circle cx="6" cy="5.8" r="2.2" fill="none" stroke="#334155" stroke-width="1.5"/><path d="M2 13.2 C2 10.6, 3.8 9.4, 6 9.4 C8.2 9.4, 10 10.6, 10 13.2" fill="none" stroke="#334155" stroke-width="1.5" stroke-linecap="round"/><circle cx="11.4" cy="6.4" r="1.7" fill="none" stroke="#334155" stroke-width="1.4" stroke-opacity="0.82"/><path d="M10.8 9.5 C12.4 9.7, 13.8 10.8, 14 13" fill="none" stroke="#334155" stroke-width="1.4" stroke-linecap="round" stroke-opacity="0.82"/></g>
       <text x="644" y="313" fill="#475569" font-size="11.5" font-weight="600" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif">Followers</text>
-      <text x="620" y="348" fill="#0f172a" font-size="28" font-weight="800" letter-spacing="-0.6" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif">35</text>
+      <text x="620" y="348" fill="#0f172a" font-size="28" font-weight="800" letter-spacing="-0.6" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif">36</text>
     </g>
 
     <!-- Right column: Frosted Glass profile.py Card -->
